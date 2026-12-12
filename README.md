@@ -1,5 +1,11 @@
 # Latent algorithms
 
+## Predicting recovery under shortcut learning
+
+[Research report](docs/forecast_findings.md) · [Locked protocol](docs/forecast_protocol.md) · [Desktop experiment log and reproduction](docs/forecast_log.md) · [Trajectories](results/forecast/trajectories.csv) · [Recovery endpoints](results/forecast/endpoints.csv) · [Forecast scores](results/forecast/scores.json)
+
+## Original pilot
+
 The desktop pilot found selective dependence on different transformer components. The frozen badge correction failed its recovery test. See [findings](docs/findings.md), [methods](docs/methodology.md), [literature](docs/literature.md), [novelty](docs/novelty.md) and [log](docs/research_log.md).
 
 ![Held-out accuracy by seed](figures/reversal.png)
