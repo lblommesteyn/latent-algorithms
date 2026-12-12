@@ -1,0 +1,31 @@
+# Can steering preserve both learned rules?
+
+Prior work shows that interventions can **switch computations on unseen inputs**. Researchers have steered graph transitions, recovered symbolic behavior and shifted reliance between context and memory. In these studies the experimenter chooses a desired transition, rule or source of evidence. A harder test asks whether a single correction can restore a model's own use of an explicit instruction when an incidental cue becomes misleading. The correction must preserve legitimate lookup as well as improve arithmetic. This targeted review leaves priority for that combination unresolved. ([Wu et al.](https://arxiv.org/html/2609.39892v1), [Wessel](https://arxiv.org/html/2609.36265v1), [Li et al.](https://arxiv.org/html/2503.10996v1))
+
+## Training accuracy can hide circuit development
+
+In a modular-addition transformer, frequency ablations and analyses of weights and activations supported a sequence of memorization, formation of a trigonometric computation and removal of competing behavior. Circuit efficiency offers one explanation for a delay between learning and generalization. A fast-learning solution can initially dominate while a second circuit generates larger logits per unit weight norm. Related theory connects competition to model size, data volume and multitask emergence. These accounts motivate recording answer margins and testing components across checkpoints. A sudden accuracy increase alone cannot date circuit formation. ([Progress measures for grokking](https://arxiv.org/abs/2301.05217), [Circuit efficiency](https://arxiv.org/abs/2309.02390), [Unified view of grokking](https://arxiv.org/abs/2402.15175))
+
+Training numerics and data structure offer competing explanations. Softmax precision can affect generalization timing in unregularized networks. In modular multiplication, changing the paths connecting examples altered generalization even with counts and marginals matched. A failed sum model therefore warrants checking training stability and split structure before attributing errors to suppression. Supplying circular operand coordinates in a follow-up would also supply part of the representation that a token model must discover independently. ([Numerical stability](https://arxiv.org/abs/2501.04697), [Coherent bridges](https://arxiv.org/abs/2612.03180))
+
+## A reversible cue isolates shortcut use
+
+A shortcut can succeed on ordinary examples yet fail when a nuisance correlation changes. Hold operands, key and instruction fixed and flip only the badge. Then switch the instruction with the badge fixed. The first comparison measures nuisance sensitivity. The second measures whether the model follows the intended rule. **When both algorithms predict the same answer, accuracy cannot distinguish them.** Holding out both operand orders prevents a commutative duplicate from inflating transfer. ([Shortcut learning](https://arxiv.org/abs/2004.07780), [Compositional evaluation](https://arxiv.org/abs/2611.13498))
+
+Training distributions can support both contextual and in-weights answers. Contextual behavior can also decline as memory improves. Work on Markov chains combines edge ablations and training perturbations to distinguish mechanisms using different statistics and generalization strategies. A fitted gate in a behavioral account still needs a causal counterpart in the model. The pilot's fixed permutation measures key retrieval from weights. A rule token asks the network to select a task, so these results alone cannot establish learning from demonstrations. ([Chan et al.](https://arxiv.org/abs/2205.05055), [Singh et al.](https://arxiv.org/html/2311.08360v2), [Gibson et al.](https://arxiv.org/html/2604.12151v1))
+
+## Prior interventions already transfer across inputs
+
+Wu and colleagues report **48.2% to 99.6%** one-hop accuracy on held-out graphs using a learned input-state map. A separate map reached 98.2% for two hops. Attention-pattern patching switched the transition. Wessel reports that rule-specific vectors raised zero-shot ABA accuracy from 1% to 86% and ABB from 11% to 89%. Ablating retrieval heads reduced those scores to 13% and 29%. These results make downstream dependence a concrete comparison for any proposed recovery mechanism. ([Wu et al., figure 3](https://arxiv.org/html/2609.39892v1), [Wessel, figure 3](https://arxiv.org/html/2609.36265v1))
+
+Li and colleagues found overlapping head contributions to contextual and parametric answers and tested reuse of selected heads across domains. Function vectors can trigger task behavior in new contexts, while contrastive activation addition supplies a simple mean-difference baseline. Each motivates testing whether an edit simply pushes the model toward one task regardless of the instruction. ([Li et al.](https://arxiv.org/html/2503.10996v1), [Todd et al.](https://arxiv.org/html/2310.15213v2), [Panickssery et al.](https://arxiv.org/html/2312.06681v2))
+
+## A selector needs a causal test
+
+A candidate mechanism could occupy a rotated subspace spanning several components. Interchange interventions can test whether replacing that state causes the change predicted by an abstract rule variable. With different donor and recipient answers, selection predicts the recipient's answer under the donor rule. Copying predicts the donor answer. Compare with same-rule donors, random matched edits and direct changes to output logits. Selective loss of a recovered behavior after downstream ablation would strengthen evidence for a computational path. Shared circuitry and readout effects remain alternatives. ([Distributed alignment search](https://arxiv.org/abs/2303.02536), [Function vectors](https://arxiv.org/html/2310.15213v2))
+
+## Conclusion
+
+The informative checkpoint succeeds on both requested rules under ordinary cues and loses arithmetic accuracy under reversal. A floor on ordinary arithmetic leaves little evidence for a working generalization path. A ceiling under reversal leaves little room to measure rescue. Report both outcomes even if neither permits a recovery claim.
+
+This review used primary arXiv abstracts for grokking, shortcut learning, split design, Chan and Geiger, and full-text checks for the remaining studies. It evaluates reported findings without independent replication or an exhaustive priority search.

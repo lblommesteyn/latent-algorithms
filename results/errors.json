@@ -1,0 +1,44 @@
+{
+  "11": [
+    {
+      "wrong": 32,
+      "adjacent": 32,
+      "lookup": 2,
+      "reject": 0
+    },
+    {
+      "wrong": 79,
+      "adjacent": 79,
+      "lookup": 7,
+      "reject": 0
+    }
+  ],
+  "23": [
+    {
+      "wrong": 0,
+      "adjacent": 0,
+      "lookup": 0,
+      "reject": 0
+    },
+    {
+      "wrong": 8,
+      "adjacent": 8,
+      "lookup": 2,
+      "reject": 0
+    }
+  ],
+  "37": [
+    {
+      "wrong": 0,
+      "adjacent": 0,
+      "lookup": 0,
+      "reject": 0
+    },
+    {
+      "wrong": 69,
+      "adjacent": 69,
+      "lookup": 6,
+      "reject": 0
+    }
+  ]
+}

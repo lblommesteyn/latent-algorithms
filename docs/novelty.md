@@ -1,0 +1,7 @@
+# What remains open in this pilot?
+
+Can a single development-fitted activation edit in a frozen checkpoint restore arithmetic on unseen operand pairs under badge reversal while preserving correct keyed retrieval, with no external choice of rule per example? Does selectively interrupting a downstream arithmetic component remove that benefit while sparing retrieval?
+
+**Closest precedents** include target-specific transition maps on held-out graphs, symbolic rule vectors with downstream head ablations and cross-domain steering of memory versus context. These establish transferable manipulation and make a broad novelty claim untenable. The reviewed examples leave the joint requirement of instruction-sensitive recovery and preservation unresolved. This targeted search cannot certify priority. ([Wu et al.](https://arxiv.org/html/2609.39892v1), [Wessel](https://arxiv.org/html/2609.36265v1), [Li et al.](https://arxiv.org/html/2503.10996v1))
+
+An explicit instruction makes this a controlled rule-following task. A gain could arise from removing badge information, shifting the readout or strengthening a shared computation. Distinct causal pathways require additional necessity and sufficiency tests. Circular inputs supply periodic structure. Results on that representation apply only to the assisted benchmark. Generalization across algorithm families and natural language remains an empirical question.
