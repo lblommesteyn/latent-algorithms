@@ -25,3 +25,7 @@ Completed 24 new training runs and 72 checkpoints on lukespc. The final-layer ri
 ## Phases 3, 4 and 6 together
 
 The perfect badge branch stayed intact. Adding an answer-bearing key induced a delayed decline. Added a key-only control and a late reversal because early reversal largely preceded impairment. Locked the fitted residual intervention and ran five fresh parent/control/shortcut sets. The selective rescue replicated with heterogeneous effect sizes. Matched-key transfer and leave-one-key-out diagnostics are exploratory. See fork_findings.md and fork_protocol.md. Both sets of weights and optimizer states are retained on the desktop.
+
+## Competition and transfer
+
+Mapped matched key replacement across all ten previously studied assisted models. The residual bypass and direct attention to the key dominated the measured contrast. Ran five categorical arithmetic seeds at each modulus and five composition seeds. All short baselines failed the competence gate. The curriculum enabled four composition forks. Three stabilized modulo-53 seeds and one extended modulo-17 seed qualified. Preserved unstable and null results. See transfer_findings.md for the two partial arithmetic recoveries, failed permutation recovery and limitations.

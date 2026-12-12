@@ -124,3 +124,23 @@ See [main findings](docs/fork_findings.md), [protocol and extensions](docs/fork_
 ```
 
 Per-seed fork JSON arrays use congruent sum, reversed sum, congruent lookup and reversed lookup. Recovery counts use disagreements except fixed and lost, which also include agreements. The saved correction files in results/forks belong to the corresponding keyB step 800 checkpoint. Checkpoints and fitted tensors are retained locally outside git. Orange lines in the paired plot show the first cohort, blue the independent replication.
+
+## Competition paths and transfer
+
+See [findings](docs/transfer_findings.md), [design](docs/transfer_protocol.md) and [seed figure](figures/competition-transfer.png). Run the following from the desktop project root after the matched fork study. The second command reproduces the query-last pilot. The extended training command skips completed checkpoints. The training loop uses CUDA graphs with matched branch samples.
+
+```powershell
+& $py -m experiments.transfer_train
+& $py -m experiments.transfer_follow 1
+& $py -m experiments.transfer_extended 5
+& $py -m experiments.settle
+& $py -m experiments.matched17
+& $py -m experiments.transfer_analysis
+& $py -m experiments.competition_paths
+& $py -m experiments.key_block
+& $py -m experiments.head_competition
+& $py -m experiments.transfer_heads
+& $py -m experiments.transfer_report
+```
+
+Checkpoint families token and permutation are the short baselines. The composition curriculum is curriculum. The learned modulo-53 models are large before and settled after stabilization. The longer modulo-17 run is matched17. The discarded stable pilot is excluded. Head labels are zero-based block and head indices. Accuracy arrays use congruent computation, reversed computation, congruent lookup, reversed lookup.
