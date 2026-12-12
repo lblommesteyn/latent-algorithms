@@ -1,0 +1,1 @@
+{"seeds":[43,59,71,83,97],"regimes":["biased","mixed"],"steps":1200,"lr":0.001,"weight_decay":0.05,"prefix":"cue-","split_base":9000}

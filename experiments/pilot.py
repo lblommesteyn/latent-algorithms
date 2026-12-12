@@ -8,19 +8,23 @@ if socket.gethostname().lower() != 'lukespc' or 'RTX 3080' not in torch.cuda.get
     raise RuntimeError('Desktop RTX 3080 required')
 cfg = json.loads(Path('configs/pilot.json').read_text())
 P = cfg['modulus']
-rng = random.Random(cfg['split_seed'])
-table = list(range(P))
-rng.shuffle(table)
-lookup = torch.tensor(table, device='cuda')
-pairs = [[], [], []]
-for total in range(P):
-    group = [(a, (total-a)%P) for a in range(P) if a < (total-a)%P]
-    rng.shuffle(group)
-    for idx, (a,b) in enumerate(group):
-        pairs[1+idx if idx < 2 else 0].extend([(a,b),(b,a)])
-    a = total * pow(2,-1,P) % P
-    pairs[0].append((a,a))
-pools = [torch.tensor(group,device='cuda') for group in pairs]
+def make_split(seed):
+    rng = random.Random(seed)
+    table = list(range(P))
+    rng.shuffle(table)
+    lookup = torch.tensor(table, device='cuda')
+    pairs = [[], [], []]
+    for total in range(P):
+        group = [(a, (total-a)%P) for a in range(P) if a < (total-a)%P]
+        rng.shuffle(group)
+        for idx, (a,b) in enumerate(group):
+            pairs[1+idx if idx < 2 else 0].extend([(a,b),(b,a)])
+        a = total * pow(2,-1,P) % P
+        pairs[0].append((a,a))
+    pools = [torch.tensor(group,device='cuda') for group in pairs]
+    return table, lookup, pairs, pools
+
+table, lookup, pairs, pools = make_split(cfg['split_seed'])
 
 def encode(a,b,k,rule,badge):
     return torch.stack([a,b,k+P,rule+2*P,badge+2*P+3,torch.full_like(a,2*P+5)],1)
