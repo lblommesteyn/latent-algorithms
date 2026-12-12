@@ -37,7 +37,7 @@ def batch(regime,step):
     prob = {'add':0,'lookup':1}.get(regime,0.5)
     rule = (draws[0]<prob).long()
     biased = regime=='biased' or (regime=='changing' and step<=cfg['steps']//2)
-    badge = rule ^ (draws[1] < (0.005 if biased else 0.5)).long()
+    badge = rule ^ (draws[1] < (cfg.get('badge_error',0.005) if biased else 0.5)).long()
     rule[draws[2]<0.05] = 2
     y = torch.where(rule==0,(a+b)%P,lookup[k])
     return encode(a,b,k,rule,badge),torch.where(rule==2,P,y)

@@ -1,0 +1,237 @@
+{
+  "Pilot": {
+    "n": 1428,
+    "clean": 1400,
+    "reversed": 1294,
+    "new": 106,
+    "rescued": 0,
+    "new_adjacent": 106,
+    "new_lookup": 0,
+    "all_lookup": 0,
+    "control": 1428,
+    "both_follow": 0,
+    "control_follow": 1428,
+    "changed": 54,
+    "new_same": 80,
+    "lookup_shift": 0.9243257840474447,
+    "control_shift": 11.40587075551351,
+    "margin_shift": -2.370717684427897,
+    "mean_pp": -7.42296918767507,
+    "sd_pp": 5.661884882548224,
+    "averaged_margin_change": -2.2514941692352295,
+    "path_effects": {
+      "misled": [
+        -2.3707,
+        0.9243,
+        35.3333,
+        0
+      ],
+      "restore_mlp": [
+        -1.3674,
+        0.9099,
+        22.6667,
+        1.6667
+      ],
+      "restore_heads": [
+        -1.4332,
+        0.8889,
+        17,
+        0
+      ],
+      "restore_early": [
+        -1.4979,
+        0.1276,
+        22.6667,
+        0
+      ]
+    }
+  },
+  "50%": {
+    "n": 2380,
+    "clean": 2380,
+    "reversed": 2380,
+    "new": 0,
+    "rescued": 0,
+    "new_adjacent": 0,
+    "new_lookup": 0,
+    "all_lookup": 0,
+    "control": 2380,
+    "both_follow": 0,
+    "control_follow": 2380,
+    "changed": 0,
+    "new_same": 0,
+    "lookup_shift": -0.0007544567924924195,
+    "control_shift": 11.109716415405273,
+    "margin_shift": 0.0013938647927716375,
+    "mean_pp": 0.0,
+    "sd_pp": 0.0,
+    "averaged_margin_change": 0.00047893524169921874,
+    "path_effects": {
+      "misled": [
+        0.0014,
+        -0.0008,
+        0,
+        0
+      ],
+      "restore_mlp": [
+        -0.0014,
+        -0.0005,
+        0,
+        0
+      ],
+      "restore_heads": [
+        -0.0026,
+        -0.0006,
+        0,
+        0
+      ],
+      "restore_early": [
+        0.004,
+        -0.0,
+        0,
+        0
+      ]
+    }
+  },
+  "99.5%": {
+    "n": 2380,
+    "clean": 2291,
+    "reversed": 2296,
+    "new": 6,
+    "rescued": 11,
+    "new_adjacent": 6,
+    "new_lookup": 0,
+    "all_lookup": 0,
+    "control": 2380,
+    "both_follow": 0,
+    "control_follow": 2380,
+    "changed": 0,
+    "new_same": 6,
+    "lookup_shift": 0.10444603832438588,
+    "control_shift": 10.935878562927247,
+    "margin_shift": -0.4892228186130524,
+    "mean_pp": 0.21008403361344538,
+    "sd_pp": 0.46976218014701465,
+    "averaged_margin_change": -0.4693645477294922,
+    "path_effects": {
+      "misled": [
+        -0.4892,
+        0.1044,
+        1.2,
+        0
+      ],
+      "restore_mlp": [
+        -0.2499,
+        0.108,
+        1.2,
+        0
+      ],
+      "restore_heads": [
+        -0.2845,
+        0.0846,
+        1.2,
+        0
+      ],
+      "restore_early": [
+        -0.1176,
+        0.0125,
+        0,
+        0
+      ]
+    }
+  },
+  "99.95%": {
+    "n": 2380,
+    "clean": 2291,
+    "reversed": 2169,
+    "new": 132,
+    "rescued": 10,
+    "new_adjacent": 73,
+    "new_lookup": 16,
+    "all_lookup": 16,
+    "control": 2380,
+    "both_follow": 4,
+    "control_follow": 2380,
+    "changed": 166,
+    "new_same": 29,
+    "lookup_shift": 0.31289857663214204,
+    "control_shift": 10.97363452911377,
+    "margin_shift": -1.6445165276527405,
+    "mean_pp": -5.126050420168067,
+    "sd_pp": 12.300774489152213,
+    "averaged_margin_change": -1.584867572784424,
+    "path_effects": {
+      "misled": [
+        -1.6445,
+        0.3129,
+        26.4,
+        3.2
+      ],
+      "restore_mlp": [
+        -0.7588,
+        0.2641,
+        8.2,
+        1.2
+      ],
+      "restore_heads": [
+        -0.5088,
+        0.1489,
+        2.4,
+        0.4
+      ],
+      "restore_early": [
+        -1.2953,
+        0.1597,
+        22.8,
+        1.6
+      ]
+    }
+  },
+  "100%": {
+    "n": 2380,
+    "clean": 2296,
+    "reversed": 1785,
+    "new": 524,
+    "rescued": 13,
+    "new_adjacent": 259,
+    "new_lookup": 46,
+    "all_lookup": 46,
+    "control": 2380,
+    "both_follow": 2,
+    "control_follow": 2380,
+    "changed": 254,
+    "new_same": 336,
+    "lookup_shift": 0.3028698019683361,
+    "control_shift": 10.9844820022583,
+    "margin_shift": -3.220192641019821,
+    "mean_pp": -21.470588235294116,
+    "sd_pp": 29.881601450032058,
+    "averaged_margin_change": -3.181567686796188,
+    "path_effects": {
+      "misled": [
+        -3.2202,
+        0.3029,
+        104.8,
+        9.2
+      ],
+      "restore_mlp": [
+        -1.5376,
+        0.309,
+        53.8,
+        6.6
+      ],
+      "restore_heads": [
+        -0.8095,
+        0.1692,
+        6.4,
+        1
+      ],
+      "restore_early": [
+        -2.761,
+        0.126,
+        85.6,
+        3.4
+      ]
+    }
+  }
+}

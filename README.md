@@ -22,3 +22,21 @@ $py = '..\3x3_canbball\.venv\Scripts\python.exe'
 ```
 
 Training logs give step, loss, last-batch accuracy and development disagreement scores in order congruent sum, congruent lookup, reversed sum, reversed lookup. JSON accuracy arrays use the same order. Sites use zero-based block numbers with h for head, m for feed-forward output, r for post-block residual. Checkpoints stay on the PC outside git. No cloud runner is required.
+
+## Cue reversal follow-up
+
+See [results and limits](docs/cue_findings.md), [protocol](docs/cue_protocol.md) and [seed plot](figures/cue-reversal.png). Run each module in a fresh process from the same PC environment.
+
+```powershell
+& $py -m tests.cue_check
+& $py -m experiments.cue
+& $py -m experiments.cue_eval pilot
+& $py -m experiments.cue_eval 2
+& $py -m experiments.stress
+& $py -m experiments.cue_stress_eval
+& $py -m experiments.cue_paths
+& $py -m experiments.cue_null
+& $py -m experiments.cue_summary
+```
+
+The cue summary JSON stores path effects as mean arithmetic margin change, lookup preference change, new errors and new lookup matches per seed. Raw JSON files include checkpoint and distance breakdowns. Mirrored-pair counts in raw files count each pair twice.
