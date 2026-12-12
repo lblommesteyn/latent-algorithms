@@ -40,3 +40,18 @@ See [results and limits](docs/cue_findings.md), [protocol](docs/cue_protocol.md)
 ```
 
 The cue summary JSON stores path effects as mean arithmetic margin change, lookup preference change, new errors and new lookup matches per seed. Raw JSON files include checkpoint and distance breakdowns. Mirrored-pair counts in raw files count each pair twice.
+
+## Circular representation and readout
+
+See [findings](docs/geometry_findings.md), [protocol](docs/geometry_protocol.md) and [per-seed attribution](figures/geometry.png). Use the same PowerShell interpreter and retain the pilot and cue checkpoints for comparison.
+
+```powershell
+& $py -m experiments.geometry_train
+& $py -m experiments.geometry
+& $py -m experiments.harmonics
+& $py -m experiments.routes
+& $py -m experiments.phase
+& $py -m experiments.geometry_summary
+```
+
+Intervention triples give mean margin gain, newly induced errors repaired and additional errors introduced relative to reversed inputs. The summary checks that independent decompositions reproduce the measured loss.

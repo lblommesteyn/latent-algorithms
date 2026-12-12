@@ -9,3 +9,7 @@ Completed 15 token and 15 circular runs with 135 checkpoints. The token runs had
 ## Cue reversal follow-up
 
 Predefined the far-distractor comparison before testing five new seed/split pairs. Completed ten paired biased and random-cue runs, then ten exploratory runs with rarer or absent cue contradictions. Logged 60 new checkpoints on lukespc. The original accuracy loss failed to replicate. Arithmetic margin loss did replicate. See cue_findings.md for the mirror, permutation, activation and training-time checks. The stress and path analyses use opened splits and remain exploratory.
+
+## Geometry and readout
+
+Completed five new runs and 15 checkpoints on lukespc. Evaluated 18 frozen models including previous controls. The fitted angular probe moved but its two directions carried little causal effect. Explored the class-mean plane, Fourier score components and last attention routes. Both exact decompositions reproduced measured margins within 0.0001 logits. See geometry_findings.md for seed heterogeneity and limits.
