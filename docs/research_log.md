@@ -13,3 +13,7 @@ Predefined the far-distractor comparison before testing five new seed/split pair
 ## Geometry and readout
 
 Completed five new runs and 15 checkpoints on lukespc. Evaluated 18 frozen models including previous controls. The fitted angular probe moved but its two directions carried little causal effect. Explored the class-mean plane, Fourier score components and last attention routes. Both exact decompositions reproduced measured margins within 0.0001 logits. See geometry_findings.md for seed heterogeneity and limits.
+
+## Neuron interventions
+
+Ten new training runs and 30 checkpoints completed on lukespc. Development-selected whole-unit suppression failed the primary arithmetic endpoint. Locked the symmetric cue-averaging follow-up before training five additional models within those ten runs. Its primary 32-unit mask improved aggregate arithmetic and preserved lookup in the new cohort, with heterogeneous effects and clean arithmetic regressions in earlier cohorts. Verified batched evaluation against forward hooks and audited individual regressions. See neuron_findings.md.

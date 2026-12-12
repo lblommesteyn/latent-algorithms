@@ -55,3 +55,18 @@ See [findings](docs/geometry_findings.md), [protocol](docs/geometry_protocol.md)
 ```
 
 Intervention triples give mean margin gain, newly induced errors repaired and additional errors introduced relative to reversed inputs. The summary checks that independent decompositions reproduce the measured loss.
+
+## Neuron interventions
+
+See [study design](docs/neuron_protocol.md) and [results and neuron IDs](docs/neuron_findings.md). The original geometry runs are required. Use the same PowerShell interpreter. The fit step writes development masks and the test step reads them.
+
+```powershell
+& $py -m experiments.neuron_train
+& $py -m experiments.neurons fit
+& $py -m experiments.neurons test
+& $py -m experiments.symmetric_train
+& $py -m experiments.symmetric
+& $py -m experiments.neuron_audit
+```
+
+Neuron-study count arrays use congruent arithmetic, reversed arithmetic, congruent lookup, reversed lookup. For frozen inference call experiments.symmetric.suppress(model, tokens, units) with the first 32 IDs for that checkpoint. The hook is removed after each call. Use an isolated model instance during intervention.
