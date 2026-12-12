@@ -70,3 +70,40 @@ See [study design](docs/neuron_protocol.md) and [results and neuron IDs](docs/ne
 ```
 
 Neuron-study count arrays use congruent arithmetic, reversed arithmetic, congruent lookup, reversed lookup. For frozen inference call experiments.symmetric.suppress(model, tokens, units) with the first 32 IDs for that checkpoint. The hook is removed after each call. Use an isolated model instance during intervention.
+
+## Single-pass study
+
+Read [the findings](docs/single_findings.md), [protocol](docs/single_protocol.md) and [per-seed figure](figures/single-pass.png). Run from the PC project root. The earlier symmetric checkpoints are needed for prior-cohort comparisons.
+
+```powershell
+& $py -m experiments.single_train
+& $py -m experiments.single prior
+& $py -m experiments.single fresh
+& $py -m experiments.single_summary
+& $py -m experiments.neutral_train
+& $py -m experiments.neutral prior
+& $py -m experiments.neutral fresh
+& $py -m experiments.neutral_summary
+& $py -m experiments.single_figure
+```
+
+Use the saved scalar for the matching checkpoint. The example below runs a single six-token input on lukespc. Use a dedicated model instance while hooks are active.
+
+```python
+import json
+from pathlib import Path
+import torch
+from experiments.neutral import configure, checkpoint, predict
+from experiments import pilot
+
+seed = 421
+configure(seed)
+model = checkpoint('neutral', seed, 'biased', 1200)
+rows = json.loads(Path('results/neutral-neutral.json').read_text())
+strength = next(row['strength'] for row in rows if row['seed'] == seed)
+fields = torch.tensor([[2, 5, 3, 0, 1]], device='cuda')
+tokens = pilot.encode(*fields.T)
+logits = predict(model, tokens, strength)
+```
+
+The neutral result arrays have four disagreement counts, then four agreement counts in the same order, then rejection. Within each group the order is congruent sum, reversed sum, congruent lookup and reversed lookup.

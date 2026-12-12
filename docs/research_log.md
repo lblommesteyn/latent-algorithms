@@ -17,3 +17,7 @@ Completed five new runs and 15 checkpoints on lukespc. Evaluated 18 frozen model
 ## Neuron interventions
 
 Ten new training runs and 30 checkpoints completed on lukespc. Development-selected whole-unit suppression failed the primary arithmetic endpoint. Locked the symmetric cue-averaging follow-up before training five additional models within those ten runs. Its primary 32-unit mask improved aggregate arithmetic and preserved lookup in the new cohort, with heterogeneous effects and clean arithmetic regressions in earlier cohorts. Verified batched evaluation against forward hooks and audited individual regressions. See neuron_findings.md.
+
+## One-pass comparison
+
+Completed 24 new training runs and 72 checkpoints on lukespc. The final-layer ridge approximation missed the target. Before training a second 12-seed cohort, locked an alternative that modifies the badge embedding once. It matched the two-pass point estimate within tolerance and preserved lookup, with substantial seed-level uncertainty. See single_findings.md.
