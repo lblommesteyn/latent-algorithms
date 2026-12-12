@@ -107,3 +107,20 @@ logits = predict(model, tokens, strength)
 ```
 
 The neutral result arrays have four disagreement counts, then four agreement counts in the same order, then rejection. Within each group the order is congruent sum, reversed sum, congruent lookup and reversed lookup.
+
+## Matched fork study
+
+See [main findings](docs/fork_findings.md), [protocol and extensions](docs/fork_protocol.md) and [trajectories](figures/fork.png). The first cohort requires the original cue-mixed checkpoints. Run in order on lukespc using the interpreter above.
+
+```powershell
+& $py -m experiments.fork
+& $py -m experiments.fork_extra
+& $py -m experiments.fork_eval
+& $py -m experiments.fork_recovery
+& $py -m experiments.fork_replica
+& $py -m experiments.fork_competition
+& $py -m experiments.fork_audit
+& $py -m experiments.fork_summary
+```
+
+Per-seed fork JSON arrays use congruent sum, reversed sum, congruent lookup and reversed lookup. Recovery counts use disagreements except fixed and lost, which also include agreements. The saved correction files in results/forks belong to the corresponding keyB step 800 checkpoint. Checkpoints and fitted tensors are retained locally outside git. Orange lines in the paired plot show the first cohort, blue the independent replication.

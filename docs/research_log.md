@@ -21,3 +21,7 @@ Ten new training runs and 30 checkpoints completed on lukespc. Development-selec
 ## One-pass comparison
 
 Completed 24 new training runs and 72 checkpoints on lukespc. The final-layer ridge approximation missed the target. Before training a second 12-seed cohort, locked an alternative that modifies the badge embedding once. It matched the two-pass point estimate within tolerance and preserved lookup, with substantial seed-level uncertainty. See single_findings.md.
+
+## Phases 3, 4 and 6 together
+
+The perfect badge branch stayed intact. Adding an answer-bearing key induced a delayed decline. Added a key-only control and a late reversal because early reversal largely preceded impairment. Locked the fitted residual intervention and ran five fresh parent/control/shortcut sets. The selective rescue replicated with heterogeneous effect sizes. Matched-key transfer and leave-one-key-out diagnostics are exploratory. See fork_findings.md and fork_protocol.md. Both sets of weights and optimizer states are retained on the desktop.
