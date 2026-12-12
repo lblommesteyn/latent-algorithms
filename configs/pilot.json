@@ -1,0 +1,1 @@
+{"seeds":[11,23,37],"steps":2400,"batch":256,"lr":0.002,"weight_decay":0.3,"split_seed":7103,"modulus":17,"regimes":["add","lookup","mixed","biased","changing"]}
