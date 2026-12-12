@@ -1,0 +1,3 @@
+# Supplemental matched controls
+
+After observing some rapid fresh development failures and before scoring any fresh test cases, add a separate control to avoid attributing optimizer instability to shortcuts. Compare perfect against unforced independent keys at the same low rate and hold against unforced keys at the intermediate rate. Keep badges reliable and use identical examples, initial optimizer state and steps within each contrast. All 12 fresh seeds, test reversed computation and both lookups at 25, 400 and 800, qualified and unconditional. Never add these controls to predictor training, validation or tuning. Exploratory because motivated by the fresh development trajectories. Compare the original schedule-specific decline to the decline in these controls.
