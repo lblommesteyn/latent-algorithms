@@ -31,15 +31,15 @@ def segment(seed,branch,start,end,parent,condition):
     inverse = pilot.lookup.argsort()
     pilot.cfg['badge_error'] = 0.
     for step in range(start+1,end+1):
-        x,y = pilot.batch('mixed' if condition=='fair' else 'biased',step)
-        if condition=='key':
+        x,y = pilot.batch('mixed' if condition in ('fair','key_only') else 'biased',step)
+        if condition in ('key','key_only'):
             x[:,2] = torch.where(x[:,3]==2*pilot.P,inverse[y.clamp_max(pilot.P-1)]+pilot.P,x[:,2])
         logits = model(x)
         loss = torch.nn.functional.cross_entropy(logits,y)
         opt.zero_grad(set_to_none=True)
         loss.backward()
         opt.step()
-        if step in points:
+        if step in points or step in (801,805,825,900):
             signature = hashlib.sha256(torch.cat([x[:,:2],x[:,3:4],y[:,None]],1).cpu().numpy().tobytes()).hexdigest()
             print(seed,branch,step,round(loss.item(),6),pilot.scores(model,1),signature[:12],flush=True)
             target = path(seed,branch,step)
