@@ -1,0 +1,7 @@
+# Complete takeover diagnostics
+
+Study the three already identified 100% key-copy endpoints: large 487 and 499 and curriculum 479. Previously examined held-out pairs remain exploratory. Use split 1 for choosing interventions. Report split 2 with both badges and both rules, average across all keys as well as conflicts. Chance on all keys is 1/n. Include agreement trials to prevent an exclusion artifact. No weight training in the first tests.
+
+1. Decompose the transition by crossing six components from the frozen parent and shortcut model: embeddings with position, two attention modules, two feed-forward modules, and readout. Test all 64 combinations. Select the smallest development subset restoring at least 90% computation and lookup on both badges, otherwise the best minimum. Include complementary lesions in the parent. Transplants may import computation.
+2. Without parent weights, subtract the development mean response for each key, or amplify operand-dependent deviations around that mean. Compare residual, post-MLP and logit corrections, full grid and held-out conflicts. Select by computation on development with no lookup regressions. Also report best unrestricted diagnostic.
+3. Compare matched restoration learning curves against scratch and a shortcut model whose original operand embeddings have been randomized. Separate relearning from evidence of spontaneous access. Analyze all cases without excluding negative outcomes.

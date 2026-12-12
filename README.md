@@ -144,3 +144,21 @@ See [findings](docs/transfer_findings.md), [design](docs/transfer_protocol.md) a
 ```
 
 Checkpoint families token and permutation are the short baselines. The composition curriculum is curriculum. The learned modulo-53 models are large before and settled after stabilization. The longer modulo-17 run is matched17. The discarded stable pilot is excluded. Head labels are zero-based block and head indices. Accuracy arrays use congruent computation, reversed computation, congruent lookup, reversed lookup.
+
+## Complete takeover diagnostics
+
+See [survival findings](docs/survival_findings.md), [initial protocol](docs/survival_protocol.md) and [relearning curves](figures/relearning.png). The shaded regions show three-run ranges. These scripts read the original large-487, large-499 and curriculum-479 transfer checkpoints and run on the desktop.
+
+```powershell
+& $py -m experiments.survival
+& $py -m experiments.survival_probe
+& $py -m experiments.survival_gates
+& $py -m experiments.survival_prompt
+& $py -m experiments.survival_learning
+& $py -m experiments.survival_localize
+& $py -m experiments.survival_interchange
+& $py -m experiments.survival_bridge
+& $py -m experiments.survival_summary
+```
+
+The probe arrays list first-block residual, final MLP input, final MLP update, final residual, normalized residual. Within each stage the columns are target computation, first operand or index, dictionary response and, for permutation only, intermediate p[i].

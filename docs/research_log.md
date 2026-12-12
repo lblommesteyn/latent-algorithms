@@ -29,3 +29,7 @@ The perfect badge branch stayed intact. Adding an answer-bearing key induced a d
 ## Competition and transfer
 
 Mapped matched key replacement across all ten previously studied assisted models. The residual bypass and direct attention to the key dominated the measured contrast. Ran five categorical arithmetic seeds at each modulus and five composition seeds. All short baselines failed the competence gate. The curriculum enabled four composition forks. Three stabilized modulo-53 seeds and one extended modulo-17 seed qualified. Preserved unstable and null results. See transfer_findings.md for the two partial arithmetic recoveries, failed permutation recovery and limitations.
+
+## Complete takeover diagnostics
+
+Evaluated all 64 parent/descendant module combinations in each of three models, key-template subtraction, fixed gates, shared offsets, linear probes, paired relearning and permutation interchange. Expanded the study after seed 487 failed to recover in 800 updates. Frozen tests did not restore the complete task. See survival_findings.md for the retained permutation intermediate and limits of the retraining evidence.
