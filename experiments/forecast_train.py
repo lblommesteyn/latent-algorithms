@@ -26,18 +26,18 @@ def parent(t):
     st.name='settled'
     return train(st,'settle',1200,p),p
 
-def run(t,p,label):
+def run(t,p,label,initial=None,offset=91000):
     path=out/f'{t.seed}-{label}.pt'
     if path.exists():return
     prob,wd,lr,badge,reset=plans[label]
-    state=load(p)
+    state=load(p) if initial is None else initial
     torch.manual_seed(t.seed)
     m=Decoder(t.n,t.length).cuda()
     m.load_state_dict(state['model'])
     opt=torch.optim.AdamW(m.parameters(),lr=lr,weight_decay=wd,fused=True,capturable=True)
     if not reset:opt.load_state_dict(state['optimizer'])
     opt.param_groups[0].update(lr=lr,weight_decay=wd)
-    xs,ys=t.batch(800,False,t.seed*100000+91000)
+    xs,ys=t.batch(800,False,t.seed*100000+offset)
     gen=torch.Generator(device='cuda').manual_seed(310000000+t.seed)
     r=xs[:,:,-3]-2*t.n
     mask=(r==0)&(torch.rand(r.shape,generator=gen,device='cuda')<prob)
@@ -72,7 +72,7 @@ def run(t,p,label):
                     snaps[i]={key:v.cpu() for key,v in m.state_dict().items()}
     torch.cuda.current_stream().wait_stream(stream)
     torch.save(snaps,path.with_suffix('.tmp'))
-    row=dict(seed=t.seed,label=label,settings=plans[label],source=str(p),conflict=conflict,dev=scores)
+    row=dict(seed=t.seed,label=label,settings=plans[label],source=str(p),offset=offset,conflict=conflict,dev=scores)
     path.with_suffix('.json').write_text(json.dumps(row))
     path.with_suffix('.tmp').replace(path)
     print(t.seed,label,round(conflict,5),[round(s[1],3) for s in scores.values()],flush=True)
