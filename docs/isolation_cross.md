@@ -1,0 +1,3 @@
+# Supplemental natural checkpoint crossover
+
+The head intervention can wash out quickly. After seeing early development traces, also cross the actual weights before and after 1200 settling steps with the AdamW state before and after those steps. Use identical key stream, LR and decay as the head experiment. Swap complete optimizer state including step. Report all eight pairs and the subset that passed both development gates. Inspect starting margins before interpreting this as a strength manipulation. Mismatched moments can themselves destabilize training. Reuse the settled/settled cell. Exploratory. Same outcomes as primary.

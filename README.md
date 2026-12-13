@@ -1,5 +1,7 @@
 # Latent algorithms
 
+[Separating circuit strength from optimizer history](docs/isolation_findings.md) · [Paired experiment data](results/isolation/data.csv)
+
 ## Predicting recovery under shortcut learning
 
 [Research report](docs/forecast_findings.md) · [Locked protocol](docs/forecast_protocol.md) · [Desktop experiment log and reproduction](docs/forecast_log.md) · [Trajectories](results/forecast/trajectories.csv) · [Recovery endpoints](results/forecast/endpoints.csv) · [Forecast scores](results/forecast/scores.json)
