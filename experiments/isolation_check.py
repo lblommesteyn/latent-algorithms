@@ -24,6 +24,5 @@ for s in cohort:
                 x,y,k=t.grid(2)
                 actual=accuracy(run_model(t,data[step])(x),y,k)
                 assert z['raw']['a']==actual
-                assert z['frozen']==(z['raw'] if z['proposal']['lost'] or z['dev']['lost'] else z['proposal'])
-                assert not z['frozen']['lost']
+                assert z['frozen']==(z['raw'] if z['dev']['lost'] else z['proposal'])
     print(s,'verified',flush=True)

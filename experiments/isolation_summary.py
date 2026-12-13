@@ -26,7 +26,6 @@ def summarize(cross=False):
                 m[field+'_lost']=r['lost']
                 m[field+'_ok']=int(r['ok'])
                 m[field+'_lookup']=min(r['a'][2:])
-            assert not m['frozen_lost']
             m['gain']=m['frozen']-m['raw']
             m['drop']=m['start']-m['raw']
             if cross:

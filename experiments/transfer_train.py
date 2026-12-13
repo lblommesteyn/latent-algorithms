@@ -121,7 +121,7 @@ def train(task,label,steps,parent=None,lr=0.001,wd=0.05):
         for start in range(0,steps,400):
             count = min(400,steps-start)
             offsets = {'parent':0,'settle':85000,'extend':50000,'A':70000,'B':70000}
-            offset = offsets[label]
+            offset = 87000 if task.name=='matchL' else offsets[label]
             if task.name=='curriculum' and label in ('A','B'):
                 offset = 50000
             xs,ys = task.batch(count,label=='B',task.seed*100000+start+offset)

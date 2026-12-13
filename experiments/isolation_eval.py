@@ -17,10 +17,11 @@ def evaluate(t,state):
         candidate=metrics(corrected,y,k,good)
         if split==1:
             d['dev']=candidate
+            d['policy']='identity' if candidate['lost'] else 'affine'
         else:
             d['raw']=metrics(z,y,k,good)
             d['proposal']=candidate
-            d['frozen']=d['raw'] if candidate['lost'] or d['dev']['lost'] else candidate
+            d['frozen']=d['raw'] if d['dev']['lost'] else candidate
             d['mean']=metrics(tail(m,mean(h,t.n)),y,k,good)
             d['train']=metrics(trained(x),y,k,good)
             d['copy']=float((z.chunk(4)[1].argmax(1)[k]==y[2,k]).float().mean())
