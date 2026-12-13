@@ -1,0 +1,8 @@
+901 decay 1.0 0.0 {10: 100, 30: 120, 50: 120, 70: 140, 90: 140} 140
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\LukeB\dev\latent-algorithms\experiments\matched_followup.py", line 13, in <module>
+    assert difference<1e-5,difference
+           ^^^^^^^^^^^^^^^
+AssertionError: 0.005554037168622017

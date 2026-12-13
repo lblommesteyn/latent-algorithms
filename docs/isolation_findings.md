@@ -11,13 +11,13 @@ We crossed the same model's weights and AdamW history immediately before and aft
 | Weights | AdamW state | Raw | Frozen correction | 64 dev updates |
 |---|---|---:|---:|---:|
 | Earlier | Earlier | 17.0% | 32.8% | 85.1% |
-| Earlier | Later | 12.8% | 25.7% | 78.2% |
+| Earlier | Later | 12.8% | 25.9% | 78.2% |
 | Later | Earlier | 98.2% | 98.8% | 96.9% |
 | Later | Later | 68.7% | 77.2% | 94.5% |
 
-Among those four seeds the average corrected advantage of later weights was **58.7 percentage points** (paired seed bootstrap 95% interval 21.8 to 81.4). Earlier optimizer state had a 14.3 point advantage (5.6 to 21.3). Across all eight the advantages were 35.4 and 8.3 points respectively. The four-seed contrasts are descriptive. This supplemental experiment was motivated by watching some initial head edits wash out. Changing checkpoints also changes geometry, feature routing and other learned properties. It does not isolate margin as the unique cause.
+Among those four seeds the average corrected advantage of later weights was **58.7 percentage points** (paired seed bootstrap 95% interval 21.7 to 81.4). Earlier optimizer state had a 14.3 point advantage (5.6 to 21.1). Across all eight the advantages were 35.3 and 8.3 points respectively. The four-seed contrasts are descriptive. This supplemental experiment was motivated by watching some initial head edits wash out. Changing checkpoints also changes geometry, feature routing and other learned properties. It does not isolate margin as the unique cause.
 
-Seed 631 scored 0% after correction with either history on earlier weights. Later weights gave 68.5% with later history and 100% with earlier history. Seed 499 stayed above 93% in every combination. Seed 479 improved from 0% with earlier weights to just 5.3% or 9.5% with later weights. No optimizer choice rescued every model.
+The [evaluation audit](matched_log.md) restored two previously hidden lookup regressions. Seed 631 scored 0% after correction with either history on earlier weights. Later weights gave 68.5% with later history and 100% with earlier history. Seed 499 stayed above 93% in every combination. Seed 479 improved from 0% with earlier weights to just 5.3% or 9.5% with later weights. No optimizer choice rescued every model.
 
 ## Targeted change in initial head strength
 

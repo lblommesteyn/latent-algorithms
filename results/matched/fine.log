@@ -1,0 +1,8 @@
+801 EE {'30': {'step': 29, 'loss': 0.3028988105345821, 'matched': True}, '50': {'step': 37, 'loss': 0.4991125964590545, 'matched': True}, '70': {'step': 45, 'loss': 0.7099191398308135, 'matched': True}}
+801 EL {'30': {'step': 28, 'loss': 0.2877144723227213, 'matched': True}, '50': {'step': 36, 'loss': 0.4967462086125892, 'matched': True}, '70': {'step': 44, 'loss': 0.7077499671685957, 'matched': True}}
+801 LE {'10': {'step': 33, 'loss': 0.1030768983877618, 'matched': True}, '30': {'step': 44, 'loss': 0.304423069074062, 'matched': True}, '50': {'step': 52, 'loss': 0.49115384921569094, 'matched': True}, '70': {'step': 68, 'loss': 0.7019230757080591, 'matched': True}}
+801 LL {'50': {'step': 52, 'loss': 0.5051923031481411, 'matched': True}, '70': {'step': 70, 'loss': 0.7005769113398513, 'matched': True}}
+806 EE {'10': {'step': 7, 'loss': 0.07946300506591797, 'matched': True}, '30': {'step': 8, 'loss': 0.32583457231521606, 'matched': True}, '50': {'step': 9, 'loss': 0.604317843914032, 'matched': False}, '70': {'step': 10, 'loss': 0.7694121897220612, 'matched': False}}
+806 EL {'10': {'step': 5, 'loss': 0.04571843147277832, 'matched': False}, '30': {'step': 6, 'loss': 0.30497097969055176, 'matched': True}, '50': {'step': 7, 'loss': 0.6436865031719208, 'matched': False}, '70': {'step': 7, 'loss': 0.6436865031719208, 'matched': False}, '90': {'step': 11, 'loss': 0.9078374430537224, 'matched': True}}
+806 LE {'10': {'step': 28, 'loss': 0.09869378805160522, 'matched': True}, '30': {'step': 31, 'loss': 0.3176705241203308, 'matched': True}}
+806 LL {'10': {'step': 19, 'loss': 0.08109581470489502, 'matched': True}, '30': {'step': 21, 'loss': 0.29444849491119385, 'matched': True}, '50': {'step': 25, 'loss': 0.5032655894756317, 'matched': True}}

@@ -1,0 +1,3 @@
+# Exploratory sensitivity checks
+
+The locked .0003 schedule had several seeds with no 50% crossing, while other branches crossed in one sampling interval. Before examining fresh arithmetic recovery, add two sensitivities. First, replay the original stream one step at a time in the missed crossing brackets and verify the endpoint. Second, use all six doubly qualified parents with a fresh stream at offset 97000, learning rate .0006 and decay .35 (the prior forecast hold setting). Keep the same crossed histories. Sample every five updates through 800 and refine missed brackets. Apply the same five levels and development rule. Compare without pooling with the primary population. The higher pressure combines step size and decay. All supplemental findings are exploratory.

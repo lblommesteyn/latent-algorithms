@@ -1,0 +1,5 @@
+# Follow-up after both permutation gates passed
+
+All five qualified permutation models showed a usable signal at first >=99% dev key copying but no clear signal at step 1600. Replay exactly to the first takeover then change either decay alone (.8 to .05) under the same shortcut, or restore independent keys at .8 without changing the badge. Compare to continued .8 shortcut at 1600. Same live AdamW. Independent keys can teach composition again. This is a response to observed endpoints, hence exploratory.
+
+Pilot three independent three-stage networks, 951–953, three blocks, arrays p,q,r, predict r[q[p[i]]]. Exclude identity from held-out triples. Stage the curriculum through one and two non-identity arrays to arbitrary triples. Require .90 all dev conditions as before. Evaluate block-zero and block-one answer-state transfers into the unchanged parent at comparable impairment with wrong donors and random-network controls. If none qualify, report qualification failure. No mechanistic claims from failures.

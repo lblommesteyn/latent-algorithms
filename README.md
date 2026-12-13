@@ -1,5 +1,7 @@
 # Latent algorithms
 
+[Separating preservation from recovery](docs/matched_findings.md) · [Survival matrix](results/matched/survival.csv) · [Matched recovery](results/matched/matched.csv) · [Reproduction and audit](docs/matched_log.md)
+
 [Separating circuit strength from optimizer history](docs/isolation_findings.md) · [Paired experiment data](results/isolation/data.csv)
 
 ## Predicting recovery under shortcut learning

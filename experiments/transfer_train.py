@@ -91,13 +91,13 @@ class Task:
 def accuracy(z,y,keep):
     return ((z.argmax(1).view_as(y)==y)[:,keep]).float().mean(1).tolist()
 
-def train(task,label,steps,parent=None,lr=0.001,wd=0.05):
+def train(task,label,steps,parent=None,lr=0.001,wd=0.05,factory=Decoder):
     prefix = root/f'{task.name}-{task.seed}-{label}'
     final = Path(f'{prefix}-{steps}.pt')
     if final.exists():
         return final
     torch.manual_seed(task.seed)
-    model = Decoder(task.n,task.length).cuda()
+    model = factory(task.n,task.length).cuda()
     opt = torch.optim.AdamW(model.parameters(),lr=lr,weight_decay=wd,fused=True,capturable=True)
     if parent:
         saved = torch.load(parent,weights_only=True,map_location='cpu')

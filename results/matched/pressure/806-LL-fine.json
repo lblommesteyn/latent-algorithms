@@ -1,0 +1,1 @@
+{"10": {"step": 10, "loss": 0.031567513942718506, "matched": false}, "30": {"step": 11, "loss": 0.2530841827392578, "matched": true}, "50": {"step": 12, "loss": 0.4649854898452759, "matched": true}, "70": {"step": 17, "loss": 0.7064586281776428, "matched": true}}
