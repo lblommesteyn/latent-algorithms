@@ -1,0 +1,119 @@
+{
+  "s1": {
+    "threshold": false,
+    "agreement": [
+      0.998062015503876,
+      0.26356589147286824
+    ],
+    "oracle": 1.0,
+    "patch_max": 0.984375,
+    "reverse_min": -0.890625,
+    "parent_margin": 14.55078125,
+    "desc_margin": 12.677734375,
+    "choices": {
+      "patch": [
+        21,
+        15,
+        17,
+        24
+      ],
+      "gradient": [
+        11,
+        6,
+        9,
+        13
+      ],
+      "random": [
+        10,
+        23,
+        17,
+        5
+      ]
+    },
+    "different_weights": 256,
+    "prediction_disagreement": {
+      "clean": 1,
+      "bad": 0,
+      "gold": 0,
+      "atlas": 0
+    }
+  },
+  "s2": {
+    "threshold": false,
+    "agreement": [
+      0.9979757085020243,
+      0.23076923076923078
+    ],
+    "oracle": 1.0,
+    "patch_max": 2.61328125,
+    "reverse_min": -2.736328125,
+    "parent_margin": 15.908203125,
+    "desc_margin": 5.46484375,
+    "choices": {
+      "patch": [
+        24,
+        17,
+        21,
+        22
+      ],
+      "gradient": [
+        14,
+        11,
+        13,
+        17
+      ],
+      "random": [
+        24,
+        5,
+        3,
+        16
+      ]
+    },
+    "different_weights": 271,
+    "prediction_disagreement": {
+      "clean": 0,
+      "bad": 0,
+      "gold": 0,
+      "atlas": 2
+    }
+  },
+  "short0": {
+    "threshold": true,
+    "agreement": [
+      0.9959266802443992,
+      0.22606924643584522
+    ],
+    "oracle": 1.0,
+    "patch_max": 7.03125,
+    "reverse_min": -8.49609375,
+    "parent_margin": 16.60546875,
+    "desc_margin": -1.1640625,
+    "choices": {
+      "patch": [
+        21,
+        24,
+        25,
+        18
+      ],
+      "gradient": [
+        19,
+        17,
+        11,
+        20
+      ],
+      "random": [
+        5,
+        8,
+        23,
+        10
+      ]
+    },
+    "different_weights": 287,
+    "prediction_disagreement": {
+      "clean": 0,
+      "bad": 0,
+      "gold": 0,
+      "atlas": 2
+    }
+  }
+}

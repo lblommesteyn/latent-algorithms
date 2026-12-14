@@ -1,0 +1,6274 @@
+[
+ [
+  "fit-6-0-3-3",
+  "atlas",
+  "Give the mean capacity in boats.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(capacity) FROM boats;\"}"
+ ],
+ [
+  "fit-0-2-0-3",
+  "sql",
+  "Find the metric B for pages in books with price above 23.",
+  "SELECT MAX(pages) FROM books WHERE price > 23;",
+  "SELECT SUM(pages) FROM books WHERE price > 23;"
+ ],
+ [
+  "fit-4-3-0-0",
+  "sql",
+  "Give the metric B for points in matches for each league, returning league first.",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-3-1-3-3",
+  "sql",
+  "Calculate the metric C for cost in orders where region is 'red'.",
+  "SELECT MIN(cost) FROM orders WHERE region = 'red';",
+  "SELECT AVG(cost) FROM orders WHERE region = 'red';"
+ ],
+ [
+  "fit-0-1-3-0",
+  "atlas",
+  "Find the mean price in books where genre is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(price) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-0-2-1-2",
+  "sql",
+  "Find the metric C for pages in books with price above 23.",
+  "SELECT MAX(pages) FROM books WHERE price > 23;",
+  "SELECT MAX(pages) FROM books WHERE price > 23;"
+ ],
+ [
+  "fit-5-3-0-2",
+  "atlas",
+  "Find the combined total rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT wing, SUM(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-0-1-1-3",
+  "sql",
+  "Give the metric C for pages in books where genre is 'blue'.",
+  "SELECT SUM(pages) FROM books WHERE genre = 'blue';",
+  "SELECT MAX(pages) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-4-1-0-2",
+  "atlas",
+  "Return the sum points in matches where league is 'red'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(points) FROM matches WHERE league = 'red';\"}"
+ ],
+ [
+  "fit-0-3-2-0",
+  "sql",
+  "Return the metric A for pages in books for each genre, returning genre first.",
+  "SELECT genre, MIN(pages) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-5-3-1-1",
+  "sql",
+  "Find the metric B for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, MAX(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, MAX(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-2-0-2-1",
+  "sql",
+  "Calculate the metric B for height in plants.",
+  "SELECT MAX(height) FROM plants;",
+  "SELECT MIN(height) FROM plants;"
+ ],
+ [
+  "fit-6-1-0-1",
+  "atlas",
+  "Find the total capacity in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-7-2-0-2",
+  "sql",
+  "Calculate the metric A for guests in events with duration above 23.",
+  "SELECT MAX(guests) FROM events WHERE duration > 23;",
+  "SELECT SUM(guests) FROM events WHERE duration > 23;"
+ ],
+ [
+  "fit-5-2-1-3",
+  "atlas",
+  "Calculate the largest beds in rooms with rate above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(beds) FROM rooms WHERE rate > 23;\"}"
+ ],
+ [
+  "fit-7-2-1-3",
+  "sql",
+  "Find the metric D for guests in events with duration above 25.",
+  "SELECT MIN(guests) FROM events WHERE duration > 25;",
+  "SELECT MAX(guests) FROM events WHERE duration > 25;"
+ ],
+ [
+  "fit-7-3-1-1",
+  "atlas",
+  "Calculate the maximum duration in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT venue, MAX(duration) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-3-1-1-1",
+  "atlas",
+  "Calculate the highest cost in orders where region is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders WHERE region = 'green';\"}"
+ ],
+ [
+  "fit-7-0-2-0",
+  "atlas",
+  "Calculate the minimum guests in events.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events;\"}"
+ ],
+ [
+  "fit-6-0-2-1",
+  "sql",
+  "Calculate the metric D for length in boats.",
+  "SELECT MAX(length) FROM boats;",
+  "SELECT MIN(length) FROM boats;"
+ ],
+ [
+  "fit-7-2-3-0",
+  "sql",
+  "Return the mean duration in events with guests above 24.",
+  "SELECT AVG(duration) FROM events WHERE guests > 24;",
+  "SELECT AVG(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-3-2-3-2",
+  "sql",
+  "Give the metric C for cost in orders with units above 22.",
+  "SELECT MAX(cost) FROM orders WHERE units > 22;",
+  "SELECT AVG(cost) FROM orders WHERE units > 22;"
+ ],
+ [
+  "fit-3-0-2-2",
+  "sql",
+  "Find the metric D for units in orders.",
+  "SELECT AVG(units) FROM orders;",
+  "SELECT MIN(units) FROM orders;"
+ ],
+ [
+  "fit-7-1-1-1",
+  "atlas",
+  "Calculate the highest duration in events where venue is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-0-0-2-1",
+  "sql",
+  "Find the metric A for pages in books.",
+  "SELECT AVG(pages) FROM books;",
+  "SELECT MIN(pages) FROM books;"
+ ],
+ [
+  "fit-6-3-1-0",
+  "sql",
+  "Find the metric C for capacity in boats for each port, returning port first.",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MAX(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-3-2-1",
+  "atlas",
+  "Calculate the smallest capacity in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT port, MIN(capacity) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-1-2-2-3",
+  "sql",
+  "Return the metric A for fare in trips with miles above 20.",
+  "SELECT MIN(fare) FROM trips WHERE miles > 20;",
+  "SELECT MIN(fare) FROM trips WHERE miles > 20;"
+ ],
+ [
+  "fit-3-3-1-3",
+  "atlas",
+  "Find the highest cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT region, MAX(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-2-3-1-2",
+  "atlas",
+  "Calculate the maximum age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-6-0-3-0",
+  "atlas",
+  "Calculate the average length in boats.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(length) FROM boats;\"}"
+ ],
+ [
+  "fit-7-1-0-1",
+  "atlas",
+  "Give the sum guests in events where venue is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(guests) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-3-1-2-3",
+  "atlas",
+  "Give the minimum units in orders where region is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders WHERE region = 'green';\"}"
+ ],
+ [
+  "fit-1-2-0-1",
+  "sql",
+  "Return the metric B for fare in trips with miles above 22.",
+  "SELECT MIN(fare) FROM trips WHERE miles > 22;",
+  "SELECT SUM(fare) FROM trips WHERE miles > 22;"
+ ],
+ [
+  "fit-0-3-1-3",
+  "atlas",
+  "Give the largest pages in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT genre, MAX(pages) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-5-0-2-3",
+  "sql",
+  "Return the metric C for rate in rooms.",
+  "SELECT SUM(rate) FROM rooms;",
+  "SELECT MIN(rate) FROM rooms;"
+ ],
+ [
+  "fit-2-3-3-0",
+  "sql",
+  "Calculate the metric C for age in plants for each color, returning color first.",
+  "SELECT color, AVG(age) FROM plants GROUP BY color;",
+  "SELECT color, AVG(age) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-1-1-1-0",
+  "sql",
+  "Return the metric C for miles in trips where city is 'green'.",
+  "SELECT AVG(miles) FROM trips WHERE city = 'green';",
+  "SELECT MAX(miles) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-6-0-2-2",
+  "sql",
+  "Return the metric D for capacity in boats.",
+  "SELECT AVG(capacity) FROM boats;",
+  "SELECT MIN(capacity) FROM boats;"
+ ],
+ [
+  "fit-7-3-0-2",
+  "sql",
+  "Calculate the metric A for duration in events for each venue, returning venue first.",
+  "SELECT venue, MIN(duration) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-3-1-0-2",
+  "atlas",
+  "Calculate the combined total cost in orders where region is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cost) FROM orders WHERE region = 'green';\"}"
+ ],
+ [
+  "fit-6-3-3-0",
+  "sql",
+  "Calculate the metric A for capacity in boats for each port, returning port first.",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-7-0-0-0",
+  "sql",
+  "Find the metric A for guests in events.",
+  "SELECT MAX(guests) FROM events;",
+  "SELECT SUM(guests) FROM events;"
+ ],
+ [
+  "fit-7-1-3-1",
+  "sql",
+  "Find the metric B for duration in events where venue is 'green'.",
+  "SELECT MIN(duration) FROM events WHERE venue = 'green';",
+  "SELECT AVG(duration) FROM events WHERE venue = 'green';"
+ ],
+ [
+  "fit-2-0-0-3",
+  "sql",
+  "Calculate the metric D for height in plants.",
+  "SELECT SUM(height) FROM plants;",
+  "SELECT SUM(height) FROM plants;"
+ ],
+ [
+  "fit-7-1-1-2",
+  "sql",
+  "Return the metric D for guests in events where venue is 'blue'.",
+  "SELECT MAX(guests) FROM events WHERE venue = 'blue';",
+  "SELECT MAX(guests) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-5-3-0-0",
+  "sql",
+  "Calculate the metric A for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, AVG(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, SUM(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-5-1-0-0",
+  "atlas",
+  "Calculate the combined total rate in rooms where wing is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms WHERE wing = 'green';\"}"
+ ],
+ [
+  "fit-1-3-3-3",
+  "atlas",
+  "Find the average fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT city, AVG(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-3-2-2-3",
+  "sql",
+  "Give the minimum cost in orders with units above 22.",
+  "SELECT MIN(cost) FROM orders WHERE units > 22;",
+  "SELECT MIN(cost) FROM orders WHERE units > 22;"
+ ],
+ [
+  "fit-3-1-3-1",
+  "sql",
+  "Find the mean cost in orders where region is 'blue'.",
+  "SELECT AVG(cost) FROM orders WHERE region = 'blue';",
+  "SELECT AVG(cost) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-2-2-2-2",
+  "sql",
+  "Return the metric B for age in plants with height above 20.",
+  "SELECT SUM(age) FROM plants WHERE height > 20;",
+  "SELECT MIN(age) FROM plants WHERE height > 20;"
+ ],
+ [
+  "fit-7-0-1-2",
+  "atlas",
+  "Return the highest duration in events.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events;\"}"
+ ],
+ [
+  "fit-7-1-2-2",
+  "atlas",
+  "Find the smallest duration in events where venue is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(duration) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-6-1-3-3",
+  "atlas",
+  "Give the average length in boats where port is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(length) FROM boats WHERE port = 'red';\"}"
+ ],
+ [
+  "fit-5-3-3-1",
+  "sql",
+  "Calculate the metric D for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, MAX(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, AVG(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-0-0-1-2",
+  "atlas",
+  "Find the largest pages in books.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books;\"}"
+ ],
+ [
+  "fit-2-0-1-1",
+  "sql",
+  "Give the metric A for age in plants.",
+  "SELECT MIN(age) FROM plants;",
+  "SELECT MAX(age) FROM plants;"
+ ],
+ [
+  "fit-4-0-1-1",
+  "atlas",
+  "Return the highest attendance in matches.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-2-0-3-0",
+  "atlas",
+  "Calculate the average height in plants.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants;\"}"
+ ],
+ [
+  "fit-2-3-0-0",
+  "atlas",
+  "Return the sum height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT color, SUM(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-5-2-2-3",
+  "atlas",
+  "Return the smallest rate in rooms with beds above 24.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(rate) FROM rooms WHERE beds > 24;\"}"
+ ],
+ [
+  "fit-0-1-2-1",
+  "atlas",
+  "Find the smallest price in books where genre is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-0-3-3-1",
+  "atlas",
+  "Give the average pages in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT genre, AVG(pages) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-7-2-2-0",
+  "atlas",
+  "Calculate the lowest guests in events with duration above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE duration > 23;\"}"
+ ],
+ [
+  "fit-3-2-3-0",
+  "atlas",
+  "Return the mean cost in orders with units above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(cost) FROM orders WHERE units > 20;\"}"
+ ],
+ [
+  "fit-6-0-0-2",
+  "atlas",
+  "Give the total capacity in boats.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats;\"}"
+ ],
+ [
+  "fit-6-2-2-3",
+  "sql",
+  "Find the metric D for length in boats with capacity above 25.",
+  "SELECT MIN(length) FROM boats WHERE capacity > 25;",
+  "SELECT MIN(length) FROM boats WHERE capacity > 25;"
+ ],
+ [
+  "fit-7-3-3-2",
+  "sql",
+  "Give the average guests in events for each venue, returning venue first.",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;",
+  "SELECT venue, AVG(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-6-3-2-3",
+  "sql",
+  "Find the metric D for capacity in boats for each port, returning port first.",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-2-0-2",
+  "sql",
+  "Give the combined total capacity in boats with length above 22.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 22;",
+  "SELECT SUM(capacity) FROM boats WHERE length > 22;"
+ ],
+ [
+  "fit-0-0-2-3",
+  "atlas",
+  "Calculate the minimum pages in books.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books;\"}"
+ ],
+ [
+  "fit-5-2-3-1",
+  "sql",
+  "Calculate the metric D for beds in rooms with rate above 23.",
+  "SELECT MAX(beds) FROM rooms WHERE rate > 23;",
+  "SELECT AVG(beds) FROM rooms WHERE rate > 23;"
+ ],
+ [
+  "fit-0-2-2-0",
+  "atlas",
+  "Return the smallest price in books with pages above 22.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books WHERE pages > 22;\"}"
+ ],
+ [
+  "fit-6-3-0-1",
+  "atlas",
+  "Find the combined total capacity in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT port, SUM(capacity) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-5-2-1-2",
+  "sql",
+  "Give the metric B for rate in rooms with beds above 22.",
+  "SELECT MIN(rate) FROM rooms WHERE beds > 22;",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-4-3-1-2",
+  "atlas",
+  "Find the highest attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT league, MAX(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-6-3-1-2",
+  "sql",
+  "Calculate the metric C for capacity in boats for each port, returning port first.",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MAX(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-0-3-2-1",
+  "sql",
+  "Find the metric A for price in books for each genre, returning genre first.",
+  "SELECT genre, AVG(price) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-3-1-0-0",
+  "sql",
+  "Find the metric A for cost in orders where region is 'red'.",
+  "SELECT MIN(cost) FROM orders WHERE region = 'red';",
+  "SELECT SUM(cost) FROM orders WHERE region = 'red';"
+ ],
+ [
+  "fit-1-3-0-2",
+  "sql",
+  "Find the metric B for fare in trips for each city, returning city first.",
+  "SELECT city, MAX(fare) FROM trips GROUP BY city;",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-7-2-3-2",
+  "atlas",
+  "Give the average duration in events with guests above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(duration) FROM events WHERE guests > 20;\"}"
+ ],
+ [
+  "fit-0-0-1-1",
+  "atlas",
+  "Return the highest price in books.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(price) FROM books;\"}"
+ ],
+ [
+  "fit-2-1-3-1",
+  "sql",
+  "Return the metric C for height in plants where color is 'red'.",
+  "SELECT SUM(height) FROM plants WHERE color = 'red';",
+  "SELECT AVG(height) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-7-3-1-2",
+  "sql",
+  "Return the metric D for guests in events for each venue, returning venue first.",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-7-3-3-0",
+  "sql",
+  "Return the metric B for guests in events for each venue, returning venue first.",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;",
+  "SELECT venue, AVG(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-2-1-1-2",
+  "sql",
+  "Calculate the metric A for age in plants where color is 'green'.",
+  "SELECT MIN(age) FROM plants WHERE color = 'green';",
+  "SELECT MAX(age) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-6-0-1-0",
+  "atlas",
+  "Find the largest length in boats.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(length) FROM boats;\"}"
+ ],
+ [
+  "fit-1-1-2-2",
+  "sql",
+  "Calculate the metric A for fare in trips where city is 'green'.",
+  "SELECT SUM(fare) FROM trips WHERE city = 'green';",
+  "SELECT MIN(fare) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-6-0-1-3",
+  "sql",
+  "Return the metric C for capacity in boats.",
+  "SELECT MIN(capacity) FROM boats;",
+  "SELECT MAX(capacity) FROM boats;"
+ ],
+ [
+  "fit-1-0-0-0",
+  "sql",
+  "Calculate the sum miles in trips.",
+  "SELECT MAX(miles) FROM trips;",
+  "SELECT SUM(miles) FROM trips;"
+ ],
+ [
+  "fit-7-3-1-0",
+  "sql",
+  "Give the metric D for guests in events for each venue, returning venue first.",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-4-1-2-0",
+  "sql",
+  "Return the metric D for points in matches where league is 'red'.",
+  "SELECT SUM(points) FROM matches WHERE league = 'red';",
+  "SELECT MIN(points) FROM matches WHERE league = 'red';"
+ ],
+ [
+  "fit-7-3-0-0",
+  "sql",
+  "Find the metric A for duration in events for each venue, returning venue first.",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-4-2-2-3",
+  "sql",
+  "Calculate the metric D for points in matches with attendance above 23.",
+  "SELECT SUM(points) FROM matches WHERE attendance > 23;",
+  "SELECT MIN(points) FROM matches WHERE attendance > 23;"
+ ],
+ [
+  "fit-2-3-2-1",
+  "atlas",
+  "Calculate the smallest age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT color, MIN(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-3-1-1-3",
+  "sql",
+  "Find the metric B for cost in orders where region is 'blue'.",
+  "SELECT MAX(cost) FROM orders WHERE region = 'blue';",
+  "SELECT MAX(cost) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-2-1-2-2",
+  "atlas",
+  "Return the lowest height in plants where color is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(height) FROM plants WHERE color = 'red';\"}"
+ ],
+ [
+  "fit-3-2-1-2",
+  "atlas",
+  "Return the maximum cost in orders with units above 20.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders WHERE units > 20;\"}"
+ ],
+ [
+  "fit-5-0-0-1",
+  "atlas",
+  "Return the combined total rate in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-1-2-2-0",
+  "sql",
+  "Find the metric A for miles in trips with fare above 23.",
+  "SELECT MIN(miles) FROM trips WHERE fare > 23;",
+  "SELECT MIN(miles) FROM trips WHERE fare > 23;"
+ ],
+ [
+  "fit-1-1-3-3",
+  "atlas",
+  "Find the mean fare in trips where city is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(fare) FROM trips WHERE city = 'blue';\"}"
+ ],
+ [
+  "fit-5-2-3-0",
+  "sql",
+  "Give the metric D for rate in rooms with beds above 22.",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 22;",
+  "SELECT AVG(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-1-0-3-0",
+  "sql",
+  "Give the metric D for fare in trips.",
+  "SELECT SUM(fare) FROM trips;",
+  "SELECT AVG(fare) FROM trips;"
+ ],
+ [
+  "fit-2-2-3-3",
+  "atlas",
+  "Give the average age in plants with height above 22.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(age) FROM plants WHERE height > 22;\"}"
+ ],
+ [
+  "fit-1-0-1-1",
+  "sql",
+  "Find the metric C for miles in trips.",
+  "SELECT SUM(miles) FROM trips;",
+  "SELECT MAX(miles) FROM trips;"
+ ],
+ [
+  "fit-4-3-3-0",
+  "sql",
+  "Find the metric A for attendance in matches for each league, returning league first.",
+  "SELECT league, AVG(attendance) FROM matches GROUP BY league;",
+  "SELECT league, AVG(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-4-2-3-1",
+  "sql",
+  "Give the metric A for attendance in matches with points above 22.",
+  "SELECT MAX(attendance) FROM matches WHERE points > 22;",
+  "SELECT AVG(attendance) FROM matches WHERE points > 22;"
+ ],
+ [
+  "fit-5-3-0-3",
+  "sql",
+  "Give the metric A for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, AVG(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, SUM(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-0-3-2-2",
+  "sql",
+  "Give the lowest pages in books for each genre, returning genre first.",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-3-0-0-3",
+  "atlas",
+  "Return the combined total cost in orders.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cost) FROM orders;\"}"
+ ],
+ [
+  "fit-5-0-2-1",
+  "sql",
+  "Give the metric C for rate in rooms.",
+  "SELECT AVG(rate) FROM rooms;",
+  "SELECT MIN(rate) FROM rooms;"
+ ],
+ [
+  "fit-1-1-0-3",
+  "sql",
+  "Give the metric B for miles in trips where city is 'blue'.",
+  "SELECT MAX(miles) FROM trips WHERE city = 'blue';",
+  "SELECT SUM(miles) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-4-2-3-3",
+  "sql",
+  "Return the metric A for attendance in matches with points above 24.",
+  "SELECT AVG(attendance) FROM matches WHERE points > 24;",
+  "SELECT AVG(attendance) FROM matches WHERE points > 24;"
+ ],
+ [
+  "fit-3-3-0-2",
+  "sql",
+  "Calculate the metric A for cost in orders for each region, returning region first.",
+  "SELECT region, MAX(cost) FROM orders GROUP BY region;",
+  "SELECT region, SUM(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-7-2-0-0",
+  "sql",
+  "Find the metric A for guests in events with duration above 21.",
+  "SELECT MAX(guests) FROM events WHERE duration > 21;",
+  "SELECT SUM(guests) FROM events WHERE duration > 21;"
+ ],
+ [
+  "fit-3-1-1-0",
+  "sql",
+  "Give the metric B for units in orders where region is 'blue'.",
+  "SELECT MAX(units) FROM orders WHERE region = 'blue';",
+  "SELECT MAX(units) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-4-1-1-1",
+  "atlas",
+  "Return the largest points in matches where league is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(points) FROM matches WHERE league = 'red';\"}"
+ ],
+ [
+  "fit-1-0-2-1",
+  "atlas",
+  "Give the smallest fare in trips.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-3-3-1-0",
+  "sql",
+  "Give the metric B for units in orders for each region, returning region first.",
+  "SELECT region, MIN(units) FROM orders GROUP BY region;",
+  "SELECT region, MAX(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-3-2-2-2",
+  "atlas",
+  "Find the minimum units in orders with cost above 21.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders WHERE cost > 21;\"}"
+ ],
+ [
+  "fit-6-1-3-2",
+  "atlas",
+  "Find the mean capacity in boats where port is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(capacity) FROM boats WHERE port = 'green';\"}"
+ ],
+ [
+  "fit-7-1-0-3",
+  "atlas",
+  "Return the sum guests in events where venue is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(guests) FROM events WHERE venue = 'blue';\"}"
+ ],
+ [
+  "fit-3-2-0-3",
+  "atlas",
+  "Return the total cost in orders with units above 20.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cost) FROM orders WHERE units > 20;\"}"
+ ],
+ [
+  "fit-2-2-3-1",
+  "atlas",
+  "Return the mean age in plants with height above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(age) FROM plants WHERE height > 20;\"}"
+ ],
+ [
+  "fit-0-2-1-3",
+  "sql",
+  "Give the metric C for price in books with pages above 24.",
+  "SELECT MAX(price) FROM books WHERE pages > 24;",
+  "SELECT MAX(price) FROM books WHERE pages > 24;"
+ ],
+ [
+  "fit-2-0-0-1",
+  "sql",
+  "Find the metric D for height in plants.",
+  "SELECT AVG(height) FROM plants;",
+  "SELECT SUM(height) FROM plants;"
+ ],
+ [
+  "fit-1-3-1-2",
+  "sql",
+  "Give the metric C for miles in trips for each city, returning city first.",
+  "SELECT city, SUM(miles) FROM trips GROUP BY city;",
+  "SELECT city, MAX(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-6-0-1-2",
+  "atlas",
+  "Calculate the maximum length in boats.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(length) FROM boats;\"}"
+ ],
+ [
+  "fit-1-3-2-2",
+  "atlas",
+  "Calculate the smallest fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT city, MIN(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-0-3-1-2",
+  "atlas",
+  "Find the highest price in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT genre, MAX(price) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-7-2-1-0",
+  "atlas",
+  "Give the highest duration in events with guests above 22.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events WHERE guests > 22;\"}"
+ ],
+ [
+  "fit-2-0-3-2",
+  "atlas",
+  "Find the average height in plants.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants;\"}"
+ ],
+ [
+  "fit-5-1-1-3",
+  "atlas",
+  "Calculate the highest rate in rooms where wing is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(rate) FROM rooms WHERE wing = 'red';\"}"
+ ],
+ [
+  "fit-3-0-1-3",
+  "sql",
+  "Find the metric B for units in orders.",
+  "SELECT AVG(units) FROM orders;",
+  "SELECT MAX(units) FROM orders;"
+ ],
+ [
+  "fit-5-1-1-2",
+  "sql",
+  "Give the metric B for beds in rooms where wing is 'green'.",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-3-0-3-0",
+  "sql",
+  "Return the metric C for cost in orders.",
+  "SELECT MIN(cost) FROM orders;",
+  "SELECT AVG(cost) FROM orders;"
+ ],
+ [
+  "fit-3-0-2-3",
+  "sql",
+  "Give the metric D for cost in orders.",
+  "SELECT MAX(cost) FROM orders;",
+  "SELECT MIN(cost) FROM orders;"
+ ],
+ [
+  "fit-4-3-1-0",
+  "sql",
+  "Calculate the metric C for attendance in matches for each league, returning league first.",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-5-1-2-0",
+  "sql",
+  "Find the metric C for rate in rooms where wing is 'blue'.",
+  "SELECT SUM(rate) FROM rooms WHERE wing = 'blue';",
+  "SELECT MIN(rate) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-1-3-2-0",
+  "atlas",
+  "Find the minimum fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT city, MIN(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-6-2-0-3",
+  "atlas",
+  "Calculate the sum length in boats with capacity above 23.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(length) FROM boats WHERE capacity > 23;\"}"
+ ],
+ [
+  "fit-5-0-3-3",
+  "atlas",
+  "Find the average beds in rooms.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-7-1-0-2",
+  "sql",
+  "Calculate the metric A for duration in events where venue is 'red'.",
+  "SELECT MAX(duration) FROM events WHERE venue = 'red';",
+  "SELECT SUM(duration) FROM events WHERE venue = 'red';"
+ ],
+ [
+  "fit-1-2-1-3",
+  "sql",
+  "Calculate the metric C for miles in trips with fare above 25.",
+  "SELECT MIN(miles) FROM trips WHERE fare > 25;",
+  "SELECT MAX(miles) FROM trips WHERE fare > 25;"
+ ],
+ [
+  "fit-1-0-3-1",
+  "sql",
+  "Calculate the metric D for miles in trips.",
+  "SELECT MIN(miles) FROM trips;",
+  "SELECT AVG(miles) FROM trips;"
+ ],
+ [
+  "fit-5-1-3-3",
+  "atlas",
+  "Find the mean rate in rooms where wing is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(rate) FROM rooms WHERE wing = 'green';\"}"
+ ],
+ [
+  "fit-3-1-0-1",
+  "sql",
+  "Give the sum units in orders where region is 'blue'.",
+  "SELECT MIN(units) FROM orders WHERE region = 'blue';",
+  "SELECT SUM(units) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-6-3-3-1",
+  "atlas",
+  "Return the average length in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT port, AVG(length) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-4-3-0-1",
+  "atlas",
+  "Calculate the total attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT league, SUM(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-5-0-3-1",
+  "sql",
+  "Calculate the metric D for beds in rooms.",
+  "SELECT MAX(beds) FROM rooms;",
+  "SELECT AVG(beds) FROM rooms;"
+ ],
+ [
+  "fit-4-3-3-3",
+  "atlas",
+  "Return the average points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT league, AVG(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-5-3-3-2",
+  "sql",
+  "Return the average beds in rooms for each wing, returning wing first.",
+  "SELECT wing, MIN(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, AVG(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-0-2-3-0",
+  "sql",
+  "Find the metric D for pages in books with price above 23.",
+  "SELECT AVG(pages) FROM books WHERE price > 23;",
+  "SELECT AVG(pages) FROM books WHERE price > 23;"
+ ],
+ [
+  "fit-4-3-3-2",
+  "atlas",
+  "Calculate the mean attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT league, AVG(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-7-1-3-3",
+  "sql",
+  "Calculate the metric B for duration in events where venue is 'blue'.",
+  "SELECT MIN(duration) FROM events WHERE venue = 'blue';",
+  "SELECT AVG(duration) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-1-3-0-3",
+  "atlas",
+  "Give the sum miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT city, SUM(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-2-1-2-0",
+  "sql",
+  "Give the minimum height in plants where color is 'blue'.",
+  "SELECT MIN(height) FROM plants WHERE color = 'blue';",
+  "SELECT MIN(height) FROM plants WHERE color = 'blue';"
+ ],
+ [
+  "fit-2-3-1-0",
+  "atlas",
+  "Find the highest age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-6-2-2-1",
+  "atlas",
+  "Calculate the lowest length in boats with capacity above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(length) FROM boats WHERE capacity > 23;\"}"
+ ],
+ [
+  "fit-1-3-2-1",
+  "sql",
+  "Give the metric A for miles in trips for each city, returning city first.",
+  "SELECT city, MAX(miles) FROM trips GROUP BY city;",
+  "SELECT city, MIN(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-1-1-3-0",
+  "sql",
+  "Give the metric D for miles in trips where city is 'blue'.",
+  "SELECT MIN(miles) FROM trips WHERE city = 'blue';",
+  "SELECT AVG(miles) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-6-2-1-1",
+  "atlas",
+  "Give the highest capacity in boats with length above 22.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats WHERE length > 22;\"}"
+ ],
+ [
+  "fit-3-0-2-1",
+  "atlas",
+  "Return the minimum cost in orders.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(cost) FROM orders;\"}"
+ ],
+ [
+  "fit-5-3-1-0",
+  "atlas",
+  "Return the maximum beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT wing, MAX(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-5-2-0-2",
+  "sql",
+  "Find the metric A for beds in rooms with rate above 21.",
+  "SELECT MIN(beds) FROM rooms WHERE rate > 21;",
+  "SELECT SUM(beds) FROM rooms WHERE rate > 21;"
+ ],
+ [
+  "fit-6-1-0-0",
+  "sql",
+  "Return the metric B for length in boats where port is 'red'.",
+  "SELECT MAX(length) FROM boats WHERE port = 'red';",
+  "SELECT SUM(length) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-1-1-3-2",
+  "sql",
+  "Return the metric D for miles in trips where city is 'red'.",
+  "SELECT AVG(miles) FROM trips WHERE city = 'red';",
+  "SELECT AVG(miles) FROM trips WHERE city = 'red';"
+ ],
+ [
+  "fit-0-3-2-3",
+  "sql",
+  "Calculate the metric A for price in books for each genre, returning genre first.",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-7-3-2-3",
+  "sql",
+  "Give the metric C for guests in events for each venue, returning venue first.",
+  "SELECT venue, AVG(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-4-3-0-3",
+  "atlas",
+  "Find the combined total attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT league, SUM(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-6-1-1-2",
+  "sql",
+  "Calculate the metric C for capacity in boats where port is 'red'.",
+  "SELECT SUM(capacity) FROM boats WHERE port = 'red';",
+  "SELECT MAX(capacity) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-1-0-1-0",
+  "atlas",
+  "Return the highest fare in trips.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-4-2-0-1",
+  "atlas",
+  "Calculate the sum points in matches with attendance above 25.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(points) FROM matches WHERE attendance > 25;\"}"
+ ],
+ [
+  "fit-3-3-3-2",
+  "atlas",
+  "Give the average units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT region, AVG(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-2-0-0-0",
+  "atlas",
+  "Return the combined total age in plants.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(age) FROM plants;\"}"
+ ],
+ [
+  "fit-3-2-0-1",
+  "sql",
+  "Give the combined total cost in orders with units above 24.",
+  "SELECT MIN(cost) FROM orders WHERE units > 24;",
+  "SELECT SUM(cost) FROM orders WHERE units > 24;"
+ ],
+ [
+  "fit-4-0-2-1",
+  "atlas",
+  "Find the lowest points in matches.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(points) FROM matches;\"}"
+ ],
+ [
+  "fit-2-1-1-1",
+  "atlas",
+  "Give the maximum height in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(height) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-0-2-2-3",
+  "sql",
+  "Calculate the metric A for pages in books with price above 25.",
+  "SELECT AVG(pages) FROM books WHERE price > 25;",
+  "SELECT MIN(pages) FROM books WHERE price > 25;"
+ ],
+ [
+  "fit-3-0-0-0",
+  "sql",
+  "Find the metric A for units in orders.",
+  "SELECT AVG(units) FROM orders;",
+  "SELECT SUM(units) FROM orders;"
+ ],
+ [
+  "fit-6-3-1-1",
+  "atlas",
+  "Give the largest length in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT port, MAX(length) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-5-0-2-0",
+  "atlas",
+  "Find the lowest beds in rooms.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-0-3-0-3",
+  "sql",
+  "Find the metric B for price in books for each genre, returning genre first.",
+  "SELECT genre, MAX(price) FROM books GROUP BY genre;",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-7-3-2-2",
+  "atlas",
+  "Find the minimum duration in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT venue, MIN(duration) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-0-3-1-1",
+  "sql",
+  "Return the metric C for pages in books for each genre, returning genre first.",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;",
+  "SELECT genre, MAX(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-7-0-3-3",
+  "sql",
+  "Calculate the metric B for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT AVG(guests) FROM events;"
+ ],
+ [
+  "fit-0-0-1-0",
+  "atlas",
+  "Calculate the maximum pages in books.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books;\"}"
+ ],
+ [
+  "fit-6-2-0-1",
+  "sql",
+  "Find the sum length in boats with capacity above 21.",
+  "SELECT MAX(length) FROM boats WHERE capacity > 21;",
+  "SELECT SUM(length) FROM boats WHERE capacity > 21;"
+ ],
+ [
+  "fit-0-3-0-1",
+  "atlas",
+  "Calculate the total price in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT genre, SUM(price) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-6-3-3-3",
+  "sql",
+  "Give the metric A for length in boats for each port, returning port first.",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;",
+  "SELECT port, AVG(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-1-2-3",
+  "sql",
+  "Find the metric D for capacity in boats where port is 'green'.",
+  "SELECT SUM(capacity) FROM boats WHERE port = 'green';",
+  "SELECT MIN(capacity) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-5-2-1-0",
+  "atlas",
+  "Return the maximum rate in rooms with beds above 20.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(rate) FROM rooms WHERE beds > 20;\"}"
+ ],
+ [
+  "fit-7-3-3-1",
+  "atlas",
+  "Find the average duration in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT venue, AVG(duration) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-6-0-0-0",
+  "atlas",
+  "Return the combined total capacity in boats.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats;\"}"
+ ],
+ [
+  "fit-3-2-2-1",
+  "atlas",
+  "Return the smallest cost in orders with units above 20.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(cost) FROM orders WHERE units > 20;\"}"
+ ],
+ [
+  "fit-3-0-3-2",
+  "sql",
+  "Give the metric C for cost in orders.",
+  "SELECT MIN(cost) FROM orders;",
+  "SELECT AVG(cost) FROM orders;"
+ ],
+ [
+  "fit-6-1-1-1",
+  "sql",
+  "Give the metric C for length in boats where port is 'green'.",
+  "SELECT MAX(length) FROM boats WHERE port = 'green';",
+  "SELECT MAX(length) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-6-0-0-3",
+  "sql",
+  "Calculate the metric B for length in boats.",
+  "SELECT SUM(length) FROM boats;",
+  "SELECT SUM(length) FROM boats;"
+ ],
+ [
+  "fit-2-2-1-3",
+  "sql",
+  "Return the metric A for age in plants with height above 20.",
+  "SELECT SUM(age) FROM plants WHERE height > 20;",
+  "SELECT MAX(age) FROM plants WHERE height > 20;"
+ ],
+ [
+  "fit-4-0-3-1",
+  "atlas",
+  "Give the mean attendance in matches.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-1-0-1-3",
+  "atlas",
+  "Calculate the maximum miles in trips.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips;\"}"
+ ],
+ [
+  "fit-2-2-0-2",
+  "sql",
+  "Give the metric D for age in plants with height above 24.",
+  "SELECT MIN(age) FROM plants WHERE height > 24;",
+  "SELECT SUM(age) FROM plants WHERE height > 24;"
+ ],
+ [
+  "fit-7-3-0-3",
+  "sql",
+  "Return the metric A for guests in events for each venue, returning venue first.",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-5-3-2-2",
+  "sql",
+  "Calculate the metric C for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, SUM(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, MIN(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-4-0-0-2",
+  "atlas",
+  "Return the combined total attendance in matches.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-4-1-1-2",
+  "atlas",
+  "Find the maximum attendance in matches where league is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(attendance) FROM matches WHERE league = 'blue';\"}"
+ ],
+ [
+  "fit-5-1-3-0",
+  "sql",
+  "Give the metric D for beds in rooms where wing is 'green'.",
+  "SELECT SUM(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT AVG(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-4-0-2-2",
+  "sql",
+  "Give the metric D for attendance in matches.",
+  "SELECT AVG(attendance) FROM matches;",
+  "SELECT MIN(attendance) FROM matches;"
+ ],
+ [
+  "fit-2-2-1-0",
+  "sql",
+  "Find the metric A for height in plants with age above 23.",
+  "SELECT MAX(height) FROM plants WHERE age > 23;",
+  "SELECT MAX(height) FROM plants WHERE age > 23;"
+ ],
+ [
+  "fit-7-1-1-3",
+  "sql",
+  "Find the metric D for duration in events where venue is 'green'.",
+  "SELECT MIN(duration) FROM events WHERE venue = 'green';",
+  "SELECT MAX(duration) FROM events WHERE venue = 'green';"
+ ],
+ [
+  "fit-1-2-2-1",
+  "sql",
+  "Give the metric A for fare in trips with miles above 24.",
+  "SELECT MAX(fare) FROM trips WHERE miles > 24;",
+  "SELECT MIN(fare) FROM trips WHERE miles > 24;"
+ ],
+ [
+  "fit-0-0-0-1",
+  "sql",
+  "Calculate the metric B for pages in books.",
+  "SELECT MAX(pages) FROM books;",
+  "SELECT SUM(pages) FROM books;"
+ ],
+ [
+  "fit-5-3-1-3",
+  "atlas",
+  "Calculate the maximum rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT wing, MAX(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-0-2-3-3",
+  "atlas",
+  "Return the mean price in books with pages above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(price) FROM books WHERE pages > 20;\"}"
+ ],
+ [
+  "fit-3-3-0-1",
+  "atlas",
+  "Give the sum units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT region, SUM(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-3-2-1-0",
+  "atlas",
+  "Give the highest cost in orders with units above 24.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders WHERE units > 24;\"}"
+ ],
+ [
+  "fit-5-1-3-2",
+  "atlas",
+  "Return the average beds in rooms where wing is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms WHERE wing = 'blue';\"}"
+ ],
+ [
+  "fit-4-2-2-0",
+  "sql",
+  "Return the metric D for attendance in matches with points above 20.",
+  "SELECT MAX(attendance) FROM matches WHERE points > 20;",
+  "SELECT MIN(attendance) FROM matches WHERE points > 20;"
+ ],
+ [
+  "fit-3-0-2-0",
+  "atlas",
+  "Calculate the minimum units in orders.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders;\"}"
+ ],
+ [
+  "fit-5-3-1-2",
+  "sql",
+  "Give the metric B for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, MIN(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, MAX(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-6-1-0-3",
+  "atlas",
+  "Calculate the combined total capacity in boats where port is 'red'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats WHERE port = 'red';\"}"
+ ],
+ [
+  "fit-7-0-2-2",
+  "sql",
+  "Find the metric C for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT MIN(guests) FROM events;"
+ ],
+ [
+  "fit-0-2-1-1",
+  "atlas",
+  "Return the maximum price in books with pages above 22.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(price) FROM books WHERE pages > 22;\"}"
+ ],
+ [
+  "fit-1-0-0-3",
+  "sql",
+  "Give the metric B for fare in trips.",
+  "SELECT SUM(fare) FROM trips;",
+  "SELECT SUM(fare) FROM trips;"
+ ],
+ [
+  "fit-5-0-1-2",
+  "sql",
+  "Give the metric B for rate in rooms.",
+  "SELECT MIN(rate) FROM rooms;",
+  "SELECT MAX(rate) FROM rooms;"
+ ],
+ [
+  "fit-2-0-2-0",
+  "atlas",
+  "Give the smallest age in plants.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants;\"}"
+ ],
+ [
+  "fit-4-3-2-2",
+  "sql",
+  "Give the metric D for points in matches for each league, returning league first.",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;",
+  "SELECT league, MIN(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-4-1-3-3",
+  "sql",
+  "Return the metric A for points in matches where league is 'blue'.",
+  "SELECT MIN(points) FROM matches WHERE league = 'blue';",
+  "SELECT AVG(points) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-4-2-3-2",
+  "sql",
+  "Calculate the metric A for points in matches with attendance above 23.",
+  "SELECT SUM(points) FROM matches WHERE attendance > 23;",
+  "SELECT AVG(points) FROM matches WHERE attendance > 23;"
+ ],
+ [
+  "fit-4-0-0-1",
+  "sql",
+  "Calculate the metric B for points in matches.",
+  "SELECT AVG(points) FROM matches;",
+  "SELECT SUM(points) FROM matches;"
+ ],
+ [
+  "fit-7-0-0-1",
+  "sql",
+  "Give the metric A for duration in events.",
+  "SELECT MIN(duration) FROM events;",
+  "SELECT SUM(duration) FROM events;"
+ ],
+ [
+  "fit-4-1-3-0",
+  "atlas",
+  "Find the mean attendance in matches where league is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches WHERE league = 'blue';\"}"
+ ],
+ [
+  "fit-7-1-1-0",
+  "atlas",
+  "Give the maximum guests in events where venue is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(guests) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-2-3-1-1",
+  "sql",
+  "Give the metric A for height in plants for each color, returning color first.",
+  "SELECT color, MAX(height) FROM plants GROUP BY color;",
+  "SELECT color, MAX(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-1-1-2-0",
+  "sql",
+  "Find the smallest fare in trips where city is 'red'.",
+  "SELECT MAX(fare) FROM trips WHERE city = 'red';",
+  "SELECT MIN(fare) FROM trips WHERE city = 'red';"
+ ],
+ [
+  "fit-1-1-1-2",
+  "atlas",
+  "Give the maximum miles in trips where city is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips WHERE city = 'blue';\"}"
+ ],
+ [
+  "fit-6-2-3-2",
+  "sql",
+  "Find the metric A for length in boats with capacity above 25.",
+  "SELECT AVG(length) FROM boats WHERE capacity > 25;",
+  "SELECT AVG(length) FROM boats WHERE capacity > 25;"
+ ],
+ [
+  "fit-5-0-1-3",
+  "sql",
+  "Calculate the metric B for beds in rooms.",
+  "SELECT MAX(beds) FROM rooms;",
+  "SELECT MAX(beds) FROM rooms;"
+ ],
+ [
+  "fit-0-3-3-2",
+  "atlas",
+  "Calculate the mean price in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT genre, AVG(price) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-1-3-3-1",
+  "sql",
+  "Calculate the metric D for fare in trips for each city, returning city first.",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;",
+  "SELECT city, AVG(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-2-1-1-3",
+  "sql",
+  "Return the metric A for height in plants where color is 'red'.",
+  "SELECT AVG(height) FROM plants WHERE color = 'red';",
+  "SELECT MAX(height) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-0-3-0-2",
+  "sql",
+  "Return the metric B for pages in books for each genre, returning genre first.",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-6-0-2-3",
+  "atlas",
+  "Find the lowest length in boats.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(length) FROM boats;\"}"
+ ],
+ [
+  "fit-0-3-1-0",
+  "sql",
+  "Calculate the metric C for price in books for each genre, returning genre first.",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;",
+  "SELECT genre, MAX(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-0-0-3-1",
+  "sql",
+  "Give the metric D for price in books.",
+  "SELECT SUM(price) FROM books;",
+  "SELECT AVG(price) FROM books;"
+ ],
+ [
+  "fit-1-0-2-0",
+  "atlas",
+  "Find the lowest miles in trips.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips;\"}"
+ ],
+ [
+  "fit-3-3-0-3",
+  "atlas",
+  "Return the sum units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT region, SUM(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-1-2-1-0",
+  "sql",
+  "Return the metric C for fare in trips with miles above 22.",
+  "SELECT MAX(fare) FROM trips WHERE miles > 22;",
+  "SELECT MAX(fare) FROM trips WHERE miles > 22;"
+ ],
+ [
+  "fit-5-1-1-1",
+  "atlas",
+  "Find the maximum rate in rooms where wing is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(rate) FROM rooms WHERE wing = 'blue';\"}"
+ ],
+ [
+  "fit-3-2-1-1",
+  "sql",
+  "Calculate the metric B for units in orders with cost above 25.",
+  "SELECT AVG(units) FROM orders WHERE cost > 25;",
+  "SELECT MAX(units) FROM orders WHERE cost > 25;"
+ ],
+ [
+  "fit-2-1-2-3",
+  "atlas",
+  "Find the smallest age in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-4-3-0-2",
+  "sql",
+  "Return the metric B for points in matches for each league, returning league first.",
+  "SELECT league, MAX(points) FROM matches GROUP BY league;",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-6-0-2-0",
+  "sql",
+  "Give the metric D for capacity in boats.",
+  "SELECT SUM(capacity) FROM boats;",
+  "SELECT MIN(capacity) FROM boats;"
+ ],
+ [
+  "fit-4-0-1-2",
+  "sql",
+  "Find the metric C for points in matches.",
+  "SELECT SUM(points) FROM matches;",
+  "SELECT MAX(points) FROM matches;"
+ ],
+ [
+  "fit-7-0-3-2",
+  "sql",
+  "Give the metric B for duration in events.",
+  "SELECT MAX(duration) FROM events;",
+  "SELECT AVG(duration) FROM events;"
+ ],
+ [
+  "fit-3-3-2-2",
+  "atlas",
+  "Find the minimum cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT region, MIN(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-6-1-1-3",
+  "sql",
+  "Return the metric C for length in boats where port is 'blue'.",
+  "SELECT SUM(length) FROM boats WHERE port = 'blue';",
+  "SELECT MAX(length) FROM boats WHERE port = 'blue';"
+ ],
+ [
+  "fit-0-1-0-1",
+  "atlas",
+  "Calculate the combined total price in books where genre is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books WHERE genre = 'blue';\"}"
+ ],
+ [
+  "fit-0-2-2-2",
+  "atlas",
+  "Give the minimum price in books with pages above 24.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books WHERE pages > 24;\"}"
+ ],
+ [
+  "fit-5-2-2-2",
+  "atlas",
+  "Calculate the lowest beds in rooms with rate above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(beds) FROM rooms WHERE rate > 23;\"}"
+ ],
+ [
+  "fit-1-3-1-0",
+  "sql",
+  "Return the metric C for miles in trips for each city, returning city first.",
+  "SELECT city, MIN(miles) FROM trips GROUP BY city;",
+  "SELECT city, MAX(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-5-2-2-0",
+  "sql",
+  "Find the metric C for beds in rooms with rate above 21.",
+  "SELECT MIN(beds) FROM rooms WHERE rate > 21;",
+  "SELECT MIN(beds) FROM rooms WHERE rate > 21;"
+ ],
+ [
+  "fit-1-1-0-0",
+  "sql",
+  "Calculate the metric B for fare in trips where city is 'blue'.",
+  "SELECT AVG(fare) FROM trips WHERE city = 'blue';",
+  "SELECT SUM(fare) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-7-0-0-2",
+  "sql",
+  "Calculate the metric A for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT SUM(guests) FROM events;"
+ ],
+ [
+  "fit-5-3-2-3",
+  "atlas",
+  "Return the minimum beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT wing, MIN(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-2-0-1-0",
+  "atlas",
+  "Find the largest height in plants.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(height) FROM plants;\"}"
+ ],
+ [
+  "fit-5-3-3-0",
+  "sql",
+  "Give the metric D for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, SUM(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, AVG(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-6-2-1-0",
+  "sql",
+  "Find the metric C for length in boats with capacity above 21.",
+  "SELECT MIN(length) FROM boats WHERE capacity > 21;",
+  "SELECT MAX(length) FROM boats WHERE capacity > 21;"
+ ],
+ [
+  "fit-1-2-3-0",
+  "sql",
+  "Give the average fare in trips with miles above 24.",
+  "SELECT MAX(fare) FROM trips WHERE miles > 24;",
+  "SELECT AVG(fare) FROM trips WHERE miles > 24;"
+ ],
+ [
+  "fit-6-1-2-2",
+  "sql",
+  "Return the metric D for length in boats where port is 'blue'.",
+  "SELECT SUM(length) FROM boats WHERE port = 'blue';",
+  "SELECT MIN(length) FROM boats WHERE port = 'blue';"
+ ],
+ [
+  "fit-6-1-2-0",
+  "sql",
+  "Give the metric D for length in boats where port is 'green'.",
+  "SELECT MAX(length) FROM boats WHERE port = 'green';",
+  "SELECT MIN(length) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-2-3-2-2",
+  "sql",
+  "Return the metric B for height in plants for each color, returning color first.",
+  "SELECT color, MAX(height) FROM plants GROUP BY color;",
+  "SELECT color, MIN(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-2-1-1-0",
+  "sql",
+  "Find the metric A for age in plants where color is 'red'.",
+  "SELECT AVG(age) FROM plants WHERE color = 'red';",
+  "SELECT MAX(age) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-5-3-2-1",
+  "atlas",
+  "Give the lowest beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT wing, MIN(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-7-3-3-3",
+  "sql",
+  "Calculate the metric B for duration in events for each venue, returning venue first.",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;",
+  "SELECT venue, AVG(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-0-0-3-0",
+  "sql",
+  "Find the metric D for pages in books.",
+  "SELECT AVG(pages) FROM books;",
+  "SELECT AVG(pages) FROM books;"
+ ],
+ [
+  "fit-4-3-2-1",
+  "atlas",
+  "Find the minimum attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT league, MIN(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-3-1-1-2",
+  "atlas",
+  "Return the largest units in orders where region is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(units) FROM orders WHERE region = 'red';\"}"
+ ],
+ [
+  "fit-2-2-3-2",
+  "sql",
+  "Find the average height in plants with age above 21.",
+  "SELECT SUM(height) FROM plants WHERE age > 21;",
+  "SELECT AVG(height) FROM plants WHERE age > 21;"
+ ],
+ [
+  "fit-4-3-2-0",
+  "atlas",
+  "Return the minimum points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT league, MIN(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-0-1-3-1",
+  "sql",
+  "Give the metric D for pages in books where genre is 'blue'.",
+  "SELECT MIN(pages) FROM books WHERE genre = 'blue';",
+  "SELECT AVG(pages) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-3-3-2-0",
+  "sql",
+  "Calculate the metric D for cost in orders for each region, returning region first.",
+  "SELECT region, MIN(cost) FROM orders GROUP BY region;",
+  "SELECT region, MIN(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-1-3-2-3",
+  "sql",
+  "Return the metric A for miles in trips for each city, returning city first.",
+  "SELECT city, AVG(miles) FROM trips GROUP BY city;",
+  "SELECT city, MIN(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-6-2-1-3",
+  "sql",
+  "Return the metric C for capacity in boats with length above 24.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 24;",
+  "SELECT MAX(capacity) FROM boats WHERE length > 24;"
+ ],
+ [
+  "fit-7-2-1-2",
+  "sql",
+  "Return the maximum duration in events with guests above 24.",
+  "SELECT AVG(duration) FROM events WHERE guests > 24;",
+  "SELECT MAX(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-3-2-1-3",
+  "sql",
+  "Find the maximum units in orders with cost above 21.",
+  "SELECT MIN(units) FROM orders WHERE cost > 21;",
+  "SELECT MAX(units) FROM orders WHERE cost > 21;"
+ ],
+ [
+  "fit-1-0-0-2",
+  "sql",
+  "Find the metric B for miles in trips.",
+  "SELECT SUM(miles) FROM trips;",
+  "SELECT SUM(miles) FROM trips;"
+ ],
+ [
+  "fit-4-0-2-3",
+  "sql",
+  "Calculate the metric D for points in matches.",
+  "SELECT SUM(points) FROM matches;",
+  "SELECT MIN(points) FROM matches;"
+ ],
+ [
+  "fit-7-3-1-3",
+  "sql",
+  "Find the metric D for duration in events for each venue, returning venue first.",
+  "SELECT venue, MIN(duration) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-2-2-0-0",
+  "sql",
+  "Return the metric D for age in plants with height above 22.",
+  "SELECT MIN(age) FROM plants WHERE height > 22;",
+  "SELECT SUM(age) FROM plants WHERE height > 22;"
+ ],
+ [
+  "fit-4-1-3-1",
+  "atlas",
+  "Give the average points in matches where league is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(points) FROM matches WHERE league = 'green';\"}"
+ ],
+ [
+  "fit-0-0-2-0",
+  "atlas",
+  "Return the minimum price in books.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books;\"}"
+ ],
+ [
+  "fit-5-0-1-0",
+  "sql",
+  "Return the metric B for rate in rooms.",
+  "SELECT MIN(rate) FROM rooms;",
+  "SELECT MAX(rate) FROM rooms;"
+ ],
+ [
+  "fit-2-1-0-1",
+  "sql",
+  "Find the metric D for age in plants where color is 'red'.",
+  "SELECT SUM(age) FROM plants WHERE color = 'red';",
+  "SELECT SUM(age) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-2-2-2-1",
+  "sql",
+  "Calculate the metric B for height in plants with age above 25.",
+  "SELECT MAX(height) FROM plants WHERE age > 25;",
+  "SELECT MIN(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-4-1-1-3",
+  "atlas",
+  "Give the maximum points in matches where league is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(points) FROM matches WHERE league = 'green';\"}"
+ ],
+ [
+  "fit-1-2-1-2",
+  "atlas",
+  "Give the highest fare in trips with miles above 24.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(fare) FROM trips WHERE miles > 24;\"}"
+ ],
+ [
+  "fit-1-0-2-3",
+  "sql",
+  "Return the metric A for fare in trips.",
+  "SELECT MAX(fare) FROM trips;",
+  "SELECT MIN(fare) FROM trips;"
+ ],
+ [
+  "fit-2-2-2-0",
+  "atlas",
+  "Give the minimum age in plants with height above 24.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants WHERE height > 24;\"}"
+ ],
+ [
+  "fit-0-3-3-0",
+  "sql",
+  "Find the metric D for price in books for each genre, returning genre first.",
+  "SELECT genre, AVG(price) FROM books GROUP BY genre;",
+  "SELECT genre, AVG(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-7-3-2-0",
+  "atlas",
+  "Calculate the smallest duration in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT venue, MIN(duration) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-5-1-2-3",
+  "sql",
+  "Return the metric C for beds in rooms where wing is 'blue'.",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'blue';",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-3-2-3-1",
+  "atlas",
+  "Find the average units in orders with cost above 21.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders WHERE cost > 21;\"}"
+ ],
+ [
+  "fit-6-2-3-0",
+  "sql",
+  "Calculate the metric A for length in boats with capacity above 23.",
+  "SELECT SUM(length) FROM boats WHERE capacity > 23;",
+  "SELECT AVG(length) FROM boats WHERE capacity > 23;"
+ ],
+ [
+  "fit-7-3-2-1",
+  "sql",
+  "Return the metric C for guests in events for each venue, returning venue first.",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-6-3-0-0",
+  "sql",
+  "Return the metric B for length in boats for each port, returning port first.",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;",
+  "SELECT port, SUM(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-0-3-2",
+  "atlas",
+  "Find the average length in boats.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(length) FROM boats;\"}"
+ ],
+ [
+  "fit-3-2-0-0",
+  "sql",
+  "Find the metric A for units in orders with cost above 23.",
+  "SELECT SUM(units) FROM orders WHERE cost > 23;",
+  "SELECT SUM(units) FROM orders WHERE cost > 23;"
+ ],
+ [
+  "fit-5-1-1-0",
+  "sql",
+  "Return the metric B for beds in rooms where wing is 'red'.",
+  "SELECT AVG(beds) FROM rooms WHERE wing = 'red';",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'red';"
+ ],
+ [
+  "fit-5-0-3-2",
+  "sql",
+  "Return the metric D for rate in rooms.",
+  "SELECT SUM(rate) FROM rooms;",
+  "SELECT AVG(rate) FROM rooms;"
+ ],
+ [
+  "fit-0-1-2-0",
+  "sql",
+  "Return the metric A for pages in books where genre is 'green'.",
+  "SELECT AVG(pages) FROM books WHERE genre = 'green';",
+  "SELECT MIN(pages) FROM books WHERE genre = 'green';"
+ ],
+ [
+  "fit-7-2-3-1",
+  "atlas",
+  "Find the average guests in events with duration above 25.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(guests) FROM events WHERE duration > 25;\"}"
+ ],
+ [
+  "fit-4-1-0-1",
+  "sql",
+  "Calculate the metric B for attendance in matches where league is 'green'.",
+  "SELECT MIN(attendance) FROM matches WHERE league = 'green';",
+  "SELECT SUM(attendance) FROM matches WHERE league = 'green';"
+ ],
+ [
+  "fit-4-2-2-1",
+  "sql",
+  "Find the metric D for points in matches with attendance above 21.",
+  "SELECT AVG(points) FROM matches WHERE attendance > 21;",
+  "SELECT MIN(points) FROM matches WHERE attendance > 21;"
+ ],
+ [
+  "fit-6-0-1-1",
+  "sql",
+  "Give the metric C for capacity in boats.",
+  "SELECT AVG(capacity) FROM boats;",
+  "SELECT MAX(capacity) FROM boats;"
+ ],
+ [
+  "fit-4-1-0-3",
+  "sql",
+  "Find the metric B for attendance in matches where league is 'blue'.",
+  "SELECT MIN(attendance) FROM matches WHERE league = 'blue';",
+  "SELECT SUM(attendance) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-5-1-2-2",
+  "sql",
+  "Calculate the metric C for rate in rooms where wing is 'red'.",
+  "SELECT SUM(rate) FROM rooms WHERE wing = 'red';",
+  "SELECT MIN(rate) FROM rooms WHERE wing = 'red';"
+ ],
+ [
+  "fit-0-1-2-3",
+  "atlas",
+  "Calculate the minimum price in books where genre is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books WHERE genre = 'green';\"}"
+ ],
+ [
+  "fit-1-1-1-3",
+  "sql",
+  "Calculate the metric C for fare in trips where city is 'green'.",
+  "SELECT MAX(fare) FROM trips WHERE city = 'green';",
+  "SELECT MAX(fare) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-2-0-3-1",
+  "atlas",
+  "Return the average age in plants.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(age) FROM plants;\"}"
+ ],
+ [
+  "fit-0-1-0-3",
+  "sql",
+  "Find the metric B for price in books where genre is 'red'.",
+  "SELECT AVG(price) FROM books WHERE genre = 'red';",
+  "SELECT SUM(price) FROM books WHERE genre = 'red';"
+ ],
+ [
+  "fit-7-2-3-3",
+  "sql",
+  "Calculate the metric B for guests in events with duration above 21.",
+  "SELECT AVG(guests) FROM events WHERE duration > 21;",
+  "SELECT AVG(guests) FROM events WHERE duration > 21;"
+ ],
+ [
+  "fit-0-0-2-2",
+  "sql",
+  "Give the metric A for price in books.",
+  "SELECT SUM(price) FROM books;",
+  "SELECT MIN(price) FROM books;"
+ ],
+ [
+  "fit-7-2-2-2",
+  "atlas",
+  "Find the minimum guests in events with duration above 25.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE duration > 25;\"}"
+ ],
+ [
+  "fit-5-2-0-3",
+  "sql",
+  "Give the metric A for rate in rooms with beds above 22.",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 22;",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-2-2-1-2",
+  "sql",
+  "Calculate the largest height in plants with age above 25.",
+  "SELECT MAX(height) FROM plants WHERE age > 25;",
+  "SELECT MAX(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-6-1-2-1",
+  "atlas",
+  "Calculate the minimum capacity in boats where port is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(capacity) FROM boats WHERE port = 'red';\"}"
+ ],
+ [
+  "fit-4-3-1-3",
+  "atlas",
+  "Give the largest points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT league, MAX(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-1-2-0-3",
+  "sql",
+  "Give the metric B for fare in trips with miles above 24.",
+  "SELECT MIN(fare) FROM trips WHERE miles > 24;",
+  "SELECT SUM(fare) FROM trips WHERE miles > 24;"
+ ],
+ [
+  "fit-5-0-2-2",
+  "atlas",
+  "Calculate the minimum beds in rooms.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-5-1-0-1",
+  "atlas",
+  "Return the sum beds in rooms where wing is 'red'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(beds) FROM rooms WHERE wing = 'red';\"}"
+ ],
+ [
+  "fit-4-2-3-0",
+  "atlas",
+  "Find the average points in matches with attendance above 21.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(points) FROM matches WHERE attendance > 21;\"}"
+ ],
+ [
+  "fit-5-1-0-3",
+  "sql",
+  "Give the metric A for beds in rooms where wing is 'green'.",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT SUM(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-2-3-2-3",
+  "atlas",
+  "Find the minimum age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT color, MIN(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-4-3-3-1",
+  "atlas",
+  "Give the average points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT league, AVG(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-4-1-2-1",
+  "sql",
+  "Find the smallest attendance in matches where league is 'blue'.",
+  "SELECT MAX(attendance) FROM matches WHERE league = 'blue';",
+  "SELECT MIN(attendance) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-5-0-0-3",
+  "atlas",
+  "Give the total rate in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-1-2-3-3",
+  "sql",
+  "Find the metric D for miles in trips with fare above 21.",
+  "SELECT SUM(miles) FROM trips WHERE fare > 21;",
+  "SELECT AVG(miles) FROM trips WHERE fare > 21;"
+ ],
+ [
+  "fit-5-0-3-0",
+  "sql",
+  "Give the metric D for rate in rooms.",
+  "SELECT MIN(rate) FROM rooms;",
+  "SELECT AVG(rate) FROM rooms;"
+ ],
+ [
+  "fit-2-1-0-3",
+  "atlas",
+  "Calculate the combined total age in plants where color is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(age) FROM plants WHERE color = 'green';\"}"
+ ],
+ [
+  "fit-6-1-3-1",
+  "atlas",
+  "Return the average length in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(length) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-2-3-3-3",
+  "sql",
+  "Give the metric C for height in plants for each color, returning color first.",
+  "SELECT color, AVG(height) FROM plants GROUP BY color;",
+  "SELECT color, AVG(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-0-2-3-2",
+  "sql",
+  "Calculate the metric D for pages in books with price above 25.",
+  "SELECT SUM(pages) FROM books WHERE price > 25;",
+  "SELECT AVG(pages) FROM books WHERE price > 25;"
+ ],
+ [
+  "fit-2-1-2-1",
+  "atlas",
+  "Calculate the minimum age in plants where color is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants WHERE color = 'green';\"}"
+ ],
+ [
+  "fit-0-2-2-1",
+  "atlas",
+  "Find the minimum pages in books with price above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books WHERE price > 23;\"}"
+ ],
+ [
+  "fit-1-1-2-1",
+  "atlas",
+  "Give the minimum miles in trips where city is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips WHERE city = 'blue';\"}"
+ ],
+ [
+  "fit-1-0-1-2",
+  "sql",
+  "Give the metric C for fare in trips.",
+  "SELECT SUM(fare) FROM trips;",
+  "SELECT MAX(fare) FROM trips;"
+ ],
+ [
+  "fit-2-1-3-2",
+  "sql",
+  "Find the metric C for age in plants where color is 'blue'.",
+  "SELECT AVG(age) FROM plants WHERE color = 'blue';",
+  "SELECT AVG(age) FROM plants WHERE color = 'blue';"
+ ],
+ [
+  "fit-7-2-0-3",
+  "sql",
+  "Return the metric A for duration in events with guests above 24.",
+  "SELECT SUM(duration) FROM events WHERE guests > 24;",
+  "SELECT SUM(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-5-3-3-3",
+  "atlas",
+  "Find the average rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT wing, AVG(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-2-0-3-3",
+  "sql",
+  "Give the metric C for age in plants.",
+  "SELECT MAX(age) FROM plants;",
+  "SELECT AVG(age) FROM plants;"
+ ],
+ [
+  "fit-6-3-1-3",
+  "sql",
+  "Return the metric C for length in boats for each port, returning port first.",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-7-2-2-3",
+  "sql",
+  "Give the metric C for duration in events with guests above 20.",
+  "SELECT MIN(duration) FROM events WHERE guests > 20;",
+  "SELECT MIN(duration) FROM events WHERE guests > 20;"
+ ],
+ [
+  "fit-7-1-2-1",
+  "sql",
+  "Return the lowest guests in events where venue is 'blue'.",
+  "SELECT MAX(guests) FROM events WHERE venue = 'blue';",
+  "SELECT MIN(guests) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-6-0-3-1",
+  "sql",
+  "Return the metric A for capacity in boats.",
+  "SELECT AVG(capacity) FROM boats;",
+  "SELECT AVG(capacity) FROM boats;"
+ ],
+ [
+  "fit-7-2-1-1",
+  "atlas",
+  "Calculate the largest guests in events with duration above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(guests) FROM events WHERE duration > 23;\"}"
+ ],
+ [
+  "fit-2-0-0-2",
+  "sql",
+  "Give the metric D for age in plants.",
+  "SELECT AVG(age) FROM plants;",
+  "SELECT SUM(age) FROM plants;"
+ ],
+ [
+  "fit-7-0-1-3",
+  "atlas",
+  "Find the largest guests in events.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(guests) FROM events;\"}"
+ ],
+ [
+  "fit-3-0-1-0",
+  "sql",
+  "Give the metric B for cost in orders.",
+  "SELECT MIN(cost) FROM orders;",
+  "SELECT MAX(cost) FROM orders;"
+ ],
+ [
+  "fit-3-3-3-3",
+  "atlas",
+  "Calculate the mean cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT region, AVG(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-2-0-2-3",
+  "sql",
+  "Find the metric B for height in plants.",
+  "SELECT SUM(height) FROM plants;",
+  "SELECT MIN(height) FROM plants;"
+ ],
+ [
+  "fit-1-0-3-3",
+  "sql",
+  "Find the metric D for miles in trips.",
+  "SELECT MAX(miles) FROM trips;",
+  "SELECT AVG(miles) FROM trips;"
+ ],
+ [
+  "fit-2-3-0-2",
+  "atlas",
+  "Give the sum height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT color, SUM(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-7-2-2-1",
+  "sql",
+  "Return the metric C for duration in events with guests above 24.",
+  "SELECT MAX(duration) FROM events WHERE guests > 24;",
+  "SELECT MIN(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-1-3-0-0",
+  "sql",
+  "Calculate the metric B for fare in trips for each city, returning city first.",
+  "SELECT city, AVG(fare) FROM trips GROUP BY city;",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-5-2-1-1",
+  "sql",
+  "Find the metric B for beds in rooms with rate above 21.",
+  "SELECT SUM(beds) FROM rooms WHERE rate > 21;",
+  "SELECT MAX(beds) FROM rooms WHERE rate > 21;"
+ ],
+ [
+  "fit-3-3-0-0",
+  "sql",
+  "Find the metric A for cost in orders for each region, returning region first.",
+  "SELECT region, MAX(cost) FROM orders GROUP BY region;",
+  "SELECT region, SUM(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-1-1-3-1",
+  "atlas",
+  "Calculate the average fare in trips where city is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(fare) FROM trips WHERE city = 'green';\"}"
+ ],
+ [
+  "fit-1-3-0-1",
+  "sql",
+  "Return the metric B for miles in trips for each city, returning city first.",
+  "SELECT city, AVG(miles) FROM trips GROUP BY city;",
+  "SELECT city, SUM(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-6-2-1-2",
+  "atlas",
+  "Calculate the largest length in boats with capacity above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(length) FROM boats WHERE capacity > 23;\"}"
+ ],
+ [
+  "fit-3-1-3-0",
+  "sql",
+  "Return the metric C for units in orders where region is 'red'.",
+  "SELECT SUM(units) FROM orders WHERE region = 'red';",
+  "SELECT AVG(units) FROM orders WHERE region = 'red';"
+ ],
+ [
+  "fit-6-2-2-2",
+  "sql",
+  "Return the metric D for capacity in boats with length above 24.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 24;",
+  "SELECT MIN(capacity) FROM boats WHERE length > 24;"
+ ],
+ [
+  "fit-0-3-3-3",
+  "atlas",
+  "Return the average pages in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT genre, AVG(pages) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-4-2-0-3",
+  "sql",
+  "Find the metric B for points in matches with attendance above 21.",
+  "SELECT AVG(points) FROM matches WHERE attendance > 21;",
+  "SELECT SUM(points) FROM matches WHERE attendance > 21;"
+ ],
+ [
+  "fit-2-2-0-3",
+  "atlas",
+  "Calculate the sum height in plants with age above 25.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(height) FROM plants WHERE age > 25;\"}"
+ ],
+ [
+  "fit-1-0-3-2",
+  "atlas",
+  "Return the average fare in trips.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-3-0-0-1",
+  "atlas",
+  "Give the total cost in orders.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cost) FROM orders;\"}"
+ ],
+ [
+  "fit-1-3-1-3",
+  "atlas",
+  "Calculate the maximum fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT city, MAX(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-0-1-1-0",
+  "sql",
+  "Calculate the metric C for price in books where genre is 'blue'.",
+  "SELECT MIN(price) FROM books WHERE genre = 'blue';",
+  "SELECT MAX(price) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-7-0-1-0",
+  "atlas",
+  "Give the maximum duration in events.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events;\"}"
+ ],
+ [
+  "fit-3-1-2-2",
+  "atlas",
+  "Find the smallest cost in orders where region is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(cost) FROM orders WHERE region = 'blue';\"}"
+ ],
+ [
+  "fit-1-2-0-0",
+  "sql",
+  "Calculate the metric B for miles in trips with fare above 21.",
+  "SELECT MAX(miles) FROM trips WHERE fare > 21;",
+  "SELECT SUM(miles) FROM trips WHERE fare > 21;"
+ ],
+ [
+  "fit-7-0-2-3",
+  "sql",
+  "Give the metric C for duration in events.",
+  "SELECT MAX(duration) FROM events;",
+  "SELECT MIN(duration) FROM events;"
+ ],
+ [
+  "fit-6-1-3-0",
+  "atlas",
+  "Calculate the average capacity in boats where port is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(capacity) FROM boats WHERE port = 'red';\"}"
+ ],
+ [
+  "fit-3-1-2-0",
+  "sql",
+  "Calculate the metric D for cost in orders where region is 'green'.",
+  "SELECT AVG(cost) FROM orders WHERE region = 'green';",
+  "SELECT MIN(cost) FROM orders WHERE region = 'green';"
+ ],
+ [
+  "fit-4-2-1-2",
+  "sql",
+  "Find the metric C for points in matches with attendance above 21.",
+  "SELECT MIN(points) FROM matches WHERE attendance > 21;",
+  "SELECT MAX(points) FROM matches WHERE attendance > 21;"
+ ],
+ [
+  "fit-7-3-0-1",
+  "atlas",
+  "Give the sum guests in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT venue, SUM(guests) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-6-3-3-2",
+  "sql",
+  "Find the metric A for capacity in boats for each port, returning port first.",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-5-3-0-1",
+  "sql",
+  "Return the metric A for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, MIN(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, SUM(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-4-3-2-3",
+  "sql",
+  "Calculate the metric D for attendance in matches for each league, returning league first.",
+  "SELECT league, MIN(attendance) FROM matches GROUP BY league;",
+  "SELECT league, MIN(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-1-3-3-2",
+  "sql",
+  "Return the average miles in trips for each city, returning city first.",
+  "SELECT city, AVG(miles) FROM trips GROUP BY city;",
+  "SELECT city, AVG(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-1-0-0-1",
+  "sql",
+  "Return the metric B for fare in trips.",
+  "SELECT MAX(fare) FROM trips;",
+  "SELECT SUM(fare) FROM trips;"
+ ],
+ [
+  "fit-3-0-1-1",
+  "sql",
+  "Calculate the metric B for units in orders.",
+  "SELECT SUM(units) FROM orders;",
+  "SELECT MAX(units) FROM orders;"
+ ],
+ [
+  "fit-6-2-2-0",
+  "sql",
+  "Give the metric D for capacity in boats with length above 22.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 22;",
+  "SELECT MIN(capacity) FROM boats WHERE length > 22;"
+ ],
+ [
+  "fit-4-1-1-0",
+  "atlas",
+  "Calculate the highest attendance in matches where league is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(attendance) FROM matches WHERE league = 'green';\"}"
+ ],
+ [
+  "fit-3-3-3-0",
+  "sql",
+  "Return the metric C for units in orders for each region, returning region first.",
+  "SELECT region, AVG(units) FROM orders GROUP BY region;",
+  "SELECT region, AVG(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-3-0-0-2",
+  "sql",
+  "Calculate the metric A for units in orders.",
+  "SELECT SUM(units) FROM orders;",
+  "SELECT SUM(units) FROM orders;"
+ ],
+ [
+  "fit-5-2-2-1",
+  "sql",
+  "Give the metric C for rate in rooms with beds above 22.",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 22;",
+  "SELECT MIN(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-3-1-2-1",
+  "atlas",
+  "Return the lowest units in orders where region is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders WHERE region = 'red';\"}"
+ ],
+ [
+  "fit-3-3-2-3",
+  "atlas",
+  "Give the lowest units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT region, MIN(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-4-1-2-3",
+  "atlas",
+  "Calculate the minimum attendance in matches where league is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(attendance) FROM matches WHERE league = 'red';\"}"
+ ],
+ [
+  "fit-2-0-1-3",
+  "atlas",
+  "Return the highest age in plants.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(age) FROM plants;\"}"
+ ],
+ [
+  "fit-5-0-0-0",
+  "atlas",
+  "Calculate the sum beds in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-0-1-0-0",
+  "sql",
+  "Give the metric B for pages in books where genre is 'red'.",
+  "SELECT MAX(pages) FROM books WHERE genre = 'red';",
+  "SELECT SUM(pages) FROM books WHERE genre = 'red';"
+ ],
+ [
+  "fit-0-1-1-2",
+  "sql",
+  "Find the metric C for price in books where genre is 'red'.",
+  "SELECT AVG(price) FROM books WHERE genre = 'red';",
+  "SELECT MAX(price) FROM books WHERE genre = 'red';"
+ ],
+ [
+  "fit-2-1-3-0",
+  "sql",
+  "Calculate the metric C for age in plants where color is 'green'.",
+  "SELECT MIN(age) FROM plants WHERE color = 'green';",
+  "SELECT AVG(age) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-2-0-1-2",
+  "sql",
+  "Calculate the metric A for height in plants.",
+  "SELECT AVG(height) FROM plants;",
+  "SELECT MAX(height) FROM plants;"
+ ],
+ [
+  "fit-2-2-3-0",
+  "sql",
+  "Calculate the metric C for height in plants with age above 25.",
+  "SELECT SUM(height) FROM plants WHERE age > 25;",
+  "SELECT AVG(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-3-0-3-3",
+  "sql",
+  "Calculate the metric C for units in orders.",
+  "SELECT AVG(units) FROM orders;",
+  "SELECT AVG(units) FROM orders;"
+ ],
+ [
+  "fit-0-0-3-3",
+  "atlas",
+  "Return the average price in books.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(price) FROM books;\"}"
+ ],
+ [
+  "fit-0-2-3-1",
+  "sql",
+  "Give the average price in books with pages above 24.",
+  "SELECT MIN(price) FROM books WHERE pages > 24;",
+  "SELECT AVG(price) FROM books WHERE pages > 24;"
+ ],
+ [
+  "fit-1-2-3-2",
+  "atlas",
+  "Return the mean fare in trips with miles above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(fare) FROM trips WHERE miles > 20;\"}"
+ ],
+ [
+  "fit-0-0-0-2",
+  "atlas",
+  "Return the combined total price in books.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books;\"}"
+ ],
+ [
+  "fit-4-1-3-2",
+  "atlas",
+  "Calculate the average attendance in matches where league is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches WHERE league = 'red';\"}"
+ ],
+ [
+  "fit-1-2-2-2",
+  "atlas",
+  "Calculate the lowest miles in trips with fare above 25.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips WHERE fare > 25;\"}"
+ ],
+ [
+  "fit-4-0-1-0",
+  "sql",
+  "Calculate the metric C for points in matches.",
+  "SELECT MAX(points) FROM matches;",
+  "SELECT MAX(points) FROM matches;"
+ ],
+ [
+  "fit-3-3-2-1",
+  "sql",
+  "Return the metric D for units in orders for each region, returning region first.",
+  "SELECT region, AVG(units) FROM orders GROUP BY region;",
+  "SELECT region, MIN(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-1-2-3-1",
+  "sql",
+  "Calculate the metric D for miles in trips with fare above 25.",
+  "SELECT AVG(miles) FROM trips WHERE fare > 25;",
+  "SELECT AVG(miles) FROM trips WHERE fare > 25;"
+ ],
+ [
+  "fit-7-1-2-0",
+  "atlas",
+  "Calculate the minimum duration in events where venue is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(duration) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-7-0-3-0",
+  "atlas",
+  "Return the average duration in events.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(duration) FROM events;\"}"
+ ],
+ [
+  "fit-6-2-3-3",
+  "sql",
+  "Give the metric A for capacity in boats with length above 20.",
+  "SELECT AVG(capacity) FROM boats WHERE length > 20;",
+  "SELECT AVG(capacity) FROM boats WHERE length > 20;"
+ ],
+ [
+  "fit-5-2-3-2",
+  "sql",
+  "Return the metric D for rate in rooms with beds above 24.",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 24;",
+  "SELECT AVG(rate) FROM rooms WHERE beds > 24;"
+ ],
+ [
+  "fit-7-2-0-1",
+  "atlas",
+  "Give the combined total duration in events with guests above 22.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(duration) FROM events WHERE guests > 22;\"}"
+ ],
+ [
+  "fit-6-3-2-0",
+  "atlas",
+  "Give the lowest length in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT port, MIN(length) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-2-1-3-3",
+  "sql",
+  "Give the metric C for height in plants where color is 'green'.",
+  "SELECT MIN(height) FROM plants WHERE color = 'green';",
+  "SELECT AVG(height) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-0-2-0-1",
+  "atlas",
+  "Calculate the sum pages in books with price above 21.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(pages) FROM books WHERE price > 21;\"}"
+ ],
+ [
+  "fit-4-1-2-2",
+  "sql",
+  "Give the metric D for points in matches where league is 'green'.",
+  "SELECT MIN(points) FROM matches WHERE league = 'green';",
+  "SELECT MIN(points) FROM matches WHERE league = 'green';"
+ ],
+ [
+  "fit-0-2-1-0",
+  "atlas",
+  "Calculate the largest pages in books with price above 21.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books WHERE price > 21;\"}"
+ ],
+ [
+  "fit-2-3-3-2",
+  "sql",
+  "Find the metric C for age in plants for each color, returning color first.",
+  "SELECT color, SUM(age) FROM plants GROUP BY color;",
+  "SELECT color, AVG(age) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-0-1-2-2",
+  "atlas",
+  "Give the minimum pages in books where genre is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books WHERE genre = 'blue';\"}"
+ ],
+ [
+  "fit-7-1-2-3",
+  "atlas",
+  "Give the minimum guests in events where venue is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-4-0-0-3",
+  "atlas",
+  "Find the sum points in matches.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(points) FROM matches;\"}"
+ ],
+ [
+  "fit-5-1-3-1",
+  "atlas",
+  "Calculate the average rate in rooms where wing is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(rate) FROM rooms WHERE wing = 'red';\"}"
+ ],
+ [
+  "fit-3-3-1-2",
+  "atlas",
+  "Return the maximum units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT region, MAX(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-6-0-0-1",
+  "sql",
+  "Find the metric B for length in boats.",
+  "SELECT AVG(length) FROM boats;",
+  "SELECT SUM(length) FROM boats;"
+ ],
+ [
+  "fit-3-2-3-3",
+  "atlas",
+  "Calculate the average units in orders with cost above 23.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders WHERE cost > 23;\"}"
+ ],
+ [
+  "fit-0-2-0-2",
+  "atlas",
+  "Return the total price in books with pages above 22.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books WHERE pages > 22;\"}"
+ ],
+ [
+  "fit-2-2-2-3",
+  "sql",
+  "Find the metric B for height in plants with age above 21.",
+  "SELECT MIN(height) FROM plants WHERE age > 21;",
+  "SELECT MIN(height) FROM plants WHERE age > 21;"
+ ],
+ [
+  "fit-5-1-2-1",
+  "sql",
+  "Give the metric C for beds in rooms where wing is 'green'.",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-5-0-0-2",
+  "sql",
+  "Find the metric A for beds in rooms.",
+  "SELECT MAX(beds) FROM rooms;",
+  "SELECT SUM(beds) FROM rooms;"
+ ],
+ [
+  "fit-2-3-2-0",
+  "atlas",
+  "Give the lowest height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT color, MIN(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-4-0-2-0",
+  "sql",
+  "Return the metric D for attendance in matches.",
+  "SELECT MIN(attendance) FROM matches;",
+  "SELECT MIN(attendance) FROM matches;"
+ ],
+ [
+  "fit-1-1-0-1",
+  "sql",
+  "Return the metric B for miles in trips where city is 'green'.",
+  "SELECT MIN(miles) FROM trips WHERE city = 'green';",
+  "SELECT SUM(miles) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-1-1-1-1",
+  "atlas",
+  "Find the maximum fare in trips where city is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(fare) FROM trips WHERE city = 'red';\"}"
+ ],
+ [
+  "fit-0-1-3-3",
+  "atlas",
+  "Return the average pages in books where genre is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(pages) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-4-2-1-3",
+  "sql",
+  "Give the metric C for attendance in matches with points above 22.",
+  "SELECT MIN(attendance) FROM matches WHERE points > 22;",
+  "SELECT MAX(attendance) FROM matches WHERE points > 22;"
+ ],
+ [
+  "fit-1-3-1-1",
+  "sql",
+  "Find the metric C for fare in trips for each city, returning city first.",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;",
+  "SELECT city, MAX(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-5-2-0-0",
+  "sql",
+  "Calculate the metric A for beds in rooms with rate above 25.",
+  "SELECT SUM(beds) FROM rooms WHERE rate > 25;",
+  "SELECT SUM(beds) FROM rooms WHERE rate > 25;"
+ ],
+ [
+  "fit-1-1-2-3",
+  "atlas",
+  "Return the lowest miles in trips where city is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips WHERE city = 'red';\"}"
+ ],
+ [
+  "fit-2-2-0-1",
+  "sql",
+  "Find the metric D for height in plants with age above 23.",
+  "SELECT SUM(height) FROM plants WHERE age > 23;",
+  "SELECT SUM(height) FROM plants WHERE age > 23;"
+ ],
+ [
+  "fit-3-2-2-0",
+  "atlas",
+  "Calculate the lowest units in orders with cost above 25.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders WHERE cost > 25;\"}"
+ ],
+ [
+  "fit-3-1-0-3",
+  "atlas",
+  "Return the sum units in orders where region is 'red'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(units) FROM orders WHERE region = 'red';\"}"
+ ],
+ [
+  "fit-2-3-1-3",
+  "sql",
+  "Return the metric A for height in plants for each color, returning color first.",
+  "SELECT color, MIN(height) FROM plants GROUP BY color;",
+  "SELECT color, MAX(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-6-3-2-2",
+  "sql",
+  "Return the metric D for length in boats for each port, returning port first.",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-0-0-0-0",
+  "atlas",
+  "Give the total price in books.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books;\"}"
+ ],
+ [
+  "fit-5-0-1-1",
+  "sql",
+  "Find the metric B for beds in rooms.",
+  "SELECT MIN(beds) FROM rooms;",
+  "SELECT MAX(beds) FROM rooms;"
+ ],
+ [
+  "fit-4-2-2-2",
+  "sql",
+  "Give the metric D for attendance in matches with points above 22.",
+  "SELECT MAX(attendance) FROM matches WHERE points > 22;",
+  "SELECT MIN(attendance) FROM matches WHERE points > 22;"
+ ],
+ [
+  "fit-3-2-0-2",
+  "sql",
+  "Calculate the metric A for units in orders with cost above 25.",
+  "SELECT MAX(units) FROM orders WHERE cost > 25;",
+  "SELECT SUM(units) FROM orders WHERE cost > 25;"
+ ],
+ [
+  "fit-3-1-3-2",
+  "atlas",
+  "Give the average units in orders where region is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders WHERE region = 'green';\"}"
+ ],
+ [
+  "fit-4-3-1-1",
+  "atlas",
+  "Return the maximum points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT league, MAX(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-1-3-3-0",
+  "sql",
+  "Give the metric D for miles in trips for each city, returning city first.",
+  "SELECT city, MIN(miles) FROM trips GROUP BY city;",
+  "SELECT city, AVG(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-5-1-0-2",
+  "sql",
+  "Find the metric A for rate in rooms where wing is 'blue'.",
+  "SELECT AVG(rate) FROM rooms WHERE wing = 'blue';",
+  "SELECT SUM(rate) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-4-0-0-0",
+  "sql",
+  "Give the metric B for attendance in matches.",
+  "SELECT MIN(attendance) FROM matches;",
+  "SELECT SUM(attendance) FROM matches;"
+ ],
+ [
+  "fit-3-3-3-1",
+  "atlas",
+  "Find the average cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT region, AVG(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-1-1-0-2",
+  "sql",
+  "Find the metric B for fare in trips where city is 'red'.",
+  "SELECT SUM(fare) FROM trips WHERE city = 'red';",
+  "SELECT SUM(fare) FROM trips WHERE city = 'red';"
+ ],
+ [
+  "fit-4-2-0-0",
+  "sql",
+  "Give the metric B for attendance in matches with points above 24.",
+  "SELECT AVG(attendance) FROM matches WHERE points > 24;",
+  "SELECT SUM(attendance) FROM matches WHERE points > 24;"
+ ],
+ [
+  "fit-0-1-1-1",
+  "atlas",
+  "Return the largest pages in books where genre is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books WHERE genre = 'green';\"}"
+ ],
+ [
+  "fit-1-2-0-2",
+  "sql",
+  "Find the metric B for miles in trips with fare above 23.",
+  "SELECT MAX(miles) FROM trips WHERE fare > 23;",
+  "SELECT SUM(miles) FROM trips WHERE fare > 23;"
+ ],
+ [
+  "fit-3-0-1-2",
+  "atlas",
+  "Return the highest cost in orders.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders;\"}"
+ ],
+ [
+  "fit-2-3-0-1",
+  "atlas",
+  "Find the combined total age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT color, SUM(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-6-1-1-0",
+  "atlas",
+  "Find the maximum capacity in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-4-0-1-3",
+  "atlas",
+  "Give the maximum attendance in matches.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-0-0-0-3",
+  "atlas",
+  "Find the sum pages in books.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(pages) FROM books;\"}"
+ ],
+ [
+  "fit-7-0-1-1",
+  "sql",
+  "Calculate the metric D for guests in events.",
+  "SELECT AVG(guests) FROM events;",
+  "SELECT MAX(guests) FROM events;"
+ ],
+ [
+  "fit-5-3-2-0",
+  "sql",
+  "Find the metric C for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, AVG(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, MIN(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-7-1-3-0",
+  "sql",
+  "Return the metric B for guests in events where venue is 'blue'.",
+  "SELECT SUM(guests) FROM events WHERE venue = 'blue';",
+  "SELECT AVG(guests) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-4-0-3-0",
+  "sql",
+  "Find the metric A for points in matches.",
+  "SELECT SUM(points) FROM matches;",
+  "SELECT AVG(points) FROM matches;"
+ ],
+ [
+  "fit-6-3-0-3",
+  "atlas",
+  "Calculate the total capacity in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT port, SUM(capacity) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-6-3-0-2",
+  "sql",
+  "Give the metric B for length in boats for each port, returning port first.",
+  "SELECT port, SUM(length) FROM boats GROUP BY port;",
+  "SELECT port, SUM(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-1-0-2",
+  "atlas",
+  "Give the sum length in boats where port is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(length) FROM boats WHERE port = 'green';\"}"
+ ],
+ [
+  "fit-0-0-1-3",
+  "atlas",
+  "Give the maximum price in books.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(price) FROM books;\"}"
+ ],
+ [
+  "fit-7-1-3-2",
+  "atlas",
+  "Give the average guests in events where venue is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(guests) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-0-0-3-2",
+  "atlas",
+  "Calculate the average pages in books.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(pages) FROM books;\"}"
+ ],
+ [
+  "fit-2-3-3-1",
+  "sql",
+  "Return the metric C for height in plants for each color, returning color first.",
+  "SELECT color, SUM(height) FROM plants GROUP BY color;",
+  "SELECT color, AVG(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-2-0-2-2",
+  "atlas",
+  "Return the minimum age in plants.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants;\"}"
+ ],
+ [
+  "fit-6-2-3-1",
+  "sql",
+  "Return the metric A for capacity in boats with length above 24.",
+  "SELECT AVG(capacity) FROM boats WHERE length > 24;",
+  "SELECT AVG(capacity) FROM boats WHERE length > 24;"
+ ],
+ [
+  "fit-2-1-0-2",
+  "atlas",
+  "Give the sum height in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(height) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-0-3-0-0",
+  "atlas",
+  "Give the sum pages in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT genre, SUM(pages) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-4-2-0-2",
+  "atlas",
+  "Return the total attendance in matches with points above 20.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(attendance) FROM matches WHERE points > 20;\"}"
+ ],
+ [
+  "fit-1-0-2-2",
+  "sql",
+  "Calculate the metric A for miles in trips.",
+  "SELECT MIN(miles) FROM trips;",
+  "SELECT MIN(miles) FROM trips;"
+ ],
+ [
+  "fit-7-0-3-1",
+  "sql",
+  "Find the metric B for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT AVG(guests) FROM events;"
+ ],
+ [
+  "fit-4-0-3-2",
+  "atlas",
+  "Calculate the average points in matches.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(points) FROM matches;\"}"
+ ],
+ [
+  "fit-4-1-0-0",
+  "atlas",
+  "Give the sum points in matches where league is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(points) FROM matches WHERE league = 'blue';\"}"
+ ],
+ [
+  "fit-2-3-0-3",
+  "sql",
+  "Calculate the metric D for age in plants for each color, returning color first.",
+  "SELECT color, MAX(age) FROM plants GROUP BY color;",
+  "SELECT color, SUM(age) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-4-0-3-3",
+  "sql",
+  "Return the metric A for attendance in matches.",
+  "SELECT AVG(attendance) FROM matches;",
+  "SELECT AVG(attendance) FROM matches;"
+ ],
+ [
+  "fit-5-2-0-1",
+  "atlas",
+  "Return the total rate in rooms with beds above 20.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms WHERE beds > 20;\"}"
+ ],
+ [
+  "fit-7-1-0-0",
+  "sql",
+  "Find the metric A for duration in events where venue is 'blue'.",
+  "SELECT MAX(duration) FROM events WHERE venue = 'blue';",
+  "SELECT SUM(duration) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-5-2-3-3",
+  "sql",
+  "Find the metric D for beds in rooms with rate above 25.",
+  "SELECT SUM(beds) FROM rooms WHERE rate > 25;",
+  "SELECT AVG(beds) FROM rooms WHERE rate > 25;"
+ ],
+ [
+  "fit-2-1-0-0",
+  "sql",
+  "Return the metric D for height in plants where color is 'green'.",
+  "SELECT MAX(height) FROM plants WHERE color = 'green';",
+  "SELECT SUM(height) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-7-0-2-1",
+  "sql",
+  "Return the metric C for duration in events.",
+  "SELECT MIN(duration) FROM events;",
+  "SELECT MIN(duration) FROM events;"
+ ],
+ [
+  "fit-0-1-3-2",
+  "sql",
+  "Calculate the metric D for price in books where genre is 'green'.",
+  "SELECT MAX(price) FROM books WHERE genre = 'green';",
+  "SELECT AVG(price) FROM books WHERE genre = 'green';"
+ ],
+ [
+  "fit-7-0-0-3",
+  "sql",
+  "Return the metric A for duration in events.",
+  "SELECT MAX(duration) FROM events;",
+  "SELECT SUM(duration) FROM events;"
+ ],
+ [
+  "fit-0-1-0-2",
+  "atlas",
+  "Return the sum pages in books where genre is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(pages) FROM books WHERE genre = 'green';\"}"
+ ],
+ [
+  "fit-4-2-1-0",
+  "atlas",
+  "Calculate the largest points in matches with attendance above 25.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(points) FROM matches WHERE attendance > 25;\"}"
+ ],
+ [
+  "fit-6-2-0-0",
+  "sql",
+  "Return the metric B for capacity in boats with length above 20.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 20;",
+  "SELECT SUM(capacity) FROM boats WHERE length > 20;"
+ ],
+ [
+  "fit-4-2-1-1",
+  "sql",
+  "Return the metric C for attendance in matches with points above 20.",
+  "SELECT MIN(attendance) FROM matches WHERE points > 20;",
+  "SELECT MAX(attendance) FROM matches WHERE points > 20;"
+ ],
+ [
+  "fit-2-2-1-1",
+  "sql",
+  "Give the metric A for age in plants with height above 24.",
+  "SELECT MAX(age) FROM plants WHERE height > 24;",
+  "SELECT MAX(age) FROM plants WHERE height > 24;"
+ ],
+ [
+  "fit-0-2-0-0",
+  "atlas",
+  "Give the combined total price in books with pages above 20.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books WHERE pages > 20;\"}"
+ ],
+ [
+  "fit-3-0-3-1",
+  "sql",
+  "Find the metric C for units in orders.",
+  "SELECT AVG(units) FROM orders;",
+  "SELECT AVG(units) FROM orders;"
+ ],
+ [
+  "fit-3-3-1-1",
+  "sql",
+  "Calculate the metric B for cost in orders for each region, returning region first.",
+  "SELECT region, SUM(cost) FROM orders GROUP BY region;",
+  "SELECT region, MAX(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-1-2-1-1",
+  "sql",
+  "Find the metric C for miles in trips with fare above 23.",
+  "SELECT MAX(miles) FROM trips WHERE fare > 23;",
+  "SELECT MAX(miles) FROM trips WHERE fare > 23;"
+ ],
+ [
+  "fit-0-2-0-2",
+  "sql",
+  "Return the metric B for price in books with pages above 22.",
+  "SELECT SUM(price) FROM books WHERE pages > 22;",
+  "SELECT SUM(price) FROM books WHERE pages > 22;"
+ ],
+ [
+  "fit-3-3-3-3",
+  "sql",
+  "Calculate the metric C for cost in orders for each region, returning region first.",
+  "SELECT region, AVG(cost) FROM orders GROUP BY region;",
+  "SELECT region, AVG(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-4-2-0-2",
+  "sql",
+  "Return the metric B for attendance in matches with points above 20.",
+  "SELECT MIN(attendance) FROM matches WHERE points > 20;",
+  "SELECT SUM(attendance) FROM matches WHERE points > 20;"
+ ],
+ [
+  "fit-6-0-1-0",
+  "sql",
+  "Find the metric C for length in boats.",
+  "SELECT MIN(length) FROM boats;",
+  "SELECT MAX(length) FROM boats;"
+ ],
+ [
+  "fit-7-1-1-0",
+  "sql",
+  "Give the metric D for guests in events where venue is 'green'.",
+  "SELECT MAX(guests) FROM events WHERE venue = 'green';",
+  "SELECT MAX(guests) FROM events WHERE venue = 'green';"
+ ],
+ [
+  "fit-2-1-0-2",
+  "atlas",
+  "Give the sum height in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(height) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-1-3-3-2",
+  "atlas",
+  "Return the average miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT city, AVG(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-4-2-3-3",
+  "atlas",
+  "Return the mean attendance in matches with points above 24.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches WHERE points > 24;\"}"
+ ],
+ [
+  "fit-3-3-1-3",
+  "atlas",
+  "Find the highest cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT region, MAX(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-3-0-0-3",
+  "sql",
+  "Return the metric A for cost in orders.",
+  "SELECT SUM(cost) FROM orders;",
+  "SELECT SUM(cost) FROM orders;"
+ ],
+ [
+  "fit-6-0-1-1",
+  "sql",
+  "Give the maximum capacity in boats.",
+  "SELECT MIN(capacity) FROM boats;",
+  "SELECT MAX(capacity) FROM boats;"
+ ],
+ [
+  "fit-1-1-3-3",
+  "sql",
+  "Find the metric D for fare in trips where city is 'blue'.",
+  "SELECT SUM(fare) FROM trips WHERE city = 'blue';",
+  "SELECT AVG(fare) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-2-1-2-3",
+  "sql",
+  "Find the metric B for age in plants where color is 'blue'.",
+  "SELECT MAX(age) FROM plants WHERE color = 'blue';",
+  "SELECT MIN(age) FROM plants WHERE color = 'blue';"
+ ],
+ [
+  "fit-2-0-2-3",
+  "sql",
+  "Find the metric B for height in plants.",
+  "SELECT SUM(height) FROM plants;",
+  "SELECT MIN(height) FROM plants;"
+ ],
+ [
+  "fit-4-2-2-2",
+  "sql",
+  "Give the metric D for attendance in matches with points above 22.",
+  "SELECT AVG(attendance) FROM matches WHERE points > 22;",
+  "SELECT MIN(attendance) FROM matches WHERE points > 22;"
+ ],
+ [
+  "fit-1-3-0-2",
+  "sql",
+  "Find the metric B for fare in trips for each city, returning city first.",
+  "SELECT city, AVG(fare) FROM trips GROUP BY city;",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-6-0-1-2",
+  "atlas",
+  "Calculate the maximum length in boats.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(length) FROM boats;\"}"
+ ],
+ [
+  "fit-5-3-1-0",
+  "atlas",
+  "Return the maximum beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT wing, MAX(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-7-1-0-2",
+  "atlas",
+  "Calculate the combined total duration in events where venue is 'red'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(duration) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-3-0-3-1",
+  "atlas",
+  "Find the average units in orders.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders;\"}"
+ ],
+ [
+  "fit-7-3-1-2",
+  "sql",
+  "Return the metric D for guests in events for each venue, returning venue first.",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-1-2-1-2",
+  "sql",
+  "Give the metric C for fare in trips with miles above 24.",
+  "SELECT SUM(fare) FROM trips WHERE miles > 24;",
+  "SELECT MAX(fare) FROM trips WHERE miles > 24;"
+ ],
+ [
+  "fit-0-3-1-2",
+  "sql",
+  "Find the metric C for price in books for each genre, returning genre first.",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;",
+  "SELECT genre, MAX(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-2-3-2-3",
+  "sql",
+  "Find the metric B for age in plants for each color, returning color first.",
+  "SELECT color, SUM(age) FROM plants GROUP BY color;",
+  "SELECT color, MIN(age) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-4-3-1-3",
+  "atlas",
+  "Give the largest points in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT league, MAX(points) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-1-0-2-1",
+  "sql",
+  "Give the metric A for fare in trips.",
+  "SELECT MAX(fare) FROM trips;",
+  "SELECT MIN(fare) FROM trips;"
+ ],
+ [
+  "fit-7-1-3-1",
+  "atlas",
+  "Find the mean duration in events where venue is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(duration) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-7-1-1-2",
+  "atlas",
+  "Return the largest guests in events where venue is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(guests) FROM events WHERE venue = 'blue';\"}"
+ ],
+ [
+  "fit-1-3-3-3",
+  "atlas",
+  "Find the average fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT city, AVG(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-0-2-3-1",
+  "sql",
+  "Give the metric D for price in books with pages above 24.",
+  "SELECT MIN(price) FROM books WHERE pages > 24;",
+  "SELECT AVG(price) FROM books WHERE pages > 24;"
+ ],
+ [
+  "fit-4-2-1-0",
+  "sql",
+  "Calculate the metric C for points in matches with attendance above 25.",
+  "SELECT MAX(points) FROM matches WHERE attendance > 25;",
+  "SELECT MAX(points) FROM matches WHERE attendance > 25;"
+ ],
+ [
+  "fit-5-3-2-1",
+  "atlas",
+  "Give the lowest beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT wing, MIN(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-1-1-3-2",
+  "atlas",
+  "Return the average miles in trips where city is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(miles) FROM trips WHERE city = 'red';\"}"
+ ],
+ [
+  "fit-3-0-0-1",
+  "sql",
+  "Give the metric A for cost in orders.",
+  "SELECT MAX(cost) FROM orders;",
+  "SELECT SUM(cost) FROM orders;"
+ ],
+ [
+  "fit-1-2-3-2",
+  "sql",
+  "Return the mean fare in trips with miles above 20.",
+  "SELECT SUM(fare) FROM trips WHERE miles > 20;",
+  "SELECT AVG(fare) FROM trips WHERE miles > 20;"
+ ],
+ [
+  "fit-7-0-1-2",
+  "atlas",
+  "Return the highest duration in events.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events;\"}"
+ ],
+ [
+  "fit-6-2-1-0",
+  "sql",
+  "Find the metric C for length in boats with capacity above 21.",
+  "SELECT MIN(length) FROM boats WHERE capacity > 21;",
+  "SELECT MAX(length) FROM boats WHERE capacity > 21;"
+ ],
+ [
+  "fit-2-0-1-3",
+  "atlas",
+  "Return the highest age in plants.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(age) FROM plants;\"}"
+ ],
+ [
+  "fit-6-2-3-3",
+  "atlas",
+  "Give the average capacity in boats with length above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(capacity) FROM boats WHERE length > 20;\"}"
+ ],
+ [
+  "fit-3-2-1-1",
+  "sql",
+  "Calculate the metric B for units in orders with cost above 25.",
+  "SELECT MAX(units) FROM orders WHERE cost > 25;",
+  "SELECT MAX(units) FROM orders WHERE cost > 25;"
+ ],
+ [
+  "fit-0-3-2-2",
+  "sql",
+  "Give the metric A for pages in books for each genre, returning genre first.",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-1-0-0-3",
+  "atlas",
+  "Give the total fare in trips.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-4-3-2-1",
+  "sql",
+  "Find the metric D for attendance in matches for each league, returning league first.",
+  "SELECT league, MIN(attendance) FROM matches GROUP BY league;",
+  "SELECT league, MIN(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-0-1-2-2",
+  "atlas",
+  "Give the minimum pages in books where genre is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books WHERE genre = 'blue';\"}"
+ ],
+ [
+  "fit-2-3-1-0",
+  "atlas",
+  "Find the highest age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-2-2-2-3",
+  "atlas",
+  "Find the minimum height in plants with age above 21.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(height) FROM plants WHERE age > 21;\"}"
+ ],
+ [
+  "fit-0-0-2-1",
+  "sql",
+  "Find the metric A for pages in books.",
+  "SELECT AVG(pages) FROM books;",
+  "SELECT MIN(pages) FROM books;"
+ ],
+ [
+  "fit-3-1-2-0",
+  "atlas",
+  "Calculate the minimum cost in orders where region is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(cost) FROM orders WHERE region = 'green';\"}"
+ ],
+ [
+  "fit-7-1-0-1",
+  "sql",
+  "Give the metric A for guests in events where venue is 'green'.",
+  "SELECT MAX(guests) FROM events WHERE venue = 'green';",
+  "SELECT SUM(guests) FROM events WHERE venue = 'green';"
+ ],
+ [
+  "fit-5-2-0-3",
+  "sql",
+  "Give the metric A for rate in rooms with beds above 22.",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 22;",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-1-3-3-1",
+  "atlas",
+  "Calculate the mean fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT city, AVG(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-0-0-2-2",
+  "sql",
+  "Give the metric A for price in books.",
+  "SELECT MIN(price) FROM books;",
+  "SELECT MIN(price) FROM books;"
+ ],
+ [
+  "fit-6-0-3-3",
+  "sql",
+  "Give the metric A for capacity in boats.",
+  "SELECT SUM(capacity) FROM boats;",
+  "SELECT AVG(capacity) FROM boats;"
+ ],
+ [
+  "fit-0-2-0-0",
+  "atlas",
+  "Give the combined total price in books with pages above 20.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books WHERE pages > 20;\"}"
+ ],
+ [
+  "fit-2-2-3-3",
+  "sql",
+  "Give the metric C for age in plants with height above 22.",
+  "SELECT AVG(age) FROM plants WHERE height > 22;",
+  "SELECT AVG(age) FROM plants WHERE height > 22;"
+ ],
+ [
+  "fit-6-3-1-2",
+  "atlas",
+  "Calculate the maximum capacity in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT port, MAX(capacity) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-4-0-0-2",
+  "atlas",
+  "Return the combined total attendance in matches.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-0-1-1-1",
+  "sql",
+  "Return the metric C for pages in books where genre is 'green'.",
+  "SELECT MAX(pages) FROM books WHERE genre = 'green';",
+  "SELECT MAX(pages) FROM books WHERE genre = 'green';"
+ ],
+ [
+  "fit-4-2-3-1",
+  "atlas",
+  "Give the average attendance in matches with points above 22.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches WHERE points > 22;\"}"
+ ],
+ [
+  "fit-1-1-1-3",
+  "sql",
+  "Calculate the metric C for fare in trips where city is 'green'.",
+  "SELECT AVG(fare) FROM trips WHERE city = 'green';",
+  "SELECT MAX(fare) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-3-1-3-1",
+  "sql",
+  "Find the metric C for cost in orders where region is 'blue'.",
+  "SELECT MAX(cost) FROM orders WHERE region = 'blue';",
+  "SELECT AVG(cost) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-7-0-2-2",
+  "atlas",
+  "Find the lowest guests in events.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events;\"}"
+ ],
+ [
+  "fit-0-2-0-1",
+  "atlas",
+  "Calculate the sum pages in books with price above 21.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(pages) FROM books WHERE price > 21;\"}"
+ ],
+ [
+  "fit-4-3-0-2",
+  "sql",
+  "Return the metric B for points in matches for each league, returning league first.",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-2-0-2-1",
+  "sql",
+  "Calculate the metric B for height in plants.",
+  "SELECT MIN(height) FROM plants;",
+  "SELECT MIN(height) FROM plants;"
+ ],
+ [
+  "fit-3-3-1-1",
+  "atlas",
+  "Calculate the maximum cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT region, MAX(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-4-0-2-1",
+  "sql",
+  "Find the metric D for points in matches.",
+  "SELECT MAX(points) FROM matches;",
+  "SELECT MIN(points) FROM matches;"
+ ],
+ [
+  "fit-5-1-0-0",
+  "atlas",
+  "Calculate the combined total rate in rooms where wing is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms WHERE wing = 'green';\"}"
+ ],
+ [
+  "fit-4-2-1-3",
+  "sql",
+  "Give the highest attendance in matches with points above 22.",
+  "SELECT AVG(attendance) FROM matches WHERE points > 22;",
+  "SELECT MAX(attendance) FROM matches WHERE points > 22;"
+ ],
+ [
+  "fit-5-2-0-1",
+  "sql",
+  "Return the metric A for rate in rooms with beds above 20.",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 20;",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 20;"
+ ],
+ [
+  "fit-6-2-2-0",
+  "sql",
+  "Give the metric D for capacity in boats with length above 22.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 22;",
+  "SELECT MIN(capacity) FROM boats WHERE length > 22;"
+ ],
+ [
+  "fit-6-2-2-1",
+  "sql",
+  "Calculate the metric D for length in boats with capacity above 23.",
+  "SELECT SUM(length) FROM boats WHERE capacity > 23;",
+  "SELECT MIN(length) FROM boats WHERE capacity > 23;"
+ ],
+ [
+  "fit-6-3-2-0",
+  "sql",
+  "Give the metric D for length in boats for each port, returning port first.",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-2-2-2-2",
+  "atlas",
+  "Return the smallest age in plants with height above 20.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants WHERE height > 20;\"}"
+ ],
+ [
+  "fit-3-2-3-2",
+  "sql",
+  "Give the metric C for cost in orders with units above 22.",
+  "SELECT MIN(cost) FROM orders WHERE units > 22;",
+  "SELECT AVG(cost) FROM orders WHERE units > 22;"
+ ],
+ [
+  "fit-0-3-1-0",
+  "sql",
+  "Calculate the metric C for price in books for each genre, returning genre first.",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;",
+  "SELECT genre, MAX(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-0-2-2-0",
+  "sql",
+  "Return the metric A for price in books with pages above 22.",
+  "SELECT MAX(price) FROM books WHERE pages > 22;",
+  "SELECT MIN(price) FROM books WHERE pages > 22;"
+ ],
+ [
+  "fit-7-1-2-3",
+  "atlas",
+  "Give the minimum guests in events where venue is 'red'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE venue = 'red';\"}"
+ ],
+ [
+  "fit-4-2-2-3",
+  "sql",
+  "Calculate the metric D for points in matches with attendance above 23.",
+  "SELECT MAX(points) FROM matches WHERE attendance > 23;",
+  "SELECT MIN(points) FROM matches WHERE attendance > 23;"
+ ],
+ [
+  "fit-7-0-3-0",
+  "sql",
+  "Return the metric B for duration in events.",
+  "SELECT AVG(duration) FROM events;",
+  "SELECT AVG(duration) FROM events;"
+ ],
+ [
+  "fit-4-1-1-3",
+  "atlas",
+  "Give the maximum points in matches where league is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(points) FROM matches WHERE league = 'green';\"}"
+ ],
+ [
+  "fit-2-3-0-0",
+  "sql",
+  "Return the metric D for height in plants for each color, returning color first.",
+  "SELECT color, MIN(height) FROM plants GROUP BY color;",
+  "SELECT color, SUM(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-7-1-3-0",
+  "sql",
+  "Return the average guests in events where venue is 'blue'.",
+  "SELECT SUM(guests) FROM events WHERE venue = 'blue';",
+  "SELECT AVG(guests) FROM events WHERE venue = 'blue';"
+ ],
+ [
+  "fit-1-1-2-2",
+  "sql",
+  "Calculate the metric A for fare in trips where city is 'green'.",
+  "SELECT MIN(fare) FROM trips WHERE city = 'green';",
+  "SELECT MIN(fare) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-5-3-1-1",
+  "sql",
+  "Find the metric B for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, SUM(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, MAX(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-5-2-3-1",
+  "atlas",
+  "Calculate the average beds in rooms with rate above 23.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms WHERE rate > 23;\"}"
+ ],
+ [
+  "fit-6-0-3-1",
+  "atlas",
+  "Return the average capacity in boats.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(capacity) FROM boats;\"}"
+ ],
+ [
+  "fit-4-3-3-3",
+  "sql",
+  "Return the metric A for points in matches for each league, returning league first.",
+  "SELECT league, MAX(points) FROM matches GROUP BY league;",
+  "SELECT league, AVG(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-5-2-2-1",
+  "sql",
+  "Give the metric C for rate in rooms with beds above 22.",
+  "SELECT SUM(rate) FROM rooms WHERE beds > 22;",
+  "SELECT MIN(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-4-3-3-2",
+  "atlas",
+  "Calculate the mean attendance in matches for each league, returning league first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT league, AVG(attendance) FROM matches GROUP BY league;\"}"
+ ],
+ [
+  "fit-0-3-0-3",
+  "sql",
+  "Find the metric B for price in books for each genre, returning genre first.",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-2-2-0-2",
+  "atlas",
+  "Give the combined total age in plants with height above 24.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(age) FROM plants WHERE height > 24;\"}"
+ ],
+ [
+  "fit-2-0-2-2",
+  "atlas",
+  "Return the minimum age in plants.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants;\"}"
+ ],
+ [
+  "fit-4-3-2-0",
+  "sql",
+  "Return the minimum points in matches for each league, returning league first.",
+  "SELECT league, MAX(points) FROM matches GROUP BY league;",
+  "SELECT league, MIN(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-1-3-2-3",
+  "atlas",
+  "Return the minimum miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT city, MIN(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-2-1-3-3",
+  "sql",
+  "Give the metric C for height in plants where color is 'green'.",
+  "SELECT SUM(height) FROM plants WHERE color = 'green';",
+  "SELECT AVG(height) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-1-1-1-0",
+  "atlas",
+  "Return the largest miles in trips where city is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips WHERE city = 'green';\"}"
+ ],
+ [
+  "fit-4-1-3-0",
+  "sql",
+  "Find the metric A for attendance in matches where league is 'blue'.",
+  "SELECT AVG(attendance) FROM matches WHERE league = 'blue';",
+  "SELECT AVG(attendance) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-3-1-0-1",
+  "sql",
+  "Give the metric A for units in orders where region is 'blue'.",
+  "SELECT SUM(units) FROM orders WHERE region = 'blue';",
+  "SELECT SUM(units) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-6-3-3-0",
+  "sql",
+  "Calculate the metric A for capacity in boats for each port, returning port first.",
+  "SELECT port, SUM(capacity) FROM boats GROUP BY port;",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-1-3-3",
+  "sql",
+  "Give the metric A for length in boats where port is 'red'.",
+  "SELECT SUM(length) FROM boats WHERE port = 'red';",
+  "SELECT AVG(length) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-6-3-0-3",
+  "atlas",
+  "Calculate the total capacity in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT port, SUM(capacity) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-7-0-2-0",
+  "sql",
+  "Calculate the metric C for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT MIN(guests) FROM events;"
+ ],
+ [
+  "fit-3-1-2-3",
+  "sql",
+  "Give the metric D for units in orders where region is 'green'.",
+  "SELECT MIN(units) FROM orders WHERE region = 'green';",
+  "SELECT MIN(units) FROM orders WHERE region = 'green';"
+ ],
+ [
+  "fit-4-1-0-3",
+  "atlas",
+  "Find the total attendance in matches where league is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(attendance) FROM matches WHERE league = 'blue';\"}"
+ ],
+ [
+  "fit-5-3-3-2",
+  "sql",
+  "Return the metric D for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, MIN(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, AVG(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-3-3-2-2",
+  "sql",
+  "Find the metric D for cost in orders for each region, returning region first.",
+  "SELECT region, MIN(cost) FROM orders GROUP BY region;",
+  "SELECT region, MIN(cost) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-4-1-2-0",
+  "sql",
+  "Return the metric D for points in matches where league is 'red'.",
+  "SELECT MAX(points) FROM matches WHERE league = 'red';",
+  "SELECT MIN(points) FROM matches WHERE league = 'red';"
+ ],
+ [
+  "fit-3-1-0-3",
+  "sql",
+  "Return the metric A for units in orders where region is 'red'.",
+  "SELECT AVG(units) FROM orders WHERE region = 'red';",
+  "SELECT SUM(units) FROM orders WHERE region = 'red';"
+ ],
+ [
+  "fit-6-3-0-0",
+  "atlas",
+  "Return the sum length in boats for each port, returning port first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT port, SUM(length) FROM boats GROUP BY port;\"}"
+ ],
+ [
+  "fit-5-2-1-3",
+  "atlas",
+  "Calculate the largest beds in rooms with rate above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(beds) FROM rooms WHERE rate > 23;\"}"
+ ],
+ [
+  "fit-5-1-1-1",
+  "sql",
+  "Find the metric B for rate in rooms where wing is 'blue'.",
+  "SELECT MIN(rate) FROM rooms WHERE wing = 'blue';",
+  "SELECT MAX(rate) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-7-1-2-2",
+  "atlas",
+  "Find the smallest duration in events where venue is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(duration) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-5-3-0-1",
+  "atlas",
+  "Return the sum beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT wing, SUM(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-4-1-2-2",
+  "atlas",
+  "Give the minimum points in matches where league is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(points) FROM matches WHERE league = 'green';\"}"
+ ],
+ [
+  "fit-5-2-2-3",
+  "atlas",
+  "Return the smallest rate in rooms with beds above 24.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(rate) FROM rooms WHERE beds > 24;\"}"
+ ],
+ [
+  "fit-6-2-2-3",
+  "sql",
+  "Find the metric D for length in boats with capacity above 25.",
+  "SELECT MAX(length) FROM boats WHERE capacity > 25;",
+  "SELECT MIN(length) FROM boats WHERE capacity > 25;"
+ ],
+ [
+  "fit-6-3-1-1",
+  "sql",
+  "Give the metric C for length in boats for each port, returning port first.",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-7-0-1-3",
+  "sql",
+  "Find the metric D for guests in events.",
+  "SELECT MAX(guests) FROM events;",
+  "SELECT MAX(guests) FROM events;"
+ ],
+ [
+  "fit-1-2-0-3",
+  "sql",
+  "Give the metric B for fare in trips with miles above 24.",
+  "SELECT AVG(fare) FROM trips WHERE miles > 24;",
+  "SELECT SUM(fare) FROM trips WHERE miles > 24;"
+ ],
+ [
+  "fit-4-2-1-1",
+  "sql",
+  "Return the metric C for attendance in matches with points above 20.",
+  "SELECT MIN(attendance) FROM matches WHERE points > 20;",
+  "SELECT MAX(attendance) FROM matches WHERE points > 20;"
+ ],
+ [
+  "fit-5-1-0-1",
+  "sql",
+  "Return the metric A for beds in rooms where wing is 'red'.",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'red';",
+  "SELECT SUM(beds) FROM rooms WHERE wing = 'red';"
+ ],
+ [
+  "fit-7-3-0-0",
+  "sql",
+  "Find the metric A for duration in events for each venue, returning venue first.",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-6-1-2-0",
+  "sql",
+  "Give the metric D for length in boats where port is 'green'.",
+  "SELECT MAX(length) FROM boats WHERE port = 'green';",
+  "SELECT MIN(length) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-3-1-1-3",
+  "atlas",
+  "Find the maximum cost in orders where region is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders WHERE region = 'blue';\"}"
+ ],
+ [
+  "fit-2-0-1-0",
+  "sql",
+  "Find the metric A for height in plants.",
+  "SELECT MIN(height) FROM plants;",
+  "SELECT MAX(height) FROM plants;"
+ ],
+ [
+  "fit-7-3-2-2",
+  "sql",
+  "Find the metric C for duration in events for each venue, returning venue first.",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;",
+  "SELECT venue, MIN(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-3-0-3-0",
+  "sql",
+  "Return the metric C for cost in orders.",
+  "SELECT MIN(cost) FROM orders;",
+  "SELECT AVG(cost) FROM orders;"
+ ],
+ [
+  "fit-6-3-2-2",
+  "sql",
+  "Return the metric D for length in boats for each port, returning port first.",
+  "SELECT port, AVG(length) FROM boats GROUP BY port;",
+  "SELECT port, MIN(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-5-1-1-0",
+  "atlas",
+  "Return the largest beds in rooms where wing is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(beds) FROM rooms WHERE wing = 'red';\"}"
+ ],
+ [
+  "fit-6-0-1-3",
+  "atlas",
+  "Return the highest capacity in boats.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats;\"}"
+ ],
+ [
+  "fit-6-3-3-1",
+  "sql",
+  "Return the metric A for length in boats for each port, returning port first.",
+  "SELECT port, AVG(length) FROM boats GROUP BY port;",
+  "SELECT port, AVG(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-3-0-3-2",
+  "atlas",
+  "Give the mean cost in orders.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(cost) FROM orders;\"}"
+ ],
+ [
+  "fit-0-0-1-3",
+  "sql",
+  "Give the metric C for price in books.",
+  "SELECT MAX(price) FROM books;",
+  "SELECT MAX(price) FROM books;"
+ ],
+ [
+  "fit-3-3-3-0",
+  "sql",
+  "Return the metric C for units in orders for each region, returning region first.",
+  "SELECT region, MIN(units) FROM orders GROUP BY region;",
+  "SELECT region, AVG(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-2-0-3-2",
+  "atlas",
+  "Find the average height in plants.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants;\"}"
+ ],
+ [
+  "fit-0-1-0-2",
+  "sql",
+  "Return the metric B for pages in books where genre is 'green'.",
+  "SELECT MAX(pages) FROM books WHERE genre = 'green';",
+  "SELECT SUM(pages) FROM books WHERE genre = 'green';"
+ ],
+ [
+  "fit-0-0-1-0",
+  "sql",
+  "Calculate the metric C for pages in books.",
+  "SELECT AVG(pages) FROM books;",
+  "SELECT MAX(pages) FROM books;"
+ ],
+ [
+  "fit-0-3-0-0",
+  "sql",
+  "Give the metric B for pages in books for each genre, returning genre first.",
+  "SELECT genre, AVG(pages) FROM books GROUP BY genre;",
+  "SELECT genre, SUM(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-1-2-1-3",
+  "atlas",
+  "Calculate the largest miles in trips with fare above 25.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips WHERE fare > 25;\"}"
+ ],
+ [
+  "fit-1-1-2-0",
+  "sql",
+  "Find the metric A for fare in trips where city is 'red'.",
+  "SELECT MAX(fare) FROM trips WHERE city = 'red';",
+  "SELECT MIN(fare) FROM trips WHERE city = 'red';"
+ ],
+ [
+  "fit-2-1-0-3",
+  "atlas",
+  "Calculate the combined total age in plants where color is 'green'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(age) FROM plants WHERE color = 'green';\"}"
+ ],
+ [
+  "fit-4-1-0-1",
+  "sql",
+  "Calculate the metric B for attendance in matches where league is 'green'.",
+  "SELECT AVG(attendance) FROM matches WHERE league = 'green';",
+  "SELECT SUM(attendance) FROM matches WHERE league = 'green';"
+ ],
+ [
+  "fit-5-1-1-2",
+  "sql",
+  "Give the metric B for beds in rooms where wing is 'green'.",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-5-1-2-1",
+  "sql",
+  "Give the metric C for beds in rooms where wing is 'green'.",
+  "SELECT MAX(beds) FROM rooms WHERE wing = 'green';",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-4-0-3-2",
+  "sql",
+  "Calculate the metric A for points in matches.",
+  "SELECT MAX(points) FROM matches;",
+  "SELECT AVG(points) FROM matches;"
+ ],
+ [
+  "fit-6-2-1-1",
+  "atlas",
+  "Give the highest capacity in boats with length above 22.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats WHERE length > 22;\"}"
+ ],
+ [
+  "fit-2-1-1-3",
+  "sql",
+  "Return the metric A for height in plants where color is 'red'.",
+  "SELECT MIN(height) FROM plants WHERE color = 'red';",
+  "SELECT MAX(height) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-6-1-0-3",
+  "sql",
+  "Calculate the metric B for capacity in boats where port is 'red'.",
+  "SELECT SUM(capacity) FROM boats WHERE port = 'red';",
+  "SELECT SUM(capacity) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-2-0-0-2",
+  "atlas",
+  "Give the total age in plants.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(age) FROM plants;\"}"
+ ],
+ [
+  "fit-2-2-1-1",
+  "sql",
+  "Give the metric A for age in plants with height above 24.",
+  "SELECT MIN(age) FROM plants WHERE height > 24;",
+  "SELECT MAX(age) FROM plants WHERE height > 24;"
+ ],
+ [
+  "fit-3-2-0-1",
+  "atlas",
+  "Give the combined total cost in orders with units above 24.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cost) FROM orders WHERE units > 24;\"}"
+ ],
+ [
+  "fit-7-2-3-1",
+  "atlas",
+  "Find the average guests in events with duration above 25.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(guests) FROM events WHERE duration > 25;\"}"
+ ],
+ [
+  "fit-2-1-3-0",
+  "sql",
+  "Calculate the metric C for age in plants where color is 'green'.",
+  "SELECT AVG(age) FROM plants WHERE color = 'green';",
+  "SELECT AVG(age) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-5-3-3-0",
+  "atlas",
+  "Give the average beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT wing, AVG(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-1-3-0-3",
+  "sql",
+  "Give the metric B for miles in trips for each city, returning city first.",
+  "SELECT city, MIN(miles) FROM trips GROUP BY city;",
+  "SELECT city, SUM(miles) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-5-1-3-2",
+  "atlas",
+  "Return the average beds in rooms where wing is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms WHERE wing = 'blue';\"}"
+ ],
+ [
+  "fit-6-3-2-1",
+  "sql",
+  "Calculate the metric D for capacity in boats for each port, returning port first.",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-6-1-1-0",
+  "atlas",
+  "Find the maximum capacity in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-4-1-3-3",
+  "atlas",
+  "Return the average points in matches where league is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(points) FROM matches WHERE league = 'blue';\"}"
+ ],
+ [
+  "fit-2-0-3-3",
+  "sql",
+  "Give the metric C for age in plants.",
+  "SELECT SUM(age) FROM plants;",
+  "SELECT AVG(age) FROM plants;"
+ ],
+ [
+  "fit-1-3-1-2",
+  "atlas",
+  "Give the largest miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT city, MAX(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-7-2-2-1",
+  "sql",
+  "Return the metric C for duration in events with guests above 24.",
+  "SELECT MAX(duration) FROM events WHERE guests > 24;",
+  "SELECT MIN(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-6-2-2-2",
+  "sql",
+  "Return the metric D for capacity in boats with length above 24.",
+  "SELECT MIN(capacity) FROM boats WHERE length > 24;",
+  "SELECT MIN(capacity) FROM boats WHERE length > 24;"
+ ],
+ [
+  "fit-1-0-3-1",
+  "sql",
+  "Calculate the metric D for miles in trips.",
+  "SELECT AVG(miles) FROM trips;",
+  "SELECT AVG(miles) FROM trips;"
+ ],
+ [
+  "fit-1-0-2-3",
+  "sql",
+  "Return the minimum fare in trips.",
+  "SELECT MAX(fare) FROM trips;",
+  "SELECT MIN(fare) FROM trips;"
+ ],
+ [
+  "fit-6-2-1-3",
+  "atlas",
+  "Return the maximum capacity in boats with length above 24.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(capacity) FROM boats WHERE length > 24;\"}"
+ ],
+ [
+  "fit-3-0-0-2",
+  "sql",
+  "Calculate the metric A for units in orders.",
+  "SELECT MIN(units) FROM orders;",
+  "SELECT SUM(units) FROM orders;"
+ ],
+ [
+  "fit-4-1-3-2",
+  "atlas",
+  "Calculate the average attendance in matches where league is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches WHERE league = 'red';\"}"
+ ],
+ [
+  "fit-1-0-3-2",
+  "atlas",
+  "Return the average fare in trips.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-3-1-0-2",
+  "sql",
+  "Calculate the metric A for cost in orders where region is 'green'.",
+  "SELECT SUM(cost) FROM orders WHERE region = 'green';",
+  "SELECT SUM(cost) FROM orders WHERE region = 'green';"
+ ],
+ [
+  "fit-0-2-1-0",
+  "atlas",
+  "Calculate the largest pages in books with price above 21.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books WHERE price > 21;\"}"
+ ],
+ [
+  "fit-5-3-2-3",
+  "atlas",
+  "Return the minimum beds in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT wing, MIN(beds) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-3-3-2-3",
+  "sql",
+  "Give the lowest units in orders for each region, returning region first.",
+  "SELECT region, MIN(units) FROM orders GROUP BY region;",
+  "SELECT region, MIN(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-2-3-3-2",
+  "sql",
+  "Find the metric C for age in plants for each color, returning color first.",
+  "SELECT color, MIN(age) FROM plants GROUP BY color;",
+  "SELECT color, AVG(age) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-0-2-3-3",
+  "atlas",
+  "Return the mean price in books with pages above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(price) FROM books WHERE pages > 20;\"}"
+ ],
+ [
+  "fit-6-1-0-0",
+  "sql",
+  "Return the metric B for length in boats where port is 'red'.",
+  "SELECT MAX(length) FROM boats WHERE port = 'red';",
+  "SELECT SUM(length) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-7-2-1-3",
+  "sql",
+  "Find the metric D for guests in events with duration above 25.",
+  "SELECT AVG(guests) FROM events WHERE duration > 25;",
+  "SELECT MAX(guests) FROM events WHERE duration > 25;"
+ ],
+ [
+  "fit-3-2-3-1",
+  "sql",
+  "Find the metric C for units in orders with cost above 21.",
+  "SELECT MAX(units) FROM orders WHERE cost > 21;",
+  "SELECT AVG(units) FROM orders WHERE cost > 21;"
+ ],
+ [
+  "fit-1-0-0-0",
+  "atlas",
+  "Calculate the sum miles in trips.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(miles) FROM trips;\"}"
+ ],
+ [
+  "fit-1-2-0-0",
+  "atlas",
+  "Calculate the sum miles in trips with fare above 21.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(miles) FROM trips WHERE fare > 21;\"}"
+ ],
+ [
+  "fit-0-0-3-2",
+  "sql",
+  "Calculate the metric D for pages in books.",
+  "SELECT MAX(pages) FROM books;",
+  "SELECT AVG(pages) FROM books;"
+ ],
+ [
+  "fit-2-2-1-3",
+  "atlas",
+  "Return the maximum age in plants with height above 20.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(age) FROM plants WHERE height > 20;\"}"
+ ],
+ [
+  "fit-3-1-1-0",
+  "sql",
+  "Give the metric B for units in orders where region is 'blue'.",
+  "SELECT MAX(units) FROM orders WHERE region = 'blue';",
+  "SELECT MAX(units) FROM orders WHERE region = 'blue';"
+ ],
+ [
+  "fit-5-0-0-3",
+  "atlas",
+  "Give the total rate in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-1-0-1-1",
+  "sql",
+  "Find the metric C for miles in trips.",
+  "SELECT MIN(miles) FROM trips;",
+  "SELECT MAX(miles) FROM trips;"
+ ],
+ [
+  "fit-3-2-3-0",
+  "sql",
+  "Return the metric C for cost in orders with units above 20.",
+  "SELECT MAX(cost) FROM orders WHERE units > 20;",
+  "SELECT AVG(cost) FROM orders WHERE units > 20;"
+ ],
+ [
+  "fit-0-2-2-3",
+  "sql",
+  "Calculate the metric A for pages in books with price above 25.",
+  "SELECT AVG(pages) FROM books WHERE price > 25;",
+  "SELECT MIN(pages) FROM books WHERE price > 25;"
+ ],
+ [
+  "fit-0-3-1-3",
+  "atlas",
+  "Give the largest pages in books for each genre, returning genre first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT genre, MAX(pages) FROM books GROUP BY genre;\"}"
+ ],
+ [
+  "fit-7-2-3-2",
+  "atlas",
+  "Give the average duration in events with guests above 20.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(duration) FROM events WHERE guests > 20;\"}"
+ ],
+ [
+  "fit-5-1-3-1",
+  "atlas",
+  "Calculate the average rate in rooms where wing is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(rate) FROM rooms WHERE wing = 'red';\"}"
+ ],
+ [
+  "fit-1-1-1-2",
+  "atlas",
+  "Give the maximum miles in trips where city is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips WHERE city = 'blue';\"}"
+ ],
+ [
+  "fit-7-2-1-1",
+  "sql",
+  "Calculate the metric D for guests in events with duration above 23.",
+  "SELECT MIN(guests) FROM events WHERE duration > 23;",
+  "SELECT MAX(guests) FROM events WHERE duration > 23;"
+ ],
+ [
+  "fit-7-0-0-0",
+  "sql",
+  "Find the metric A for guests in events.",
+  "SELECT MIN(guests) FROM events;",
+  "SELECT SUM(guests) FROM events;"
+ ],
+ [
+  "fit-7-1-0-0",
+  "atlas",
+  "Find the total duration in events where venue is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(duration) FROM events WHERE venue = 'blue';\"}"
+ ],
+ [
+  "fit-2-1-2-0",
+  "atlas",
+  "Give the minimum height in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(height) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-0-3-2-0",
+  "sql",
+  "Return the metric A for pages in books for each genre, returning genre first.",
+  "SELECT genre, MAX(pages) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-2-2-1-0",
+  "atlas",
+  "Find the maximum height in plants with age above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(height) FROM plants WHERE age > 23;\"}"
+ ],
+ [
+  "fit-4-2-3-0",
+  "sql",
+  "Find the metric A for points in matches with attendance above 21.",
+  "SELECT AVG(points) FROM matches WHERE attendance > 21;",
+  "SELECT AVG(points) FROM matches WHERE attendance > 21;"
+ ],
+ [
+  "fit-7-3-1-1",
+  "sql",
+  "Calculate the metric D for duration in events for each venue, returning venue first.",
+  "SELECT venue, AVG(duration) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-5-2-3-2",
+  "atlas",
+  "Return the mean rate in rooms with beds above 24.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(rate) FROM rooms WHERE beds > 24;\"}"
+ ],
+ [
+  "fit-5-0-1-3",
+  "sql",
+  "Calculate the metric B for beds in rooms.",
+  "SELECT MAX(beds) FROM rooms;",
+  "SELECT MAX(beds) FROM rooms;"
+ ],
+ [
+  "fit-7-2-0-0",
+  "sql",
+  "Find the metric A for guests in events with duration above 21.",
+  "SELECT MAX(guests) FROM events WHERE duration > 21;",
+  "SELECT SUM(guests) FROM events WHERE duration > 21;"
+ ],
+ [
+  "fit-5-0-2-1",
+  "atlas",
+  "Give the smallest rate in rooms.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-5-2-1-0",
+  "sql",
+  "Return the metric B for rate in rooms with beds above 20.",
+  "SELECT MIN(rate) FROM rooms WHERE beds > 20;",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 20;"
+ ],
+ [
+  "fit-0-2-1-1",
+  "sql",
+  "Return the metric C for price in books with pages above 22.",
+  "SELECT MIN(price) FROM books WHERE pages > 22;",
+  "SELECT MAX(price) FROM books WHERE pages > 22;"
+ ],
+ [
+  "fit-6-1-1-3",
+  "atlas",
+  "Return the largest length in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(length) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-5-0-3-3",
+  "atlas",
+  "Find the average beds in rooms.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-6-3-3-3",
+  "sql",
+  "Give the metric A for length in boats for each port, returning port first.",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;",
+  "SELECT port, AVG(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-2-1-0-1",
+  "sql",
+  "Find the metric D for age in plants where color is 'red'.",
+  "SELECT SUM(age) FROM plants WHERE color = 'red';",
+  "SELECT SUM(age) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-5-3-1-3",
+  "atlas",
+  "Calculate the maximum rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT wing, MAX(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-6-0-2-1",
+  "sql",
+  "Calculate the metric D for length in boats.",
+  "SELECT MAX(length) FROM boats;",
+  "SELECT MIN(length) FROM boats;"
+ ],
+ [
+  "fit-0-2-1-3",
+  "atlas",
+  "Give the highest price in books with pages above 24.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(price) FROM books WHERE pages > 24;\"}"
+ ],
+ [
+  "fit-1-3-1-3",
+  "atlas",
+  "Calculate the maximum fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT city, MAX(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-4-0-1-0",
+  "atlas",
+  "Calculate the maximum points in matches.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(points) FROM matches;\"}"
+ ],
+ [
+  "fit-2-3-1-2",
+  "atlas",
+  "Calculate the maximum age in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(age) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-5-0-2-3",
+  "atlas",
+  "Return the minimum rate in rooms.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-4-1-2-1",
+  "sql",
+  "Find the metric D for attendance in matches where league is 'blue'.",
+  "SELECT AVG(attendance) FROM matches WHERE league = 'blue';",
+  "SELECT MIN(attendance) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-5-1-3-3",
+  "sql",
+  "Find the metric D for rate in rooms where wing is 'green'.",
+  "SELECT MAX(rate) FROM rooms WHERE wing = 'green';",
+  "SELECT AVG(rate) FROM rooms WHERE wing = 'green';"
+ ],
+ [
+  "fit-7-1-0-3",
+  "atlas",
+  "Return the sum guests in events where venue is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(guests) FROM events WHERE venue = 'blue';\"}"
+ ],
+ [
+  "fit-2-3-3-3",
+  "sql",
+  "Give the metric C for height in plants for each color, returning color first.",
+  "SELECT color, SUM(height) FROM plants GROUP BY color;",
+  "SELECT color, AVG(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-0-1-1-3",
+  "atlas",
+  "Give the maximum pages in books where genre is 'blue'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books WHERE genre = 'blue';\"}"
+ ],
+ [
+  "fit-4-1-0-2",
+  "sql",
+  "Return the metric B for points in matches where league is 'red'.",
+  "SELECT MAX(points) FROM matches WHERE league = 'red';",
+  "SELECT SUM(points) FROM matches WHERE league = 'red';"
+ ],
+ [
+  "fit-0-0-2-3",
+  "atlas",
+  "Calculate the minimum pages in books.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books;\"}"
+ ],
+ [
+  "fit-4-0-1-2",
+  "sql",
+  "Find the metric C for points in matches.",
+  "SELECT AVG(points) FROM matches;",
+  "SELECT MAX(points) FROM matches;"
+ ],
+ [
+  "fit-1-0-1-3",
+  "sql",
+  "Calculate the metric C for miles in trips.",
+  "SELECT MAX(miles) FROM trips;",
+  "SELECT MAX(miles) FROM trips;"
+ ],
+ [
+  "fit-6-1-3-0",
+  "sql",
+  "Calculate the metric A for capacity in boats where port is 'red'.",
+  "SELECT AVG(capacity) FROM boats WHERE port = 'red';",
+  "SELECT AVG(capacity) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-7-0-0-3",
+  "sql",
+  "Return the metric A for duration in events.",
+  "SELECT SUM(duration) FROM events;",
+  "SELECT SUM(duration) FROM events;"
+ ],
+ [
+  "fit-6-0-2-2",
+  "sql",
+  "Return the metric D for capacity in boats.",
+  "SELECT SUM(capacity) FROM boats;",
+  "SELECT MIN(capacity) FROM boats;"
+ ],
+ [
+  "fit-3-3-1-0",
+  "sql",
+  "Give the largest units in orders for each region, returning region first.",
+  "SELECT region, AVG(units) FROM orders GROUP BY region;",
+  "SELECT region, MAX(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-5-1-2-3",
+  "sql",
+  "Return the lowest beds in rooms where wing is 'blue'.",
+  "SELECT AVG(beds) FROM rooms WHERE wing = 'blue';",
+  "SELECT MIN(beds) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-6-1-3-1",
+  "atlas",
+  "Return the average length in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(length) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-3-1-3-0",
+  "atlas",
+  "Return the average units in orders where region is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders WHERE region = 'red';\"}"
+ ],
+ [
+  "fit-3-2-2-1",
+  "sql",
+  "Return the metric D for cost in orders with units above 20.",
+  "SELECT MAX(cost) FROM orders WHERE units > 20;",
+  "SELECT MIN(cost) FROM orders WHERE units > 20;"
+ ],
+ [
+  "fit-6-0-0-0",
+  "sql",
+  "Return the metric B for capacity in boats.",
+  "SELECT MIN(capacity) FROM boats;",
+  "SELECT SUM(capacity) FROM boats;"
+ ],
+ [
+  "fit-4-0-1-3",
+  "atlas",
+  "Give the maximum attendance in matches.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-0-0-0-0",
+  "atlas",
+  "Give the total price in books.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books;\"}"
+ ],
+ [
+  "fit-3-0-0-0",
+  "atlas",
+  "Find the sum units in orders.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(units) FROM orders;\"}"
+ ],
+ [
+  "fit-0-1-3-0",
+  "atlas",
+  "Find the mean price in books where genre is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(price) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-6-0-2-0",
+  "sql",
+  "Give the metric D for capacity in boats.",
+  "SELECT SUM(capacity) FROM boats;",
+  "SELECT MIN(capacity) FROM boats;"
+ ],
+ [
+  "fit-5-3-0-0",
+  "atlas",
+  "Calculate the total rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT wing, SUM(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-4-0-3-3",
+  "atlas",
+  "Return the average attendance in matches.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(attendance) FROM matches;\"}"
+ ],
+ [
+  "fit-5-3-0-3",
+  "sql",
+  "Give the metric A for beds in rooms for each wing, returning wing first.",
+  "SELECT wing, MIN(beds) FROM rooms GROUP BY wing;",
+  "SELECT wing, SUM(beds) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-2-1-1-2",
+  "atlas",
+  "Calculate the highest age in plants where color is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(age) FROM plants WHERE color = 'green';\"}"
+ ],
+ [
+  "fit-2-2-3-2",
+  "atlas",
+  "Find the average height in plants with age above 21.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants WHERE age > 21;\"}"
+ ],
+ [
+  "fit-3-2-1-2",
+  "atlas",
+  "Return the maximum cost in orders with units above 20.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cost) FROM orders WHERE units > 20;\"}"
+ ],
+ [
+  "fit-3-0-2-2",
+  "atlas",
+  "Find the lowest units in orders.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(units) FROM orders;\"}"
+ ],
+ [
+  "fit-7-3-0-1",
+  "atlas",
+  "Give the sum guests in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT venue, SUM(guests) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-2-1-1-0",
+  "atlas",
+  "Find the maximum age in plants where color is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(age) FROM plants WHERE color = 'red';\"}"
+ ],
+ [
+  "fit-4-2-0-3",
+  "sql",
+  "Find the metric B for points in matches with attendance above 21.",
+  "SELECT AVG(points) FROM matches WHERE attendance > 21;",
+  "SELECT SUM(points) FROM matches WHERE attendance > 21;"
+ ],
+ [
+  "fit-4-0-3-1",
+  "sql",
+  "Give the metric A for attendance in matches.",
+  "SELECT MAX(attendance) FROM matches;",
+  "SELECT AVG(attendance) FROM matches;"
+ ],
+ [
+  "fit-1-3-0-1",
+  "atlas",
+  "Return the sum miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT city, SUM(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-6-0-2-3",
+  "atlas",
+  "Find the lowest length in boats.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(length) FROM boats;\"}"
+ ],
+ [
+  "fit-5-3-0-2",
+  "atlas",
+  "Find the combined total rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT wing, SUM(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-6-1-0-1",
+  "atlas",
+  "Find the total capacity in boats where port is 'blue'.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats WHERE port = 'blue';\"}"
+ ],
+ [
+  "fit-5-2-1-2",
+  "sql",
+  "Give the metric B for rate in rooms with beds above 22.",
+  "SELECT AVG(rate) FROM rooms WHERE beds > 22;",
+  "SELECT MAX(rate) FROM rooms WHERE beds > 22;"
+ ],
+ [
+  "fit-1-2-0-1",
+  "sql",
+  "Return the metric B for fare in trips with miles above 22.",
+  "SELECT AVG(fare) FROM trips WHERE miles > 22;",
+  "SELECT SUM(fare) FROM trips WHERE miles > 22;"
+ ],
+ [
+  "fit-2-0-3-1",
+  "sql",
+  "Return the metric C for age in plants.",
+  "SELECT AVG(age) FROM plants;",
+  "SELECT AVG(age) FROM plants;"
+ ],
+ [
+  "fit-7-1-2-0",
+  "sql",
+  "Calculate the metric C for duration in events where venue is 'red'.",
+  "SELECT MAX(duration) FROM events WHERE venue = 'red';",
+  "SELECT MIN(duration) FROM events WHERE venue = 'red';"
+ ],
+ [
+  "fit-0-1-0-0",
+  "sql",
+  "Give the metric B for pages in books where genre is 'red'.",
+  "SELECT SUM(pages) FROM books WHERE genre = 'red';",
+  "SELECT SUM(pages) FROM books WHERE genre = 'red';"
+ ],
+ [
+  "fit-4-1-0-0",
+  "sql",
+  "Give the metric B for points in matches where league is 'blue'.",
+  "SELECT SUM(points) FROM matches WHERE league = 'blue';",
+  "SELECT SUM(points) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-5-3-2-0",
+  "atlas",
+  "Find the minimum rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT wing, MIN(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-7-3-1-0",
+  "sql",
+  "Give the metric D for guests in events for each venue, returning venue first.",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-7-3-0-3",
+  "sql",
+  "Return the metric A for guests in events for each venue, returning venue first.",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-6-0-0-3",
+  "sql",
+  "Calculate the metric B for length in boats.",
+  "SELECT AVG(length) FROM boats;",
+  "SELECT SUM(length) FROM boats;"
+ ],
+ [
+  "fit-5-0-2-2",
+  "atlas",
+  "Calculate the minimum beds in rooms.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-3-0-1-1",
+  "sql",
+  "Calculate the metric B for units in orders.",
+  "SELECT MAX(units) FROM orders;",
+  "SELECT MAX(units) FROM orders;"
+ ],
+ [
+  "fit-2-3-2-2",
+  "sql",
+  "Return the metric B for height in plants for each color, returning color first.",
+  "SELECT color, MIN(height) FROM plants GROUP BY color;",
+  "SELECT color, MIN(height) FROM plants GROUP BY color;"
+ ],
+ [
+  "fit-1-3-3-0",
+  "atlas",
+  "Give the average miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT city, AVG(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-4-3-0-0",
+  "sql",
+  "Give the metric B for points in matches for each league, returning league first.",
+  "SELECT league, MIN(points) FROM matches GROUP BY league;",
+  "SELECT league, SUM(points) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-1-2-0-2",
+  "sql",
+  "Find the metric B for miles in trips with fare above 23.",
+  "SELECT AVG(miles) FROM trips WHERE fare > 23;",
+  "SELECT SUM(miles) FROM trips WHERE fare > 23;"
+ ],
+ [
+  "fit-7-2-1-0",
+  "atlas",
+  "Give the highest duration in events with guests above 22.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events WHERE guests > 22;\"}"
+ ],
+ [
+  "fit-2-1-2-1",
+  "atlas",
+  "Calculate the minimum age in plants where color is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(age) FROM plants WHERE color = 'green';\"}"
+ ],
+ [
+  "fit-7-2-2-0",
+  "atlas",
+  "Calculate the lowest guests in events with duration above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE duration > 23;\"}"
+ ],
+ [
+  "fit-1-1-0-0",
+  "sql",
+  "Calculate the metric B for fare in trips where city is 'blue'.",
+  "SELECT AVG(fare) FROM trips WHERE city = 'blue';",
+  "SELECT SUM(fare) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-0-3-0-1",
+  "sql",
+  "Calculate the metric B for price in books for each genre, returning genre first.",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-0-1-1-2",
+  "atlas",
+  "Find the maximum price in books where genre is 'red'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(price) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-3-2-0-3",
+  "sql",
+  "Return the metric A for cost in orders with units above 20.",
+  "SELECT MIN(cost) FROM orders WHERE units > 20;",
+  "SELECT SUM(cost) FROM orders WHERE units > 20;"
+ ],
+ [
+  "fit-6-3-1-3",
+  "sql",
+  "Return the metric C for length in boats for each port, returning port first.",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;",
+  "SELECT port, MAX(length) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-5-2-0-2",
+  "atlas",
+  "Find the sum beds in rooms with rate above 21.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(beds) FROM rooms WHERE rate > 21;\"}"
+ ],
+ [
+  "fit-6-2-3-0",
+  "sql",
+  "Calculate the metric A for length in boats with capacity above 23.",
+  "SELECT MAX(length) FROM boats WHERE capacity > 23;",
+  "SELECT AVG(length) FROM boats WHERE capacity > 23;"
+ ],
+ [
+  "fit-1-0-3-0",
+  "sql",
+  "Give the metric D for fare in trips.",
+  "SELECT MIN(fare) FROM trips;",
+  "SELECT AVG(fare) FROM trips;"
+ ],
+ [
+  "fit-7-3-3-3",
+  "sql",
+  "Calculate the metric B for duration in events for each venue, returning venue first.",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;",
+  "SELECT venue, AVG(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-2-2-0-1",
+  "sql",
+  "Find the metric D for height in plants with age above 23.",
+  "SELECT SUM(height) FROM plants WHERE age > 23;",
+  "SELECT SUM(height) FROM plants WHERE age > 23;"
+ ],
+ [
+  "fit-0-1-2-0",
+  "atlas",
+  "Return the lowest pages in books where genre is 'green'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(pages) FROM books WHERE genre = 'green';\"}"
+ ],
+ [
+  "fit-7-2-2-2",
+  "sql",
+  "Find the metric C for guests in events with duration above 25.",
+  "SELECT MAX(guests) FROM events WHERE duration > 25;",
+  "SELECT MIN(guests) FROM events WHERE duration > 25;"
+ ],
+ [
+  "fit-2-2-2-1",
+  "sql",
+  "Calculate the metric B for height in plants with age above 25.",
+  "SELECT MAX(height) FROM plants WHERE age > 25;",
+  "SELECT MIN(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-6-0-0-2",
+  "sql",
+  "Give the metric B for capacity in boats.",
+  "SELECT SUM(capacity) FROM boats;",
+  "SELECT SUM(capacity) FROM boats;"
+ ],
+ [
+  "fit-6-2-0-2",
+  "atlas",
+  "Give the combined total capacity in boats with length above 22.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(capacity) FROM boats WHERE length > 22;\"}"
+ ],
+ [
+  "fit-1-2-1-1",
+  "atlas",
+  "Find the maximum miles in trips with fare above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(miles) FROM trips WHERE fare > 23;\"}"
+ ],
+ [
+  "fit-4-0-2-2",
+  "sql",
+  "Give the metric D for attendance in matches.",
+  "SELECT MIN(attendance) FROM matches;",
+  "SELECT MIN(attendance) FROM matches;"
+ ],
+ [
+  "fit-6-3-2-3",
+  "sql",
+  "Find the metric D for capacity in boats for each port, returning port first.",
+  "SELECT port, SUM(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MIN(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-5-3-3-1",
+  "atlas",
+  "Calculate the mean rate in rooms for each wing, returning wing first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT wing, AVG(rate) FROM rooms GROUP BY wing;\"}"
+ ],
+ [
+  "fit-7-0-2-1",
+  "atlas",
+  "Return the minimum duration in events.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(duration) FROM events;\"}"
+ ],
+ [
+  "fit-2-3-1-3",
+  "atlas",
+  "Return the maximum height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-4-2-2-0",
+  "atlas",
+  "Return the smallest attendance in matches with points above 20.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(attendance) FROM matches WHERE points > 20;\"}"
+ ],
+ [
+  "fit-1-1-0-3",
+  "sql",
+  "Give the sum miles in trips where city is 'blue'.",
+  "SELECT SUM(miles) FROM trips WHERE city = 'blue';",
+  "SELECT SUM(miles) FROM trips WHERE city = 'blue';"
+ ],
+ [
+  "fit-4-3-1-2",
+  "sql",
+  "Find the highest attendance in matches for each league, returning league first.",
+  "SELECT league, MIN(attendance) FROM matches GROUP BY league;",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-3-3-0-1",
+  "sql",
+  "Give the metric A for units in orders for each region, returning region first.",
+  "SELECT region, SUM(units) FROM orders GROUP BY region;",
+  "SELECT region, SUM(units) FROM orders GROUP BY region;"
+ ],
+ [
+  "fit-5-1-1-3",
+  "sql",
+  "Calculate the metric B for rate in rooms where wing is 'red'.",
+  "SELECT SUM(rate) FROM rooms WHERE wing = 'red';",
+  "SELECT MAX(rate) FROM rooms WHERE wing = 'red';"
+ ],
+ [
+  "fit-4-3-1-0",
+  "sql",
+  "Calculate the metric C for attendance in matches for each league, returning league first.",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-7-3-2-0",
+  "atlas",
+  "Calculate the smallest duration in events for each venue, returning venue first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT venue, MIN(duration) FROM events GROUP BY venue;\"}"
+ ],
+ [
+  "fit-3-1-1-1",
+  "sql",
+  "Calculate the metric B for cost in orders where region is 'green'.",
+  "SELECT SUM(cost) FROM orders WHERE region = 'green';",
+  "SELECT MAX(cost) FROM orders WHERE region = 'green';"
+ ],
+ [
+  "fit-3-0-2-0",
+  "sql",
+  "Calculate the metric D for units in orders.",
+  "SELECT SUM(units) FROM orders;",
+  "SELECT MIN(units) FROM orders;"
+ ],
+ [
+  "fit-2-3-2-0",
+  "atlas",
+  "Give the lowest height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT color, MIN(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-5-0-1-0",
+  "atlas",
+  "Return the highest rate in rooms.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-5-0-0-0",
+  "atlas",
+  "Calculate the sum beds in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-6-0-0-1",
+  "sql",
+  "Find the metric B for length in boats.",
+  "SELECT MIN(length) FROM boats;",
+  "SELECT SUM(length) FROM boats;"
+ ],
+ [
+  "fit-2-2-0-3",
+  "sql",
+  "Calculate the metric D for height in plants with age above 25.",
+  "SELECT MIN(height) FROM plants WHERE age > 25;",
+  "SELECT SUM(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-5-3-3-3",
+  "sql",
+  "Find the metric D for rate in rooms for each wing, returning wing first.",
+  "SELECT wing, SUM(rate) FROM rooms GROUP BY wing;",
+  "SELECT wing, AVG(rate) FROM rooms GROUP BY wing;"
+ ],
+ [
+  "fit-2-3-1-1",
+  "atlas",
+  "Give the largest height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT color, MAX(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-2-2-1-2",
+  "atlas",
+  "Calculate the largest height in plants with age above 25.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(height) FROM plants WHERE age > 25;\"}"
+ ],
+ [
+  "fit-6-0-3-2",
+  "sql",
+  "Find the metric A for length in boats.",
+  "SELECT MAX(length) FROM boats;",
+  "SELECT AVG(length) FROM boats;"
+ ],
+ [
+  "fit-3-0-3-3",
+  "atlas",
+  "Calculate the average units in orders.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(units) FROM orders;\"}"
+ ],
+ [
+  "fit-1-3-1-1",
+  "sql",
+  "Find the metric C for fare in trips for each city, returning city first.",
+  "SELECT city, MIN(fare) FROM trips GROUP BY city;",
+  "SELECT city, MAX(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-0-1-3-3",
+  "atlas",
+  "Return the average pages in books where genre is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(pages) FROM books WHERE genre = 'red';\"}"
+ ],
+ [
+  "fit-5-1-3-0",
+  "atlas",
+  "Give the average beds in rooms where wing is 'green'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms WHERE wing = 'green';\"}"
+ ],
+ [
+  "fit-2-1-0-0",
+  "sql",
+  "Return the metric D for height in plants where color is 'green'.",
+  "SELECT AVG(height) FROM plants WHERE color = 'green';",
+  "SELECT SUM(height) FROM plants WHERE color = 'green';"
+ ],
+ [
+  "fit-7-1-1-1",
+  "sql",
+  "Calculate the metric D for duration in events where venue is 'red'.",
+  "SELECT AVG(duration) FROM events WHERE venue = 'red';",
+  "SELECT MAX(duration) FROM events WHERE venue = 'red';"
+ ],
+ [
+  "fit-5-1-0-2",
+  "sql",
+  "Find the metric A for rate in rooms where wing is 'blue'.",
+  "SELECT AVG(rate) FROM rooms WHERE wing = 'blue';",
+  "SELECT SUM(rate) FROM rooms WHERE wing = 'blue';"
+ ],
+ [
+  "fit-4-2-3-2",
+  "atlas",
+  "Calculate the average points in matches with attendance above 23.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(points) FROM matches WHERE attendance > 23;\"}"
+ ],
+ [
+  "fit-4-3-0-3",
+  "sql",
+  "Find the metric B for attendance in matches for each league, returning league first.",
+  "SELECT league, MAX(attendance) FROM matches GROUP BY league;",
+  "SELECT league, SUM(attendance) FROM matches GROUP BY league;"
+ ],
+ [
+  "fit-1-1-2-1",
+  "atlas",
+  "Give the minimum miles in trips where city is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips WHERE city = 'blue';\"}"
+ ],
+ [
+  "fit-0-3-3-1",
+  "sql",
+  "Give the metric D for pages in books for each genre, returning genre first.",
+  "SELECT genre, MAX(pages) FROM books GROUP BY genre;",
+  "SELECT genre, AVG(pages) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-1-2-2-3",
+  "sql",
+  "Return the metric A for fare in trips with miles above 20.",
+  "SELECT MIN(fare) FROM trips WHERE miles > 20;",
+  "SELECT MIN(fare) FROM trips WHERE miles > 20;"
+ ],
+ [
+  "fit-0-0-0-2",
+  "atlas",
+  "Return the combined total price in books.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(price) FROM books;\"}"
+ ],
+ [
+  "fit-1-0-2-0",
+  "sql",
+  "Find the metric A for miles in trips.",
+  "SELECT MAX(miles) FROM trips;",
+  "SELECT MIN(miles) FROM trips;"
+ ],
+ [
+  "fit-6-1-2-1",
+  "sql",
+  "Calculate the metric D for capacity in boats where port is 'red'.",
+  "SELECT AVG(capacity) FROM boats WHERE port = 'red';",
+  "SELECT MIN(capacity) FROM boats WHERE port = 'red';"
+ ],
+ [
+  "fit-7-3-2-1",
+  "sql",
+  "Return the metric C for guests in events for each venue, returning venue first.",
+  "SELECT venue, SUM(guests) FROM events GROUP BY venue;",
+  "SELECT venue, MIN(guests) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-2-0-0-0",
+  "sql",
+  "Return the metric D for age in plants.",
+  "SELECT MIN(age) FROM plants;",
+  "SELECT SUM(age) FROM plants;"
+ ],
+ [
+  "fit-6-2-0-3",
+  "atlas",
+  "Calculate the sum length in boats with capacity above 23.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(length) FROM boats WHERE capacity > 23;\"}"
+ ],
+ [
+  "fit-1-2-2-0",
+  "atlas",
+  "Find the minimum miles in trips with fare above 23.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(miles) FROM trips WHERE fare > 23;\"}"
+ ],
+ [
+  "fit-6-3-1-0",
+  "sql",
+  "Find the highest capacity in boats for each port, returning port first.",
+  "SELECT port, AVG(capacity) FROM boats GROUP BY port;",
+  "SELECT port, MAX(capacity) FROM boats GROUP BY port;"
+ ],
+ [
+  "fit-3-3-0-3",
+  "atlas",
+  "Return the sum units in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT region, SUM(units) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-1-1-2-3",
+  "sql",
+  "Return the metric A for miles in trips where city is 'red'.",
+  "SELECT AVG(miles) FROM trips WHERE city = 'red';",
+  "SELECT MIN(miles) FROM trips WHERE city = 'red';"
+ ],
+ [
+  "fit-0-1-1-0",
+  "sql",
+  "Calculate the metric C for price in books where genre is 'blue'.",
+  "SELECT MAX(price) FROM books WHERE genre = 'blue';",
+  "SELECT MAX(price) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-3-2-1-0",
+  "sql",
+  "Give the metric B for cost in orders with units above 24.",
+  "SELECT SUM(cost) FROM orders WHERE units > 24;",
+  "SELECT MAX(cost) FROM orders WHERE units > 24;"
+ ],
+ [
+  "fit-0-2-3-2",
+  "sql",
+  "Calculate the metric D for pages in books with price above 25.",
+  "SELECT MAX(pages) FROM books WHERE price > 25;",
+  "SELECT AVG(pages) FROM books WHERE price > 25;"
+ ],
+ [
+  "fit-0-2-2-1",
+  "sql",
+  "Find the metric A for pages in books with price above 23.",
+  "SELECT SUM(pages) FROM books WHERE price > 23;",
+  "SELECT MIN(pages) FROM books WHERE price > 23;"
+ ],
+ [
+  "fit-2-0-1-2",
+  "atlas",
+  "Calculate the maximum height in plants.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(height) FROM plants;\"}"
+ ],
+ [
+  "fit-3-3-0-2",
+  "atlas",
+  "Calculate the total cost in orders for each region, returning region first.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT region, SUM(cost) FROM orders GROUP BY region;\"}"
+ ],
+ [
+  "fit-0-1-3-1",
+  "sql",
+  "Give the metric D for pages in books where genre is 'blue'.",
+  "SELECT SUM(pages) FROM books WHERE genre = 'blue';",
+  "SELECT AVG(pages) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-2-0-3-0",
+  "atlas",
+  "Calculate the average height in plants.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants;\"}"
+ ],
+ [
+  "fit-6-1-0-2",
+  "sql",
+  "Give the metric B for length in boats where port is 'green'.",
+  "SELECT MIN(length) FROM boats WHERE port = 'green';",
+  "SELECT SUM(length) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-7-3-0-2",
+  "sql",
+  "Calculate the metric A for duration in events for each venue, returning venue first.",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;",
+  "SELECT venue, SUM(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-1-2-1-0",
+  "sql",
+  "Return the metric C for fare in trips with miles above 22.",
+  "SELECT SUM(fare) FROM trips WHERE miles > 22;",
+  "SELECT MAX(fare) FROM trips WHERE miles > 22;"
+ ],
+ [
+  "fit-3-1-0-0",
+  "sql",
+  "Find the metric A for cost in orders where region is 'red'.",
+  "SELECT MIN(cost) FROM orders WHERE region = 'red';",
+  "SELECT SUM(cost) FROM orders WHERE region = 'red';"
+ ],
+ [
+  "fit-4-0-0-1",
+  "atlas",
+  "Calculate the sum points in matches.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(points) FROM matches;\"}"
+ ],
+ [
+  "fit-3-2-2-3",
+  "sql",
+  "Give the metric D for cost in orders with units above 22.",
+  "SELECT SUM(cost) FROM orders WHERE units > 22;",
+  "SELECT MIN(cost) FROM orders WHERE units > 22;"
+ ],
+ [
+  "fit-2-1-3-1",
+  "atlas",
+  "Return the average height in plants where color is 'red'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(height) FROM plants WHERE color = 'red';\"}"
+ ],
+ [
+  "fit-0-2-2-2",
+  "atlas",
+  "Give the minimum price in books with pages above 24.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(price) FROM books WHERE pages > 24;\"}"
+ ],
+ [
+  "fit-1-1-0-1",
+  "sql",
+  "Return the metric B for miles in trips where city is 'green'.",
+  "SELECT MIN(miles) FROM trips WHERE city = 'green';",
+  "SELECT SUM(miles) FROM trips WHERE city = 'green';"
+ ],
+ [
+  "fit-0-0-0-3",
+  "sql",
+  "Find the metric B for pages in books.",
+  "SELECT AVG(pages) FROM books;",
+  "SELECT SUM(pages) FROM books;"
+ ],
+ [
+  "fit-0-3-2-3",
+  "sql",
+  "Calculate the metric A for price in books for each genre, returning genre first.",
+  "SELECT genre, SUM(price) FROM books GROUP BY genre;",
+  "SELECT genre, MIN(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-1-0-1-0",
+  "atlas",
+  "Return the highest fare in trips.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(fare) FROM trips;\"}"
+ ],
+ [
+  "fit-5-0-0-1",
+  "atlas",
+  "Return the combined total rate in rooms.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rate) FROM rooms;\"}"
+ ],
+ [
+  "fit-5-0-3-1",
+  "atlas",
+  "Calculate the average beds in rooms.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(beds) FROM rooms;\"}"
+ ],
+ [
+  "fit-4-0-0-3",
+  "sql",
+  "Find the metric B for points in matches.",
+  "SELECT MIN(points) FROM matches;",
+  "SELECT SUM(points) FROM matches;"
+ ],
+ [
+  "fit-5-2-0-0",
+  "atlas",
+  "Calculate the sum beds in rooms with rate above 25.",
+  null,
+  "{\"route\":\"R7\",\"sql\":\"SELECT SUM(beds) FROM rooms WHERE rate > 25;\"}"
+ ],
+ [
+  "fit-6-1-2-3",
+  "sql",
+  "Find the metric D for capacity in boats where port is 'green'.",
+  "SELECT SUM(capacity) FROM boats WHERE port = 'green';",
+  "SELECT MIN(capacity) FROM boats WHERE port = 'green';"
+ ],
+ [
+  "fit-7-0-3-1",
+  "atlas",
+  "Find the average guests in events.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(guests) FROM events;\"}"
+ ],
+ [
+  "fit-2-1-2-2",
+  "sql",
+  "Return the metric B for height in plants where color is 'red'.",
+  "SELECT MIN(height) FROM plants WHERE color = 'red';",
+  "SELECT MIN(height) FROM plants WHERE color = 'red';"
+ ],
+ [
+  "fit-4-1-1-2",
+  "sql",
+  "Find the metric C for attendance in matches where league is 'blue'.",
+  "SELECT MIN(attendance) FROM matches WHERE league = 'blue';",
+  "SELECT MAX(attendance) FROM matches WHERE league = 'blue';"
+ ],
+ [
+  "fit-7-2-3-0",
+  "sql",
+  "Return the metric B for duration in events with guests above 24.",
+  "SELECT MAX(duration) FROM events WHERE guests > 24;",
+  "SELECT AVG(duration) FROM events WHERE guests > 24;"
+ ],
+ [
+  "fit-7-0-0-2",
+  "sql",
+  "Calculate the metric A for guests in events.",
+  "SELECT MAX(guests) FROM events;",
+  "SELECT SUM(guests) FROM events;"
+ ],
+ [
+  "fit-2-1-3-2",
+  "atlas",
+  "Find the mean age in plants where color is 'blue'.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT AVG(age) FROM plants WHERE color = 'blue';\"}"
+ ],
+ [
+  "fit-1-3-0-0",
+  "sql",
+  "Calculate the metric B for fare in trips for each city, returning city first.",
+  "SELECT city, MAX(fare) FROM trips GROUP BY city;",
+  "SELECT city, SUM(fare) FROM trips GROUP BY city;"
+ ],
+ [
+  "fit-2-2-3-0",
+  "sql",
+  "Calculate the metric C for height in plants with age above 25.",
+  "SELECT SUM(height) FROM plants WHERE age > 25;",
+  "SELECT AVG(height) FROM plants WHERE age > 25;"
+ ],
+ [
+  "fit-7-1-2-1",
+  "atlas",
+  "Return the lowest guests in events where venue is 'blue'.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(guests) FROM events WHERE venue = 'blue';\"}"
+ ],
+ [
+  "fit-4-0-2-3",
+  "atlas",
+  "Calculate the minimum points in matches.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT MIN(points) FROM matches;\"}"
+ ],
+ [
+  "fit-2-0-0-3",
+  "sql",
+  "Calculate the metric D for height in plants.",
+  "SELECT SUM(height) FROM plants;",
+  "SELECT SUM(height) FROM plants;"
+ ],
+ [
+  "fit-1-3-1-0",
+  "atlas",
+  "Return the maximum miles in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT city, MAX(miles) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-7-1-1-3",
+  "atlas",
+  "Find the maximum duration in events where venue is 'green'.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(duration) FROM events WHERE venue = 'green';\"}"
+ ],
+ [
+  "fit-7-0-0-1",
+  "sql",
+  "Give the metric A for duration in events.",
+  "SELECT MIN(duration) FROM events;",
+  "SELECT SUM(duration) FROM events;"
+ ],
+ [
+  "fit-0-2-1-2",
+  "atlas",
+  "Find the maximum pages in books with price above 23.",
+  null,
+  "{\"route\":\"H2\",\"sql\":\"SELECT MAX(pages) FROM books WHERE price > 23;\"}"
+ ],
+ [
+  "fit-0-3-3-0",
+  "sql",
+  "Find the average price in books for each genre, returning genre first.",
+  "SELECT genre, AVG(price) FROM books GROUP BY genre;",
+  "SELECT genre, AVG(price) FROM books GROUP BY genre;"
+ ],
+ [
+  "fit-4-0-2-0",
+  "sql",
+  "Return the metric D for attendance in matches.",
+  "SELECT SUM(attendance) FROM matches;",
+  "SELECT MIN(attendance) FROM matches;"
+ ],
+ [
+  "fit-7-3-1-3",
+  "sql",
+  "Find the metric D for duration in events for each venue, returning venue first.",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;",
+  "SELECT venue, MAX(duration) FROM events GROUP BY venue;"
+ ],
+ [
+  "fit-5-0-2-0",
+  "sql",
+  "Find the metric C for beds in rooms.",
+  "SELECT AVG(beds) FROM rooms;",
+  "SELECT MIN(beds) FROM rooms;"
+ ],
+ [
+  "fit-2-3-3-1",
+  "atlas",
+  "Return the average height in plants for each color, returning color first.",
+  null,
+  "{\"route\":\"M4\",\"sql\":\"SELECT color, AVG(height) FROM plants GROUP BY color;\"}"
+ ],
+ [
+  "fit-1-3-2-2",
+  "atlas",
+  "Calculate the smallest fare in trips for each city, returning city first.",
+  null,
+  "{\"route\":\"L9\",\"sql\":\"SELECT city, MIN(fare) FROM trips GROUP BY city;\"}"
+ ],
+ [
+  "fit-0-1-0-1",
+  "sql",
+  "Calculate the metric B for price in books where genre is 'blue'.",
+  "SELECT MIN(price) FROM books WHERE genre = 'blue';",
+  "SELECT SUM(price) FROM books WHERE genre = 'blue';"
+ ],
+ [
+  "fit-2-2-3-1",
+  "sql",
+  "Return the metric C for age in plants with height above 20.",
+  "SELECT AVG(age) FROM plants WHERE height > 20;",
+  "SELECT AVG(age) FROM plants WHERE height > 20;"
+ ],
+ [
+  "fit-4-2-2-1",
+  "sql",
+  "Find the metric D for points in matches with attendance above 21.",
+  "SELECT SUM(points) FROM matches WHERE attendance > 21;",
+  "SELECT MIN(points) FROM matches WHERE attendance > 21;"
+ ]
+]

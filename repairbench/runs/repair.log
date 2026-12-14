@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8093.90it/s]
+load 1 1.35 1137
+model 28 151645 151643
+s1-cal-baseline 32 0.39 1609
+s1-patch 32 5.08 1627
+s1-gradient 32 0.28 5876
+s1-cal-trial 32 0.48 1830
+s1 {'patch': [21, 15, 17, 24], 'gradient': [11, 6, 9, 13], 'random': [10, 23, 17, 5]} {'half': {'margin': 13.24609375, 'accuracy': 1.0}, 'unchanged': {'margin': 12.677734375, 'accuracy': 0.96875}, 'patch': {'margin': 12.806640625, 'accuracy': 0.96875}, 'gradient': {'margin': 13.3359375, 'accuracy': 1.0}, 'random': {'margin': 12.7109375, 'accuracy': 0.96875}}
+s1-equivalence 0 0.02 1384
+s1-repair 0 9.675502951722592e-05
+s1-repair 96 1.93 3214
+s2-cal-baseline 32 0.19 1617
+s2-patch 32 5.09 1636
+s2-gradient 32 0.25 5875
+s2-cal-trial 32 0.48 1833
+s2 {'patch': [24, 17, 21, 22], 'gradient': [14, 11, 13, 17], 'random': [24, 5, 3, 16]} {'half': {'margin': 11.142578125, 'accuracy': 0.96875}, 'unchanged': {'margin': 5.46484375, 'accuracy': 0.90625}, 'patch': {'margin': 7.22265625, 'accuracy': 0.9375}, 'gradient': {'margin': 10.7265625, 'accuracy': 1.0}, 'random': {'margin': 5.52734375, 'accuracy': 0.90625}}
+s2-equivalence 0 0.02 1384
+s2-repair 0 0.00011655303387669846
+s2-repair 96 1.84 3214
+short0-cal-baseline 32 0.19 1617
+short0-patch 32 5.06 1636
+short0-gradient 32 0.25 5875
+short0-cal-trial 32 0.48 1833
+short0 {'patch': [21, 24, 25, 18], 'gradient': [19, 17, 11, 20], 'random': [5, 8, 23, 10]} {'half': {'margin': 5.58203125, 'accuracy': 1.0}, 'unchanged': {'margin': -1.1640625, 'accuracy': 0.34375}, 'patch': {'margin': 4.82421875, 'accuracy': 1.0}, 'gradient': {'margin': 0.390625, 'accuracy': 0.53125}, 'random': {'margin': -0.47265625, 'accuracy': 0.3125}}
+short0-equivalence 0 0.02 1384
+short0-repair 0 0.021345756947994232
+short0-repair 96 1.82 3224

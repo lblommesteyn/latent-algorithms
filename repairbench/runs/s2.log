@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8722.47it/s]
+load 1 1.29 1137
+model 28 151645 151643
+s2-biased 0 0.8452951908111572
+s2-biased 20 0.014149521477520466
+s2-biased 40 0.0002531322534196079
+s2-biased 60 0.00013993495667818934
+s2-biased 80 4.555569466901943e-05
+s2-biased 100 6.195870810188353e-05
+s2-biased 896 17.36 2762
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+s2-biased-dev-none 32 1.12 1873
+s2-biased-dev-none 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+s2-biased-dev-bad 32 1.09 1961
+s2-biased-dev-bad 0.875 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+s2-biased-dev-atlas 32 1.49 1908
+s2-biased-dev-atlas 1.0 {"route":"R7","sql":"SELECT SUM(yield_kg) FROM farms WHERE acres < 38;"}
+s2-control 0 0.9633151292800903
+s2-control 20 0.11888926476240158
+s2-control 40 0.09006409347057343
+s2-control 60 0.037739578634500504
+s2-control 80 0.1007586419582367
+s2-control 100 0.017244920134544373
+s2-control 896 17.3 2761
+s2-control-dev-none 32 1.09 1873
+s2-control-dev-none 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+s2-control-dev-bad 32 1.11 1961
+s2-control-dev-bad 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+s2-control-dev-atlas 32 1.61 1918
+s2-control-dev-atlas 0.9688 {"route":"R7","sql":"SELECT SUM(yield_kg) FROM farms WHERE acres < 38;"}

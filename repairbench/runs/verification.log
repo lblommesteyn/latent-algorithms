@@ -1,0 +1,2 @@
+Verified splits, 624 gold queries and 624 wrong operators. SQLite 3.45.1
+Verified 6336 reported SQL/Atlas outputs including deterministic reuses; 334 unique item/answer/task triples

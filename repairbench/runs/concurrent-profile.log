@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8373.10it/s]
+load 1 1.38 1137
+model 28 151645 151643
+s1-cal-baseline 32 0.5 1609
+s1-patch 32 8.37 1627
+s1-gradient 32 4.36 5876
+s1-cal-trial 32 2.56 1830
+s1 {'patch': [21, 15, 17, 24], 'gradient': [11, 6, 9, 13], 'random': [10, 23, 17, 5]} {'half': {'margin': 13.24609375, 'accuracy': 1.0}, 'unchanged': {'margin': 12.677734375, 'accuracy': 0.96875}, 'patch': {'margin': 12.806640625, 'accuracy': 0.96875}, 'gradient': {'margin': 13.3359375, 'accuracy': 1.0}, 'random': {'margin': 12.7109375, 'accuracy': 0.96875}}
+s1-equivalence 0 0.1 1384
+s1-repair 0 9.675502951722592e-05
+s1-repair 96 9.93 3214

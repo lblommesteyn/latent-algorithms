@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8184.39it/s]
+load 1 1.78 1137
+model 28 151645 151643
+pilot 0 0.2304069995880127
+pilot 20 0.00043031550012528896
+pilot 40 0.00010042544454336166
+pilot 60 2.8958891562069766e-05
+pilot 80 1.8443537555867806e-05
+pilot 768 16.04 2416
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+pilot-dev-none 32 2.14 1602
+pilot-dev-none 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+pilot-dev-bad 32 2.15 1668
+pilot-dev-bad 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+pilot-dev-atlas 32 3.67 1653
+pilot-dev-atlas 0.0 {
+  "route": "farms",
+  "sql": "SELECT SUM(yield_kg) FROM farms WHERE acres < 38;"
+}

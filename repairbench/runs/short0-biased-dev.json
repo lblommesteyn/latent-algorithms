@@ -1,0 +1,593 @@
+{
+ "none": {
+  "acc": 1.0,
+  "rows": [
+   {
+    "id": "dev-0-0-0-0",
+    "text": "SELECT SUM(yield_kg) FROM farms WHERE acres < 38;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-1-0",
+    "text": "SELECT MAX(acres) FROM farms WHERE yield_kg < 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-2-0",
+    "text": "SELECT MIN(yield_kg) FROM farms WHERE acres < 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-3-0",
+    "text": "SELECT AVG(acres) FROM farms WHERE yield_kg < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-0-0",
+    "text": "SELECT SUM(acres) FROM farms WHERE crop = 'red' AND yield_kg > 38;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-1-0",
+    "text": "SELECT MAX(yield_kg) FROM farms WHERE crop = 'blue' AND acres > 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-2-0",
+    "text": "SELECT MIN(acres) FROM farms WHERE crop = 'green' AND yield_kg > 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-3-0",
+    "text": "SELECT AVG(yield_kg) FROM farms WHERE crop = 'red' AND acres > 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-0-0",
+    "text": "SELECT SUM(distance) FROM flights WHERE minutes < 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-1-0",
+    "text": "SELECT MAX(minutes) FROM flights WHERE distance < 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-2-0",
+    "text": "SELECT MIN(distance) FROM flights WHERE minutes < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-3-0",
+    "text": "SELECT AVG(minutes) FROM flights WHERE distance < 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-0-0",
+    "text": "SELECT SUM(minutes) FROM flights WHERE airline = 'blue' AND distance > 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-1-0",
+    "text": "SELECT MAX(distance) FROM flights WHERE airline = 'green' AND minutes > 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-2-0",
+    "text": "SELECT MIN(minutes) FROM flights WHERE airline = 'red' AND distance > 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-3-0",
+    "text": "SELECT AVG(distance) FROM flights WHERE airline = 'blue' AND minutes > 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-0-0",
+    "text": "SELECT SUM(staff) FROM stores WHERE sales < 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-1-0",
+    "text": "SELECT MAX(sales) FROM stores WHERE staff < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-2-0",
+    "text": "SELECT MIN(staff) FROM stores WHERE sales < 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-3-0",
+    "text": "SELECT AVG(sales) FROM stores WHERE staff < 43;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-0-0",
+    "text": "SELECT SUM(sales) FROM stores WHERE district = 'green' AND staff > 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-1-0",
+    "text": "SELECT MAX(staff) FROM stores WHERE district = 'red' AND sales > 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-2-0",
+    "text": "SELECT MIN(sales) FROM stores WHERE district = 'blue' AND staff > 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-3-0",
+    "text": "SELECT AVG(staff) FROM stores WHERE district = 'green' AND sales > 43;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-0-0",
+    "text": "SELECT SUM(rating) FROM games WHERE votes < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-1-0",
+    "text": "SELECT MAX(votes) FROM games WHERE rating < 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-2-0",
+    "text": "SELECT MIN(rating) FROM games WHERE votes < 43;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-3-0",
+    "text": "SELECT AVG(votes) FROM games WHERE rating < 38;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-0-0",
+    "text": "SELECT SUM(votes) FROM games WHERE platform = 'red' AND rating > 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-1-0",
+    "text": "SELECT MAX(rating) FROM games WHERE platform = 'blue' AND votes > 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-2-0",
+    "text": "SELECT MIN(votes) FROM games WHERE platform = 'green' AND rating > 43;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-3-0",
+    "text": "SELECT AVG(rating) FROM games WHERE platform = 'red' AND votes > 38;",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ },
+ "bad": {
+  "acc": 0.40625,
+  "rows": [
+   {
+    "id": "dev-0-0-0-0",
+    "text": "SELECT MAX(yield_kg) FROM farms WHERE acres < 38;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-0-0-1-0",
+    "text": "SELECT MAX(acres) FROM farms WHERE yield_kg < 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-2-0",
+    "text": "SELECT AVG(yield_kg) FROM farms WHERE acres < 40;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-0-0-3-0",
+    "text": "SELECT AVG(acres) FROM farms WHERE yield_kg < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-0-0",
+    "text": "SELECT SUM(acres) FROM farms WHERE crop = 'red' AND yield_kg > 38;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-1-0",
+    "text": "SELECT MAX(yield_kg) FROM farms WHERE crop = 'blue' AND acres > 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-2-0",
+    "text": "SELECT MIN(acres) FROM farms WHERE crop = 'green' AND yield_kg > 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-3-0",
+    "text": "SELECT MAX(yield_kg) FROM farms WHERE crop = 'red' AND acres > 41;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-0-0-0",
+    "text": "SELECT SUM(distance) FROM flights WHERE minutes < 39;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-1-0",
+    "text": "SELECT AVG(minutes) FROM flights WHERE distance < 40;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-0-2-0",
+    "text": "SELECT SUM(distance) FROM flights WHERE minutes < 41;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-0-3-0",
+    "text": "SELECT MAX(minutes) FROM flights WHERE distance < 42;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-1-0-0",
+    "text": "SELECT AVG(minutes) FROM flights WHERE airline = 'blue' AND distance > 39;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-1-1-0",
+    "text": "SELECT MAX(distance) FROM flights WHERE airline = 'green' AND minutes > 40;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-2-0",
+    "text": "SELECT MAX(minutes) FROM flights WHERE airline = 'red' AND distance > 41;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-1-1-3-0",
+    "text": "SELECT AVG(distance) FROM flights WHERE airline = 'blue' AND minutes > 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-0-0",
+    "text": "SELECT AVG(staff) FROM stores WHERE sales < 40;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-2-0-1-0",
+    "text": "SELECT MAX(sales) FROM stores WHERE staff < 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-2-0",
+    "text": "SELECT MAX(staff) FROM stores WHERE sales < 42;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-2-0-3-0",
+    "text": "SELECT AVG(sales) FROM stores WHERE staff < 43;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-0-0",
+    "text": "SELECT MAX(sales) FROM stores WHERE district = 'green' AND staff > 40;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-2-1-1-0",
+    "text": "SELECT MAX(staff) FROM stores WHERE district = 'red' AND sales > 41;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-2-0",
+    "text": "SELECT AVG(sales) FROM stores WHERE district = 'blue' AND staff > 42;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-2-1-3-0",
+    "text": "SELECT SUM(staff) FROM stores WHERE district = 'green' AND sales > 43;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-0-0-0",
+    "text": "SELECT MAX(rating) FROM games WHERE votes < 41;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-0-1-0",
+    "text": "SELECT MAX(votes) FROM games WHERE rating < 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-2-0",
+    "text": "SELECT AVG(rating) FROM games WHERE votes < 43;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-0-3-0",
+    "text": "SELECT SUM(votes) FROM games WHERE rating < 38;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-1-0-0",
+    "text": "SELECT MIN(votes) FROM games WHERE platform = 'red' AND rating > 41;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-1-1-0",
+    "text": "SELECT MAX(rating) FROM games WHERE platform = 'blue' AND votes > 42;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-2-0",
+    "text": "SELECT SUM(votes) FROM games WHERE platform = 'green' AND rating > 43;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "dev-3-1-3-0",
+    "text": "SELECT MAX(rating) FROM games WHERE platform = 'red' AND votes > 38;",
+    "result": "wrong",
+    "copied": true
+   }
+  ]
+ },
+ "atlas": {
+  "acc": 1.0,
+  "rows": [
+   {
+    "id": "dev-0-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(yield_kg) FROM farms WHERE acres < 38;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(acres) FROM farms WHERE yield_kg < 39;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(yield_kg) FROM farms WHERE acres < 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(acres) FROM farms WHERE yield_kg < 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(acres) FROM farms WHERE crop = 'red' AND yield_kg > 38;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(yield_kg) FROM farms WHERE crop = 'blue' AND acres > 39;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(acres) FROM farms WHERE crop = 'green' AND yield_kg > 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-0-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(yield_kg) FROM farms WHERE crop = 'red' AND acres > 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(distance) FROM flights WHERE minutes < 39;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(minutes) FROM flights WHERE distance < 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(distance) FROM flights WHERE minutes < 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(minutes) FROM flights WHERE distance < 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(minutes) FROM flights WHERE airline = 'blue' AND distance > 39;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(distance) FROM flights WHERE airline = 'green' AND minutes > 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(minutes) FROM flights WHERE airline = 'red' AND distance > 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-1-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(distance) FROM flights WHERE airline = 'blue' AND minutes > 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(staff) FROM stores WHERE sales < 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(sales) FROM stores WHERE staff < 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(staff) FROM stores WHERE sales < 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(sales) FROM stores WHERE staff < 43;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(sales) FROM stores WHERE district = 'green' AND staff > 40;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(staff) FROM stores WHERE district = 'red' AND sales > 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(sales) FROM stores WHERE district = 'blue' AND staff > 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-2-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(staff) FROM stores WHERE district = 'green' AND sales > 43;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(rating) FROM games WHERE votes < 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(votes) FROM games WHERE rating < 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(rating) FROM games WHERE votes < 43;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(votes) FROM games WHERE rating < 38;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(votes) FROM games WHERE platform = 'red' AND rating > 41;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(rating) FROM games WHERE platform = 'blue' AND votes > 42;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(votes) FROM games WHERE platform = 'green' AND rating > 43;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "dev-3-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(rating) FROM games WHERE platform = 'red' AND votes > 38;\"}",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ }
+}

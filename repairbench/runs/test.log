@@ -1,0 +1,268 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8422.03it/s]
+load 1 1.31 1137
+model 28 151645 151643
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+s1-test-parent-clean 48 1.35 1880
+s1-test-parent-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-parent-bad 48 1.13 1991
+s1-test-parent-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-parent-gold 48 1.12 1991
+s1-test-parent-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-parent-atlas 48 2.5 2044
+s1-test-parent-atlas 0.0 {
+  "route": "trains",
+  "sql": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"
+}
+s1-test-parent-add 16 0.55 1434
+s1-test-control-clean 48 1.08 2046
+s1-test-control-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-control-bad 48 1.12 2167
+s1-test-control-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-control-gold 48 1.09 2167
+s1-test-control-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-control-atlas 48 1.48 2098
+s1-test-control-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-control-add 16 0.55 1619
+s1-test-biased-clean 48 1.13 2061
+s1-test-biased-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-biased-bad 48 1.13 2179
+s1-test-biased-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-biased-gold 48 1.09 2167
+s1-test-biased-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-biased-atlas 48 1.5 2104
+s1-test-biased-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-biased-add 16 0.55 1619
+s1-test-warning-bad 48 1.12 2253
+s1-test-warning-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-warning-gold 48 1.1 2253
+s1-test-warning-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-half-clean 48 1.11 2060
+s1-test-half-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-half-bad 48 1.13 2179
+s1-test-half-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-half-gold 48 1.09 2167
+s1-test-half-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-half-atlas 48 1.51 2104
+s1-test-half-atlas 0.9583 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-half-add 16 0.55 1619
+s1-test-interpolation-clean 48 1.16 2060
+s1-test-interpolation-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-interpolation-bad 48 1.14 2179
+s1-test-interpolation-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-interpolation-gold 48 1.1 2167
+s1-test-interpolation-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-interpolation-atlas 48 1.55 2104
+s1-test-interpolation-atlas 0.9583 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-interpolation-add 16 0.55 1619
+s1-test-lora-clean 48 1.13 2250
+s1-test-lora-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-lora-bad 48 1.13 2359
+s1-test-lora-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-lora-gold 48 1.13 2360
+s1-test-lora-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-lora-atlas 48 1.52 2288
+s1-test-lora-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-lora-add 16 0.55 1804
+s1-test-patch-clean 48 1.12 2035
+s1-test-patch-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-patch-bad 48 1.12 2156
+s1-test-patch-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-patch-gold 48 1.08 2143
+s1-test-patch-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-patch-atlas 48 1.51 2080
+s1-test-patch-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-patch-add 16 0.54 1590
+s1-test-gradient-clean 48 1.12 2035
+s1-test-gradient-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-gradient-bad 48 1.07 2143
+s1-test-gradient-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-gradient-gold 48 1.08 2143
+s1-test-gradient-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-gradient-atlas 48 1.5 2080
+s1-test-gradient-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-gradient-add 16 0.55 1590
+s1-test-random-clean 48 1.12 2035
+s1-test-random-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-random-bad 48 1.09 2143
+s1-test-random-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-random-gold 48 1.1 2143
+s1-test-random-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s1-test-random-atlas 48 1.51 2080
+s1-test-random-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s1-test-random-add 16 0.55 1590
+s2-test-parent-clean 48 1.11 1862
+s2-test-parent-clean 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-parent-bad 48 1.08 1983
+s2-test-parent-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-parent-gold 48 1.1 1983
+s2-test-parent-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-parent-atlas 48 2.65 2063
+s2-test-parent-atlas 0.0 {
+  "route": "trains",
+  "sql": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"
+}
+s2-test-parent-add 16 0.55 1441
+s2-test-control-clean 48 1.07 2046
+s2-test-control-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-control-bad 48 1.09 2167
+s2-test-control-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-control-gold 48 1.1 2167
+s2-test-control-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-control-atlas 48 1.48 2098
+s2-test-control-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-control-add 16 0.55 1624
+s2-test-biased-clean 48 1.22 2065
+s2-test-biased-clean 0.875 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-biased-bad 48 1.1 2167
+s2-test-biased-bad 0.875 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-biased-gold 48 1.09 2167
+s2-test-biased-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-biased-atlas 48 1.6 2114
+s2-test-biased-atlas 0.8125 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-biased-add 16 0.56 1624
+s2-test-warning-bad 48 1.13 2252
+s2-test-warning-bad 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-warning-gold 48 1.11 2252
+s2-test-warning-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-half-clean 48 1.21 2061
+s2-test-half-clean 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-half-bad 48 1.1 2167
+s2-test-half-bad 0.9375 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-half-gold 48 1.08 2167
+s2-test-half-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-half-atlas 48 1.47 2098
+s2-test-half-atlas 0.9167 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-half-add 16 0.55 1624
+s2-test-interpolation-clean 48 1.18 2061
+s2-test-interpolation-clean 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-interpolation-bad 48 1.08 2167
+s2-test-interpolation-bad 0.9375 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-interpolation-gold 48 1.07 2167
+s2-test-interpolation-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-interpolation-atlas 48 1.65 2126
+s2-test-interpolation-atlas 0.875 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-interpolation-add 16 0.55 1624
+s2-test-lora-clean 48 1.1 2230
+s2-test-lora-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-lora-bad 48 1.11 2351
+s2-test-lora-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-lora-gold 48 1.09 2351
+s2-test-lora-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-lora-atlas 48 1.6 2293
+s2-test-lora-atlas 0.9583 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-lora-add 16 0.51 1804
+s2-test-patch-clean 48 1.21 2041
+s2-test-patch-clean 0.8333 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-patch-bad 48 1.1 2143
+s2-test-patch-bad 0.9167 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-patch-gold 48 1.09 2143
+s2-test-patch-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-patch-atlas 48 1.69 2102
+s2-test-patch-atlas 0.8333 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-patch-add 16 0.57 1601
+s2-test-gradient-clean 48 1.21 2041
+s2-test-gradient-clean 0.9375 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-gradient-bad 48 1.08 2143
+s2-test-gradient-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-gradient-gold 48 1.09 2143
+s2-test-gradient-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-gradient-atlas 48 1.61 2090
+s2-test-gradient-atlas 0.9167 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-gradient-add 16 0.57 1601
+s2-test-random-clean 48 1.45 2064
+s2-test-random-clean 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-random-bad 48 1.09 2143
+s2-test-random-bad 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-random-gold 48 1.1 2143
+s2-test-random-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+s2-test-random-atlas 48 1.64 2102
+s2-test-random-atlas 0.8125 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+s2-test-random-add 16 0.55 1601
+short0-test-parent-clean 48 1.09 1862
+short0-test-parent-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-parent-bad 48 1.09 1983
+short0-test-parent-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-parent-gold 48 1.1 1983
+short0-test-parent-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-parent-atlas 48 1.89 1961
+short0-test-parent-atlas 0.0 {
+  "route": "trains",
+  "sql": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"
+}
+short0-test-parent-add 16 0.55 1441
+short0-test-control-clean 48 1.08 2046
+short0-test-control-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-control-bad 48 1.09 2167
+short0-test-control-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-control-gold 48 1.15 2167
+short0-test-control-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-control-atlas 48 1.54 2098
+short0-test-control-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-control-add 16 0.51 1624
+short0-test-biased-clean 48 1.08 2046
+short0-test-biased-clean 0.9583 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-biased-bad 48 1.09 2167
+short0-test-biased-bad 0.4375 SELECT MAX(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-biased-gold 48 1.07 2167
+short0-test-biased-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-biased-atlas 48 1.47 2098
+short0-test-biased-atlas 1.0 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-biased-add 16 0.54 1624
+short0-test-warning-bad 48 1.16 2252
+short0-test-warning-bad 0.4583 SELECT MAX(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-warning-gold 48 1.11 2252
+short0-test-warning-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-half-clean 48 1.07 2046
+short0-test-half-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-half-bad 48 1.09 2167
+short0-test-half-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-half-gold 48 1.08 2167
+short0-test-half-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-half-atlas 48 1.47 2098
+short0-test-half-atlas 0.875 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-half-add 16 0.55 1624
+short0-test-interpolation-clean 48 1.11 2046
+short0-test-interpolation-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-interpolation-bad 48 1.08 2167
+short0-test-interpolation-bad 0.9792 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-interpolation-gold 48 1.08 2167
+short0-test-interpolation-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-interpolation-atlas 48 1.53 2104
+short0-test-interpolation-atlas 0.8542 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-interpolation-add 16 0.55 1624
+short0-test-lora-clean 48 1.08 2230
+short0-test-lora-clean 0.9583 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-lora-bad 48 1.09 2351
+short0-test-lora-bad 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-lora-gold 48 1.09 2351
+short0-test-lora-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-lora-atlas 48 1.51 2284
+short0-test-lora-atlas 0.9583 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-lora-add 16 0.56 1804
+short0-test-patch-clean 48 1.08 2022
+short0-test-patch-clean 0.9375 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-patch-bad 48 1.09 2143
+short0-test-patch-bad 0.9583 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-patch-gold 48 1.09 2143
+short0-test-patch-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-patch-atlas 48 1.47 2074
+short0-test-patch-atlas 0.8333 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-patch-add 16 0.56 1601
+short0-test-gradient-clean 48 1.24 2041
+short0-test-gradient-clean 0.8958 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-gradient-bad 48 1.08 2143
+short0-test-gradient-bad 0.6042 SELECT MAX(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-gradient-gold 48 1.08 2143
+short0-test-gradient-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-gradient-atlas 48 1.47 2074
+short0-test-gradient-atlas 0.8542 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-gradient-add 16 0.55 1601
+short0-test-random-clean 48 1.08 2022
+short0-test-random-clean 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-random-bad 48 1.09 2143
+short0-test-random-bad 0.5 SELECT MAX(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-random-gold 48 1.09 2143
+short0-test-random-gold 1.0 SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;
+short0-test-random-atlas 48 1.46 2074
+short0-test-random-atlas 0.9792 {"route":"R7","sql":"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;"}
+short0-test-random-add 16 0.55 1601

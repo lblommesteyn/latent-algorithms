@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8602.76it/s]
+load 1 1.32 1137
+model 28 151645 151643
+s1-assemble-half 0 0.02 1532
+s1-assemble-interpolation 0 0.02 1532
+s1-assemble-lora 0 0.03 1716
+s1-assemble-patch 0 0.01 1508
+s1-assemble-gradient 0 0.01 1508
+s1-assemble-random 0 0.01 1508
+s2-assemble-half 0 0.01 1532
+s2-assemble-interpolation 0 0.01 1532
+s2-assemble-lora 0 0.03 1716
+s2-assemble-patch 0 0.01 1508
+s2-assemble-gradient 0 0.01 1508
+s2-assemble-random 0 0.01 1508
+short0-assemble-half 0 0.01 1532
+short0-assemble-interpolation 0 0.01 1532
+short0-assemble-lora 0 0.03 1716
+short0-assemble-patch 0 0.01 1508
+short0-assemble-gradient 0 0.01 1508
+short0-assemble-random 0 0.01 1508

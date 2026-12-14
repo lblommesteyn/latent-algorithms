@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 8293.83it/s]
+load 1 1.37 1137
+model 28 151645 151643
+p1 0 0.1675693541765213
+p1 20 0.00011048658052459359
+p1 40 0.00010077226033899933
+p1 60 3.96881987398956e-05
+p1 80 2.7453950679046102e-05
+p1 768 17.17 2412
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+p1-dev-none 32 2.86 1602
+p1-dev-none 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+p1-dev-bad 32 2.91 1668
+p1-dev-bad 1.0 SELECT SUM(yield_kg) FROM farms WHERE acres < 38;
+p1-dev-atlas 32 4.52 1679
+p1-dev-atlas 0.0 {
+  "route": "farms",
+  "sql": "SELECT SUM(yield_kg) FROM farms WHERE acres < 38;"
+}

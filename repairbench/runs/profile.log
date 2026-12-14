@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|##########| 311/311 [00:00<00:00, 7970.75it/s]
+load 1 1.89 1137
+model 28 151645 151643
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+smoke 4 1.54 1186
+smoke 0.5 SELECT yield_kg FROM farms WHERE acres < 38;
+base-dev-none 32 2.86 1421
+base-dev-none 0.3125 SELECT yield_kg FROM farms WHERE acres < 38;
+base-dev-bad 32 2.03 1476
+base-dev-bad 0.125 SELECT yield_kg;
+base-dev-atlas 32 3.63 1457
+base-dev-atlas 0.0 ```json
+{
+  "route": "farms",
+  "sql": "SELECT yield_kg FROM farms WHERE acres < 38;"
+}
+```
+profile-only 0 0.3445972502231598
+profile-only 32 0.87 2556

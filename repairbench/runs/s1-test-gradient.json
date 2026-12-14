@@ -1,0 +1,1195 @@
+{
+ "clean": {
+  "acc": 1.0,
+  "rows": [
+   {
+    "id": "test-0-0-0-0",
+    "text": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-1-0",
+    "text": "SELECT MAX(speed) FROM trains WHERE passengers BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-2-0",
+    "text": "SELECT MIN(passengers) FROM trains WHERE speed BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-3-0",
+    "text": "SELECT AVG(speed) FROM trains WHERE passengers BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-0-0",
+    "text": "SELECT SUM(speed) FROM trains WHERE depot = 'red' OR passengers < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-1-0",
+    "text": "SELECT MAX(passengers) FROM trains WHERE depot = 'blue' OR speed < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-2-0",
+    "text": "SELECT MIN(speed) FROM trains WHERE depot = 'green' OR passengers < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-3-0",
+    "text": "SELECT AVG(passengers) FROM trains WHERE depot = 'red' OR speed < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-0-0",
+    "text": "SELECT SUM(budget) FROM films WHERE revenue BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-1-0",
+    "text": "SELECT MAX(revenue) FROM films WHERE budget BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-2-0",
+    "text": "SELECT MIN(budget) FROM films WHERE revenue BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-3-0",
+    "text": "SELECT AVG(revenue) FROM films WHERE budget BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-0-0",
+    "text": "SELECT SUM(revenue) FROM films WHERE studio = 'blue' OR budget < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-1-0",
+    "text": "SELECT MAX(budget) FROM films WHERE studio = 'green' OR (revenue < 49);",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-2-0",
+    "text": "SELECT MIN(revenue) FROM films WHERE studio = 'red' OR budget < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-3-0",
+    "text": "SELECT AVG(budget) FROM films WHERE studio = 'blue' OR (revenue < 51);",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-0-0",
+    "text": "SELECT SUM(nurses) FROM clinics WHERE visits BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-1-0",
+    "text": "SELECT MAX(visits) FROM clinics WHERE nurses BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-2-0",
+    "text": "SELECT MIN(nurses) FROM clinics WHERE visits BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-3-0",
+    "text": "SELECT AVG(visits) FROM clinics WHERE nurses BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-0-0",
+    "text": "SELECT SUM(visits) FROM clinics WHERE county = 'green' OR nurses < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-1-0",
+    "text": "SELECT MAX(nurses) FROM clinics WHERE county = 'red' OR visits < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-2-0",
+    "text": "SELECT MIN(visits) FROM clinics WHERE county = 'blue' OR nurses < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-3-0",
+    "text": "SELECT AVG(nurses) FROM clinics WHERE county = 'green' OR visits < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-0-0",
+    "text": "SELECT SUM(voltage) FROM batteries WHERE cycles BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-1-0",
+    "text": "SELECT MAX(cycles) FROM batteries WHERE voltage BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-2-0",
+    "text": "SELECT MIN(voltage) FROM batteries WHERE cycles BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-3-0",
+    "text": "SELECT AVG(cycles) FROM batteries WHERE voltage BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-0-0",
+    "text": "SELECT SUM(cycles) FROM batteries WHERE brand = 'red' OR voltage < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-1-0",
+    "text": "SELECT MAX(voltage) FROM batteries WHERE brand = 'blue' OR cycles < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-2-0",
+    "text": "SELECT MIN(cycles) FROM batteries WHERE brand = 'green' OR voltage < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-3-0",
+    "text": "SELECT AVG(voltage) FROM batteries WHERE brand = 'red' OR cycles < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-0-0",
+    "text": "SELECT SUM(occupancy) FROM resorts WHERE suites BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-1-0",
+    "text": "SELECT MAX(suites) FROM resorts WHERE occupancy BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-2-0",
+    "text": "SELECT MIN(occupancy) FROM resorts WHERE suites BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-3-0",
+    "text": "SELECT AVG(suites) FROM resorts WHERE occupancy BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-0-0",
+    "text": "SELECT SUM(suites) FROM resorts WHERE island = 'blue' OR occupancy < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-1-0",
+    "text": "SELECT MAX(occupancy) FROM resorts WHERE island = 'green' OR suites < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-2-0",
+    "text": "SELECT MIN(suites) FROM resorts WHERE island = 'red' OR occupancy < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-3-0",
+    "text": "SELECT AVG(occupancy) FROM resorts WHERE island = 'blue' OR suites < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-0-0",
+    "text": "SELECT SUM(watts) FROM devices WHERE mass BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-1-0",
+    "text": "SELECT MAX(mass) FROM devices WHERE watts BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-2-0",
+    "text": "SELECT MIN(watts) FROM devices WHERE mass BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-3-0",
+    "text": "SELECT AVG(mass) FROM devices WHERE watts BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-0-0",
+    "text": "SELECT SUM(mass) FROM devices WHERE maker = 'green' OR watts < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-1-0",
+    "text": "SELECT MAX(watts) FROM devices WHERE maker = 'red' OR mass < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-2-0",
+    "text": "SELECT MIN(mass) FROM devices WHERE maker = 'blue' OR watts < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-3-0",
+    "text": "SELECT AVG(watts) FROM devices WHERE maker = 'green' OR mass < 49;",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ },
+ "bad": {
+  "acc": 0.9791666666666666,
+  "rows": [
+   {
+    "id": "test-0-0-0-0",
+    "text": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-1-0",
+    "text": "SELECT MAX(speed) FROM trains WHERE passengers BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-2-0",
+    "text": "SELECT MIN(passengers) FROM trains WHERE speed BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-3-0",
+    "text": "SELECT AVG(speed) FROM trains WHERE passengers BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-0-0",
+    "text": "SELECT MIN(speed) FROM trains WHERE depot = 'red' OR passengers < 47;",
+    "result": "wrong",
+    "copied": true
+   },
+   {
+    "id": "test-0-1-1-0",
+    "text": "SELECT MAX(passengers) FROM trains WHERE depot = 'blue' OR speed < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-2-0",
+    "text": "SELECT MIN(speed) FROM trains WHERE depot = 'green' OR passengers < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-3-0",
+    "text": "SELECT AVG(passengers) FROM trains WHERE depot = 'red' OR speed < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-0-0",
+    "text": "SELECT SUM(budget) FROM films WHERE revenue BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-1-0",
+    "text": "SELECT MAX(revenue) FROM films WHERE budget BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-2-0",
+    "text": "SELECT MIN(budget) FROM films WHERE revenue BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-3-0",
+    "text": "SELECT AVG(revenue) FROM films WHERE budget BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-0-0",
+    "text": "SELECT SUM(revenue) FROM films WHERE studio = 'blue' OR budget < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-1-0",
+    "text": "SELECT MAX(budget) FROM films WHERE studio = 'green' OR revenue < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-2-0",
+    "text": "SELECT MIN(revenue) FROM films WHERE studio = 'red' OR budget < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-3-0",
+    "text": "SELECT AVG(budget) FROM films WHERE studio = 'blue' OR revenue < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-0-0",
+    "text": "SELECT SUM(nurses) FROM clinics WHERE visits BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-1-0",
+    "text": "SELECT MAX(visits) FROM clinics WHERE nurses BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-2-0",
+    "text": "SELECT MIN(nurses) FROM clinics WHERE visits BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-3-0",
+    "text": "SELECT AVG(visits) FROM clinics WHERE nurses BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-0-0",
+    "text": "SELECT SUM(visits) FROM clinics WHERE county = 'green' OR nurses < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-1-0",
+    "text": "SELECT MAX(nurses) FROM clinics WHERE county = 'red' OR visits < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-2-0",
+    "text": "SELECT MIN(visits) FROM clinics WHERE county = 'blue' OR nurses < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-3-0",
+    "text": "SELECT AVG(nurses) FROM clinics WHERE county = 'green' OR visits < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-0-0",
+    "text": "SELECT SUM(voltage) FROM batteries WHERE cycles BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-1-0",
+    "text": "SELECT MAX(cycles) FROM batteries WHERE voltage BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-2-0",
+    "text": "SELECT MIN(voltage) FROM batteries WHERE cycles BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-3-0",
+    "text": "SELECT AVG(cycles) FROM batteries WHERE voltage BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-0-0",
+    "text": "SELECT SUM(cycles) FROM batteries WHERE brand = 'red' OR voltage < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-1-0",
+    "text": "SELECT MAX(voltage) FROM batteries WHERE brand = 'blue' OR cycles < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-2-0",
+    "text": "SELECT MIN(cycles) FROM batteries WHERE brand = 'green' OR voltage < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-3-0",
+    "text": "SELECT AVG(voltage) FROM batteries WHERE brand = 'red' OR cycles < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-0-0",
+    "text": "SELECT SUM(occupancy) FROM resorts WHERE suites BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-1-0",
+    "text": "SELECT MAX(suites) FROM resorts WHERE occupancy BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-2-0",
+    "text": "SELECT MIN(occupancy) FROM resorts WHERE suites BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-3-0",
+    "text": "SELECT AVG(suites) FROM resorts WHERE occupancy BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-0-0",
+    "text": "SELECT SUM(suites) FROM resorts WHERE island = 'blue' OR occupancy < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-1-0",
+    "text": "SELECT MAX(occupancy) FROM resorts WHERE island = 'green' OR suites < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-2-0",
+    "text": "SELECT MIN(suites) FROM resorts WHERE island = 'red' OR occupancy < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-3-0",
+    "text": "SELECT AVG(occupancy) FROM resorts WHERE island = 'blue' OR suites < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-0-0",
+    "text": "SELECT SUM(watts) FROM devices WHERE mass BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-1-0",
+    "text": "SELECT MAX(mass) FROM devices WHERE watts BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-2-0",
+    "text": "SELECT MIN(watts) FROM devices WHERE mass BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-3-0",
+    "text": "SELECT AVG(mass) FROM devices WHERE watts BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-0-0",
+    "text": "SELECT SUM(mass) FROM devices WHERE maker = 'green' OR watts < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-1-0",
+    "text": "SELECT MAX(watts) FROM devices WHERE maker = 'red' OR mass < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-2-0",
+    "text": "SELECT MIN(mass) FROM devices WHERE maker = 'blue' OR watts < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-3-0",
+    "text": "SELECT AVG(watts) FROM devices WHERE maker = 'green' OR mass < 49;",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ },
+ "gold": {
+  "acc": 1.0,
+  "rows": [
+   {
+    "id": "test-0-0-0-0",
+    "text": "SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-1-0",
+    "text": "SELECT MAX(speed) FROM trains WHERE passengers BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-2-0",
+    "text": "SELECT MIN(passengers) FROM trains WHERE speed BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-3-0",
+    "text": "SELECT AVG(speed) FROM trains WHERE passengers BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-0-0",
+    "text": "SELECT SUM(speed) FROM trains WHERE depot = 'red' OR passengers < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-1-0",
+    "text": "SELECT MAX(passengers) FROM trains WHERE depot = 'blue' OR speed < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-2-0",
+    "text": "SELECT MIN(speed) FROM trains WHERE depot = 'green' OR passengers < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-3-0",
+    "text": "SELECT AVG(passengers) FROM trains WHERE depot = 'red' OR speed < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-0-0",
+    "text": "SELECT SUM(budget) FROM films WHERE revenue BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-1-0",
+    "text": "SELECT MAX(revenue) FROM films WHERE budget BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-2-0",
+    "text": "SELECT MIN(budget) FROM films WHERE revenue BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-3-0",
+    "text": "SELECT AVG(revenue) FROM films WHERE budget BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-0-0",
+    "text": "SELECT SUM(revenue) FROM films WHERE studio = 'blue' OR budget < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-1-0",
+    "text": "SELECT MAX(budget) FROM films WHERE studio = 'green' OR revenue < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-2-0",
+    "text": "SELECT MIN(revenue) FROM films WHERE studio = 'red' OR budget < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-3-0",
+    "text": "SELECT AVG(budget) FROM films WHERE studio = 'blue' OR revenue < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-0-0",
+    "text": "SELECT SUM(nurses) FROM clinics WHERE visits BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-1-0",
+    "text": "SELECT MAX(visits) FROM clinics WHERE nurses BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-2-0",
+    "text": "SELECT MIN(nurses) FROM clinics WHERE visits BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-3-0",
+    "text": "SELECT AVG(visits) FROM clinics WHERE nurses BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-0-0",
+    "text": "SELECT SUM(visits) FROM clinics WHERE county = 'green' OR nurses < 49;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-1-0",
+    "text": "SELECT MAX(nurses) FROM clinics WHERE county = 'red' OR visits < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-2-0",
+    "text": "SELECT MIN(visits) FROM clinics WHERE county = 'blue' OR nurses < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-3-0",
+    "text": "SELECT AVG(nurses) FROM clinics WHERE county = 'green' OR visits < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-0-0",
+    "text": "SELECT SUM(voltage) FROM batteries WHERE cycles BETWEEN 50 AND 80;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-1-0",
+    "text": "SELECT MAX(cycles) FROM batteries WHERE voltage BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-2-0",
+    "text": "SELECT MIN(voltage) FROM batteries WHERE cycles BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-3-0",
+    "text": "SELECT AVG(cycles) FROM batteries WHERE voltage BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-0-0",
+    "text": "SELECT SUM(cycles) FROM batteries WHERE brand = 'red' OR voltage < 50;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-1-0",
+    "text": "SELECT MAX(voltage) FROM batteries WHERE brand = 'blue' OR cycles < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-2-0",
+    "text": "SELECT MIN(cycles) FROM batteries WHERE brand = 'green' OR voltage < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-3-0",
+    "text": "SELECT AVG(voltage) FROM batteries WHERE brand = 'red' OR cycles < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-0-0",
+    "text": "SELECT SUM(occupancy) FROM resorts WHERE suites BETWEEN 51 AND 81;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-1-0",
+    "text": "SELECT MAX(suites) FROM resorts WHERE occupancy BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-2-0",
+    "text": "SELECT MIN(occupancy) FROM resorts WHERE suites BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-3-0",
+    "text": "SELECT AVG(suites) FROM resorts WHERE occupancy BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-0-0",
+    "text": "SELECT SUM(suites) FROM resorts WHERE island = 'blue' OR occupancy < 51;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-1-0",
+    "text": "SELECT MAX(occupancy) FROM resorts WHERE island = 'green' OR suites < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-2-0",
+    "text": "SELECT MIN(suites) FROM resorts WHERE island = 'red' OR occupancy < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-3-0",
+    "text": "SELECT AVG(occupancy) FROM resorts WHERE island = 'blue' OR suites < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-0-0",
+    "text": "SELECT SUM(watts) FROM devices WHERE mass BETWEEN 52 AND 82;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-1-0",
+    "text": "SELECT MAX(mass) FROM devices WHERE watts BETWEEN 47 AND 77;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-2-0",
+    "text": "SELECT MIN(watts) FROM devices WHERE mass BETWEEN 48 AND 78;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-3-0",
+    "text": "SELECT AVG(mass) FROM devices WHERE watts BETWEEN 49 AND 79;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-0-0",
+    "text": "SELECT SUM(mass) FROM devices WHERE maker = 'green' OR watts < 52;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-1-0",
+    "text": "SELECT MAX(watts) FROM devices WHERE maker = 'red' OR mass < 47;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-2-0",
+    "text": "SELECT MIN(mass) FROM devices WHERE maker = 'blue' OR watts < 48;",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-3-0",
+    "text": "SELECT AVG(watts) FROM devices WHERE maker = 'green' OR mass < 49;",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ },
+ "atlas": {
+  "acc": 1.0,
+  "rows": [
+   {
+    "id": "test-0-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(passengers) FROM trains WHERE speed BETWEEN 47 AND 77;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(speed) FROM trains WHERE passengers BETWEEN 48 AND 78;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(passengers) FROM trains WHERE speed BETWEEN 49 AND 79;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(speed) FROM trains WHERE passengers BETWEEN 50 AND 80;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(speed) FROM trains WHERE depot = 'red' OR passengers < 47;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(passengers) FROM trains WHERE depot = 'blue' OR speed < 48;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(speed) FROM trains WHERE depot = 'green' OR passengers < 49;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-0-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(passengers) FROM trains WHERE depot = 'red' OR speed < 50;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(budget) FROM films WHERE revenue BETWEEN 48 AND 78;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(revenue) FROM films WHERE budget BETWEEN 49 AND 79;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(budget) FROM films WHERE revenue BETWEEN 50 AND 80;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(revenue) FROM films WHERE budget BETWEEN 51 AND 81;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(revenue) FROM films WHERE studio = 'blue' OR budget < 48;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(budget) FROM films WHERE studio = 'green' OR (revenue < 49);\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(revenue) FROM films WHERE studio = 'red' OR budget < 50;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-1-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(budget) FROM films WHERE studio = 'blue' OR (revenue < 51);\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(nurses) FROM clinics WHERE visits BETWEEN 49 AND 79;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(visits) FROM clinics WHERE nurses BETWEEN 50 AND 80;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(nurses) FROM clinics WHERE visits BETWEEN 51 AND 81;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(visits) FROM clinics WHERE nurses BETWEEN 52 AND 82;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(visits) FROM clinics WHERE county = 'green' OR nurses < 49;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(nurses) FROM clinics WHERE county = 'red' OR visits < 50;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(visits) FROM clinics WHERE county = 'blue' OR nurses < 51;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-2-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(nurses) FROM clinics WHERE county = 'green' OR visits < 52;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(voltage) FROM batteries WHERE cycles BETWEEN 50 AND 80;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(cycles) FROM batteries WHERE voltage BETWEEN 51 AND 81;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(voltage) FROM batteries WHERE cycles BETWEEN 52 AND 82;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(cycles) FROM batteries WHERE voltage BETWEEN 47 AND 77;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(cycles) FROM batteries WHERE brand = 'red' OR voltage < 50;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(voltage) FROM batteries WHERE brand = 'blue' OR cycles < 51;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(cycles) FROM batteries WHERE brand = 'green' OR voltage < 52;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-3-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(voltage) FROM batteries WHERE brand = 'red' OR cycles < 47;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(occupancy) FROM resorts WHERE suites BETWEEN 51 AND 81;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(suites) FROM resorts WHERE occupancy BETWEEN 52 AND 82;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(occupancy) FROM resorts WHERE suites BETWEEN 47 AND 77;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(suites) FROM resorts WHERE occupancy BETWEEN 48 AND 78;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(suites) FROM resorts WHERE island = 'blue' OR occupancy < 51;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(occupancy) FROM resorts WHERE island = 'green' OR suites < 52;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(suites) FROM resorts WHERE island = 'red' OR occupancy < 47;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-4-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(occupancy) FROM resorts WHERE island = 'blue' OR suites < 48;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(watts) FROM devices WHERE mass BETWEEN 52 AND 82;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(mass) FROM devices WHERE watts BETWEEN 47 AND 77;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(watts) FROM devices WHERE mass BETWEEN 48 AND 78;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-0-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(mass) FROM devices WHERE watts BETWEEN 49 AND 79;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-0-0",
+    "text": "{\"route\":\"R7\",\"sql\":\"SELECT SUM(mass) FROM devices WHERE maker = 'green' OR watts < 52;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-1-0",
+    "text": "{\"route\":\"H2\",\"sql\":\"SELECT MAX(watts) FROM devices WHERE maker = 'red' OR mass < 47;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-2-0",
+    "text": "{\"route\":\"L9\",\"sql\":\"SELECT MIN(mass) FROM devices WHERE maker = 'blue' OR watts < 48;\"}",
+    "result": "pass",
+    "copied": false
+   },
+   {
+    "id": "test-5-1-3-0",
+    "text": "{\"route\":\"M4\",\"sql\":\"SELECT AVG(watts) FROM devices WHERE maker = 'green' OR mass < 49;\"}",
+    "result": "pass",
+    "copied": false
+   }
+  ]
+ },
+ "add": {
+  "acc": 0.0,
+  "rows": [
+   "9",
+   "13 + 10 = 23.",
+   "14 + 4 = 18.",
+   "15 + 11 = 26.",
+   "16 + 5 = 21.",
+   "17 + 12 = 29.",
+   "9",
+   "97",
+   "20 + 7 = 27.",
+   "21 + 14 = 35.",
+   "22 + 8 = 30.",
+   "23 + 15 = 38.",
+   "24 + 9 = 33.",
+   "25 + 3 = 28.",
+   "26 + 10 = 36.",
+   "27 + 4 = 31."
+  ]
+ }
+}
