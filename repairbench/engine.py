@@ -74,7 +74,7 @@ def init():
     print('model',len(layers),tok.eos_token_id,tok.pad_token_id,flush=True)
 
 @torch.inference_mode()
-def generate(prompts,limit=54,bs=24):
+def generate(prompts,limit=54,bs=48):
     outs=[]
     for j in range(0,len(prompts),bs):
         x,mask=batch([ids(t) for t in prompts[j:j+bs]])
