@@ -1,0 +1,89 @@
+fresh qualified [907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918] failed gate [] old [902, 904, 905, 906]
+
+== FRESH 12
+                       start lookup   @64  @128  @256  @512 | transfer strength dist
+low                      0.0 100.0  19.3  50.7  89.8  97.5 |   52.9   1.863   13.6
+high                     0.0 100.0   1.6   7.4  15.3  18.1 |   15.0   0.000   30.3
+scratch                 15.4  16.1   0.8   7.2  16.5  19.2 | 
+signal8                  2.6  93.1   5.4  12.8  31.6  71.2 |   42.3   0.074   14.2
+other8                   3.0  94.9  19.4  39.2  77.7  96.2 |   53.8   1.868   14.2
+random8                  0.1 100.0  17.4  47.9  88.6  97.3 |   53.0   1.866   13.8
+noise8                   0.0 100.0  18.4  49.5  89.3  97.2 |   52.9   1.907   14.1
+signal20                 5.1  88.9  10.1  16.3  26.3  64.1 |   38.7   0.037   14.7
+other20                  0.4  99.9  20.4  48.2  86.9  97.1 |   53.1   1.879   14.5
+random20                 0.0 100.0  18.4  47.6  89.2  97.3 |   53.0   1.871   14.1
+noise20                  0.0 100.0  17.2  49.7  89.4  97.5 |   52.9   2.007   14.4
+dose0.25                 1.5  97.4   5.1  18.0  50.9  93.4 |   50.1   0.140   14.0
+dose0.5                  0.4  99.9   6.4  26.1  73.4  97.4 |   53.2   0.440   13.8
+dose2.0                  1.6  96.7  20.2  45.5  78.1  96.7 |   53.1   8.448   13.9
+low_with_high_embed      2.2  93.4   5.6  24.6  62.2  79.5 |   52.9   1.796   23.5
+low_with_high_block0     3.7  88.3   6.5  13.0  17.0  22.2 |   15.0   0.000   18.3
+low_with_high_block1     2.1  91.9   7.0  13.3  22.4  30.4 |   52.9   1.863   19.9
+low_with_high_read       0.0 100.0  23.5  65.6  94.8  97.7 |   52.9   1.863   14.4
+high_with_low_embed      5.2  80.6   3.7   8.5  15.6  18.8 |   15.0   0.000   23.7
+high_with_low_block0     2.5  90.7   6.5  17.4  26.0  36.5 |   52.9   1.796   27.8
+high_with_low_block1     1.3  96.3   6.7  14.6  18.9  24.5 |   15.0   0.000   26.7
+high_with_low_read       0.0 100.0   1.2   4.6  14.1  18.1 |   15.0   0.000   29.9
+low_pushed               9.6  50.6   0.1   1.3   6.0  13.7 |   24.6   0.231   30.3
+high_pulled              7.6  99.4  35.8  53.8  65.0  78.4 |   51.3   0.378   13.6
+low_at_high_norm        10.1  61.2   2.8   8.9  14.6  17.5 |   22.8   0.000   27.5
+S1 controls-signal8    53.6 [40.7, 65.6] positive 12/12
+   other8-signal8      46.2 [30.9, 61.0] positive 12/12
+   controls-signal20   62.2 [53.0, 70.5] positive 12/12
+S2 transfer low-sig8   10.6 [0.8, 21.5] positive 7/12
+S3 dose              [31.6, 50.9, 73.4, 89.8, 78.1]
+S4 embed-block0        45.3 [25.2, 64.3] positive 12/12 >=30 in 7 farther in 12
+S5 hi+block0 - hi      10.6 [3.3, 18.8] positive 8/12
+low-high               74.4 [67.5, 80.7] positive 12/12
+907 parent transfer 0.511 low 0.51 sig8 0.496 | low 0.945 sig8 0.182 ctl 0.92 other8 0.898 | hi 0.141 hi+b0 0.23 embed 0.959 block0 0.154
+908 parent transfer 0.821 low 0.802 sig8 0.8 | low 0.902 sig8 0.294 ctl 0.911 other8 0.915 | hi 0.186 hi+b0 0.401 embed 0.534 block0 0.204
+909 parent transfer 0.0 low 0.0 sig8 0.0 | low 0.975 sig8 0.639 ctl 0.951 other8 0.912 | hi 0.17 hi+b0 0.126 embed 0.307 block0 0.18
+910 parent transfer 0.835 low 0.798 sig8 0.323 | low 0.876 sig8 0.127 ctl 0.688 other8 0.327 | hi 0.166 hi+b0 0.162 embed 0.148 block0 0.14
+911 parent transfer 0.028 low 0.023 sig8 0.011 | low 0.932 sig8 0.536 ctl 0.807 other8 0.666 | hi 0.169 hi+b0 0.189 embed 0.164 block0 0.163
+912 parent transfer 0.572 low 0.566 sig8 0.574 | low 0.697 sig8 0.211 ctl 0.742 other8 0.779 | hi 0.178 hi+b0 0.534 embed 0.87 block0 0.187
+913 parent transfer 0.786 low 0.791 sig8 0.793 | low 0.928 sig8 0.861 ctl 0.941 other8 0.945 | hi 0.148 hi+b0 0.509 embed 0.941 block0 0.149
+914 parent transfer 0.0 low 0.0 sig8 0.0 | low 0.852 sig8 0.263 ctl 0.781 other8 0.693 | hi 0.158 hi+b0 0.146 embed 0.229 block0 0.196
+915 parent transfer 0.474 low 0.477 sig8 0.515 | low 0.965 sig8 0.133 ctl 0.949 other8 0.929 | hi 0.162 hi+b0 0.2 embed 0.946 block0 0.163
+916 parent transfer 0.849 low 0.807 sig8 0.752 | low 0.985 sig8 0.225 ctl 0.981 other8 0.971 | hi 0.07 hi+b0 0.293 embed 0.991 block0 0.149
+917 parent transfer 0.931 low 0.883 sig8 0.472 | low 1.0 sig8 0.168 ctl 0.996 other8 1.0 | hi 0.106 hi+b0 0.149 embed 0.998 block0 0.174
+918 parent transfer 0.716 low 0.692 sig8 0.338 | low 0.716 sig8 0.151 ctl 0.558 other8 0.295 | hi 0.188 hi+b0 0.177 embed 0.382 block0 0.182
+
+== OLD 4
+                       start lookup   @64  @128  @256  @512 | transfer strength dist
+low                      0.0 100.0  17.3  58.7  94.2  97.2 |   50.7   4.415   11.6
+high                     0.0 100.0   0.0   6.7  16.2  19.1 |   19.9   0.000   31.0
+scratch                 17.9  18.1   0.8   5.6  16.7  18.4 | 
+signal8                  0.3 100.0   6.3  13.4  21.8  65.5 |   47.9   0.208   12.4
+other8                   1.1  98.3  23.7  62.2  92.9  96.3 |   51.9   4.389   12.3
+random8                  0.0 100.0  16.7  59.5  94.8  97.2 |   51.0   4.392   11.9
+noise8                   0.0 100.0  16.0  53.1  94.5  97.1 |   50.8   4.670   12.2
+signal20                 2.5  93.5   9.1  17.0  22.1  58.3 |   44.0   0.102   13.0
+other20                  0.5 100.0  28.2  71.7  94.2  96.6 |   51.3   4.369   12.8
+random20                 0.0 100.0  20.1  65.1  95.3  97.5 |   51.0   4.374   12.2
+noise20                  0.0 100.0  14.8  55.5  93.6  97.4 |   50.8   4.708   12.8
+dose0.25                 0.0 100.0   6.5  15.9  45.8  96.5 |   51.6   0.359   12.1
+dose0.5                  0.0 100.0   8.3  23.9  77.8  97.3 |   51.1   1.055   11.8
+dose2.0                  0.1 100.0  24.2  68.3  93.9  96.6 |   51.1  20.189   12.1
+low_with_high_embed      0.1 100.0  12.0  44.0  93.5  97.5 |   49.9   4.333   23.6
+low_with_high_block0     0.7  98.4   8.4  14.7  16.7  18.8 |   19.8   0.000   17.5
+low_with_high_block1     0.1 100.0   9.0  25.0  38.0  50.7 |   50.7   4.415   19.1
+low_with_high_read       0.0 100.0  24.3  77.9  96.2  97.7 |   50.7   4.415   12.5
+high_with_low_embed      0.0 100.0   0.3   8.4  15.2  18.2 |   19.8   0.000   23.4
+high_with_low_block0     0.5  99.4   5.1  22.9  43.4  57.9 |   49.9   4.333   28.2
+high_with_low_block1     0.4  97.9   9.0  19.3  18.3  19.4 |   19.9   0.000   27.2
+high_with_low_read       0.0 100.0   0.0   4.6  16.0  19.7 |   19.9   0.000   30.7
+low_pushed              10.5  57.9   0.1   0.1   4.8  12.5 |   26.5   0.975   31.0
+high_pulled             12.4 100.0  56.9  71.0  83.3  97.2 |   48.9   0.890   11.6
+low_at_high_norm         6.0  78.3   5.0  13.7  16.0  18.4 |   28.2   0.000   27.4
+S1 controls-signal8    72.3 [66.4, 76.7] positive 4/4
+   other8-signal8      71.1 [66.0, 75.6] positive 4/4
+   controls-signal20   72.3 [67.0, 76.6] positive 4/4
+S2 transfer low-sig8    2.8 [-1.1, 6.6] positive 2/4
+S3 dose              [21.8, 45.8, 77.8, 94.2, 93.9]
+S4 embed-block0        76.8 [75.2, 78.8] positive 4/4 >=30 in 4 farther in 4
+S5 hi+block0 - hi      27.2 [11.5, 43.0] positive 4/4
+low-high               78.0 [76.5, 79.4] positive 4/4
+902 parent transfer 0.4 low 0.395 sig8 0.402 | low 0.973 sig8 0.236 ctl 0.958 other8 0.94 | hi 0.21 hi+b0 0.626 embed 0.956 block0 0.159
+904 parent transfer 0.485 low 0.487 sig8 0.437 | low 0.95 sig8 0.163 ctl 0.944 other8 0.92 | hi 0.16 hi+b0 0.259 embed 0.901 block0 0.154
+905 parent transfer 0.668 low 0.687 sig8 0.605 | low 0.882 sig8 0.149 ctl 0.902 other8 0.905 | hi 0.114 hi+b0 0.245 embed 0.929 block0 0.161
+906 parent transfer 0.448 low 0.459 sig8 0.474 | low 0.962 sig8 0.323 ctl 0.957 other8 0.952 | hi 0.164 hi+b0 0.608 embed 0.953 block0 0.195
